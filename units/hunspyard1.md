@@ -1,0 +1,51 @@
+# ![hunspyard1-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hungunyard.png) Tank Destroyer Yard
+
+## Introduction
+
+This is a yard, i.e. a static building meant to recruit/build new units. Buildings in general are expensive and fragile critical units, that should indeed be placed far away from enemy sight and fire.
+
+This yard is intended to build the towed
+basic guns, as well as tank-destroyers. Tank destroyers are special armoured
+vehicles specifically designed to hunt enemy armoured forces. Tank destroyers
+may not even engage enemy infantry or buildings. Tank destroyers may become a
+quite efficient way to drive out enemy armoured forces from your territory.
+
+
+
+## Structural details
+
+| Parameter                  | Value       | Parameter                 | Value         |
+|----------------------------|-------------|---------------------------|---------------|
+| ![Cost][1] Cost            | 2000 | ![Time][2] Build time     | 40   |
+| ![Health][3] Health points | 6250 | ![Supply][4] Supply range | 500 |
+
+![Category][104] Targeted as: building, 
+
+![Armor][105] Damaged as: lightbuildings
+
+
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[2]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/clock_icon.svg
+[3]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/heart_icon.svg
+[4]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.svg
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.svg
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.svg
+
+## Build options
+
+This unit can build the following items:
+
+![hunbergehetzer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunbergehetzer.png) [Berge Hetzer](units/hunbergehetzer)
+
+![hun38mbotond-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun38mbotond.png) [38M Botond](units/hun38mbotond)
+
+![hunpak40_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpak40_truck.png) [Towed 7.5cm PaK 40](units/hunpak40_truck)
+
+![hunlefh18_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunlefh18_truck.png) [Towed 10.5cm LeFH 18M](units/hunlefh18_truck)
+
+![hun36mbofors_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun36mbofors_truck.png) [Towed 36M Bofors](units/hun36mbofors_truck)
+
+![hun44mbuzoganyveto_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun44mbuzoganyveto_truck.png) [Kfz.69 with 44M Buzogányvető](units/hun44mbuzoganyveto_truck)
+
+![hunhetzer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunhetzer.png) [Sd.Kfz. 138/2 JagdPanzer 38 Hetzer](units/hunhetzer)
+

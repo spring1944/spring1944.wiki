@@ -1,0 +1,113 @@
+# ![itasemovente47-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itasemovente47.png) Semovente da 47/32
+
+## Introduction
+
+Vehicles are in general faster and stronger than infantry, becoming by themselves a determinant factor in terrain battles. However, vehicles have some significant drawbacks to be considered as well: In general, manufacturing vehicles is not a cheap operation, and their line of sight is quite limited, usually requiring some infantry scouting support.
+
+This is a tank destroyer, a special kind of
+tank specifically designed to hunt enemy vehicles, with its armour-piercing
+weapon.
+
+
+
+## Structural details
+
+| Parameter | Value | Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|-----------|-------|
+| ![Cost][1] Cost | 900 | ![Health][2] Health points | 1365.86206 | ![Armour][106] Front armour | 30 mm |
+| ![Armour][106] Rear armour | 15 mm | ![Armour][106] Sides armour | 15 mm | ![Armour][106] Top armour | 0 mm |
+
+
+![Category][104] Targeted as: minetrigger, openveh, 
+
+![Armor][105] Damaged as: lighttanks
+
+![Ammo][11] Max ammo: 18
+
+## Line of sight
+
+| Parameter | Value | Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|-----------|-------|
+| ![LOS][4] Sight range | 90 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+
+## Motion
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Speed][7] Max speed | 42.2999992 km/h | ![Turn][8] Turn rate | 17.6000004 º/s |
+| ![Slope][9] Max slope | 0.16132945 | ![Depth][10] Max water depth | 1 m |
+
+
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[2]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/heart_icon.svg
+[3]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/flag_icon.svg
+[4]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/binocs_icon.svg
+[5]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/airplane_icon.svg
+[6]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/tank_icon.svg
+[7]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/run_icon.svg
+[8]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/turn_icon.svg
+[9]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/slope_icon.svg
+[10]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/water_icon.svg
+[11]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.svg
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.svg
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.svg
+[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.svg
+
+## Weapons
+
+### cannoneda47mml32heat
+
+
+
+| Parameter | Minimum | Maximum | Speed |
+|-----------|---------|---------|-------|
+| ![Heading][101] Heading | -7.499989 º | 7.49998903 º | 24 º/s |
+| ![Pitch][102] Pitch | -7.499989 º | 7.49998903 º | 24 º/s |
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Range][103] Range | 588 m | ![Explosion][105] Effect radius | 4 m |
+| ![Accuracy][104] Inaccuracy | 0.044994 | ![Accuracy][104] Moving inaccuracy | 0.03485691 |
+| ![Penetration][106] Penetration (100m) | 75 mm | ![Penetration][106] Penetration (1000m) | 75 mm |
+| ![Reload][107] Fire rate | 0.20833333 bullets/s | ![AmmoCost][108] Ammo cost | 8 units/bullet | 
+
+![Targets][104] Targets: largeship, openveh, turret, ship, softveh, hardveh, 
+
+![Damage][105] Damage: armouredplanes = 1048, armouredvehicles = 1048, bunkers = 1048, guns = 1048, hardships = 1310, heavytanks = 943.199951, infantry = 1048, invincible = 0.0001, lightbuildings = 104.800003, lighttanks = 943.199951, mediumtanks = 943.199951, mines = 1048, planes = 1048, ships = 2096, shipturrets = 2096, unarmouredvehicles = 1048, default = 1048, 
+
+[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.svg
+[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.svg
+[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.svg
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.svg
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.svg
+[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.svg
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.svg
+[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.svg
+### cannoneda47mml32ap
+
+
+
+| Parameter | Minimum | Maximum | Speed |
+|-----------|---------|---------|-------|
+| ![Heading][101] Heading | -7.499989 º | 7.49998903 º | 24 º/s |
+| ![Pitch][102] Pitch | -7.499989 º | 7.49998903 º | 24 º/s |
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Range][103] Range | 588 m | ![Explosion][105] Effect radius | 4 m |
+| ![Accuracy][104] Inaccuracy | 0.00900172 | ![Accuracy][104] Moving inaccuracy | 0.03485691 |
+| ![Penetration][106] Penetration (100m) | 54.6138268 mm | ![Penetration][106] Penetration (1000m) | 20.8654575 mm |
+| ![Reload][107] Fire rate | 0.20833333 bullets/s | ![AmmoCost][108] Ammo cost | 8 units/bullet | 
+
+![Targets][104] Targets: largeship, openveh, turret, ship, softveh, hardveh, 
+
+![Damage][105] Damage: armouredplanes = 1200, armouredvehicles = 1680, bunkers = 600, guns = 1200, hardships = 1600, heavytanks = 1080, infantry = 1200, invincible = 0.0001, lightbuildings = 75, lighttanks = 1080, mediumtanks = 1080, mines = 0.0001, planes = 1200, ships = 1200, shipturrets = 1200, unarmouredvehicles = 2400, default = 1200, 
+
+[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.svg
+[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.svg
+[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.svg
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.svg
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.svg
+[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.svg
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.svg
+[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.svg
