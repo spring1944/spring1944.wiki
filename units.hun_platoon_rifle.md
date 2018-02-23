@@ -8,5 +8,5 @@ This is a team composed by the following members:
 * 7 x [FÉG 35M](units.hunrifle)
 * 1 x [Solothurn 31M light machinegun](units.hunlmg)
 
-[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
 

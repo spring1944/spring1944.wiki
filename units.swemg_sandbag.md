@@ -22,14 +22,14 @@
 
 ![Damage][105] Damage: armouredplanes = 4.125, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.5, ships = 0.0001, shipturrets = 24.75, unarmouredvehicles = 33, default = 5.5, 
 
-[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.svg
-[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.svg
-[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.svg
-[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.svg
-[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.svg
-[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.svg
-[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.svg
-[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.svg
+[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.{iconExt}
+[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.{iconExt}
+[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.{iconExt}
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.{iconExt}
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.{iconExt}
+[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.{iconExt}
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.{iconExt}
+[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.{iconExt}
 ## Transformations
 
 This unit can be converted in the following ones:

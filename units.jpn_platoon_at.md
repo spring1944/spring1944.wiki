@@ -7,5 +7,5 @@ This is a team composed by the following members:
 * 3 x [Type 3 AT Grenade](units.jpntype3at)
 * 1 x [Type 4 AT Rocket Launcher](units.jpntype4at)
 
-[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
 

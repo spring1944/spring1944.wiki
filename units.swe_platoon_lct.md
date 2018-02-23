@@ -8,5 +8,5 @@ This is a team composed by the following members:
 * 1 x [Terrängbil m/42 KP](units.swetgbilm42)
 * 1 x [SAV m/43](units.swesavm43)
 
-[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
 

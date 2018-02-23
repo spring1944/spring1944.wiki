@@ -6,5 +6,5 @@ This is a team composed by the following members:
 
 * 3 x [SAAB J 21A](units.swej21a)
 
-[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
 

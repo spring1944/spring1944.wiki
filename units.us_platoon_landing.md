@@ -10,5 +10,5 @@ This is a team composed by the following members:
 * 1 x [Browning M1919A4 Machinegun](units.usmg)
 * 12 x [M1 Garand Rifle](units.usrifle)
 
-[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
 

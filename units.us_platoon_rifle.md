@@ -8,5 +8,5 @@ This is a team composed by the following members:
 * 8 x [M1 Garand Rifle](units.usrifle)
 * 2 x [BAR M1918A2 Light Machinegun](units.usbar)
 
-[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
 

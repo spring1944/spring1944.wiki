@@ -9,5 +9,5 @@ This is a team composed by the following members:
 * 1 x [Kulsprutegevär m/37 Light Machinegun](units.swekgm37)
 * 2 x [6,5 mm Automatgevär m/42](units.sweagm42)
 
-[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
 

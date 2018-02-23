@@ -7,5 +7,5 @@ This is a team composed by the following members:
 * 3 x [Type 97 81mm Mortar](units.jpnmortar)
 * 1 x [Scout](units.jpnobserv)
 
-[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
 

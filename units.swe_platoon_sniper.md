@@ -7,5 +7,5 @@ This is a team composed by the following members:
 * 1 x [Scout](units.sweobserv)
 * 1 x [6,5 mm Gevär m/41 Sniper](units.swesniper)
 
-[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
 

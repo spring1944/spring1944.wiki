@@ -8,5 +8,5 @@ This is a team composed by the following members:
 * 1 x [9mm Kulsprutepistol m/37-39](units.swekpistm3739)
 * 3 x [6,5 mm Gevär m/38](units.swerifle)
 
-[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
 

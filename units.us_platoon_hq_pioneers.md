@@ -10,5 +10,5 @@ This is a team composed by the following members:
 * 2 x [M9A1 Bazooka](units.usbazooka)
 * 5 x [M1 Garand Rifle](units.usrifle)
 
-[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
 

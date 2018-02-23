@@ -7,5 +7,5 @@ This is a team composed by the following members:
 * 1 x [Semovente da 75/18](units.itasemovente75_18)
 * 2 x [Carro Mediuo M15/42](units.itam1542)
 
-[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
 

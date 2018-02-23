@@ -10,5 +10,5 @@ This is a team composed by the following members:
 * 9 x [MAB38 Submachinegun](units.itabersaglierim38)
 * 7 x [Carcano Mod.91/41 Rifle](units.itabersaglieririfle)
 
-[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
 

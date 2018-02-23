@@ -11,5 +11,5 @@ This is a team composed by the following members:
 * 6 x [SVT-40 Rifle](units.rus_ni_rifle)
 * 1 x [DP 28 Light Machinegun](units.rusdp)
 
-[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
 
