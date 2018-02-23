@@ -37,20 +37,20 @@ tank that can be hardly penetrated by the biggest weapons of the game.
 | ![Slope][9] Max slope | 0.13397455 | ![Depth][10] Max water depth | 1.875 m |
 
 
-[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.{iconExt}
-[2]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/heart_icon.{iconExt}
-[3]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/flag_icon.{iconExt}
-[4]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/binocs_icon.{iconExt}
-[5]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/airplane_icon.{iconExt}
-[6]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/tank_icon.{iconExt}
-[7]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/run_icon.{iconExt}
-[8]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/turn_icon.{iconExt}
-[9]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/slope_icon.{iconExt}
-[10]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/water_icon.{iconExt}
-[11]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.{iconExt}
-[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.{iconExt}
-[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.{iconExt}
-[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.{iconExt}
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
+[2]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/heart_icon.png
+[3]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/flag_icon.png
+[4]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/binocs_icon.png
+[5]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/airplane_icon.png
+[6]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/tank_icon.png
+[7]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/run_icon.png
+[8]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/turn_icon.png
+[9]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/slope_icon.png
+[10]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/water_icon.png
+[11]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.png
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
+[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
 
 ## Weapons
 
@@ -74,14 +74,14 @@ tank that can be hardly penetrated by the biggest weapons of the game.
 
 ![Damage][105] Damage: armouredplanes = 4990, armouredvehicles = 6986, bunkers = 2495, guns = 4990, hardships = 6653.3335, heavytanks = 4491, infantry = 4990, invincible = 0.0001, lightbuildings = 311.875, lighttanks = 4491, mediumtanks = 4491, mines = 0.0001, planes = 4990, ships = 4990, shipturrets = 4990, unarmouredvehicles = 9980, default = 4990, 
 
-[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.{iconExt}
-[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.{iconExt}
-[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.{iconExt}
-[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.{iconExt}
-[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.{iconExt}
-[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.{iconExt}
-[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.{iconExt}
-[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.{iconExt}
+[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
+[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
+[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.png
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
+[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.png
+[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.png
 ### d25122mmhe
 
 
@@ -102,14 +102,14 @@ tank that can be hardly penetrated by the biggest weapons of the game.
 
 ![Damage][105] Damage: armouredplanes = 5760, armouredvehicles = 4800, bunkers = 3600, guns = 4320, hardships = 3600, heavytanks = 3600, infantry = 10800, invincible = 0.0001, lightbuildings = 5760, lighttanks = 3600, mediumtanks = 3600, mines = 7200, planes = 7200, ships = 8100, shipturrets = 5760, unarmouredvehicles = 7200, default = 7200, 
 
-[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.{iconExt}
-[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.{iconExt}
-[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.{iconExt}
-[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.{iconExt}
-[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.{iconExt}
-[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.{iconExt}
-[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.{iconExt}
-[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.{iconExt}
+[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
+[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
+[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.png
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
+[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.png
+[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.png
 ### dt
 
 
@@ -130,14 +130,14 @@ tank that can be hardly penetrated by the biggest weapons of the game.
 
 ![Damage][105] Damage: armouredplanes = 4.125, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.5, ships = 0.0001, shipturrets = 24.75, unarmouredvehicles = 33, default = 5.5, 
 
-[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.{iconExt}
-[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.{iconExt}
-[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.{iconExt}
-[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.{iconExt}
-[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.{iconExt}
-[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.{iconExt}
-[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.{iconExt}
-[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.{iconExt}
+[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
+[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
+[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.png
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
+[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.png
+[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.png
 ### dt
 
 
@@ -158,11 +158,11 @@ tank that can be hardly penetrated by the biggest weapons of the game.
 
 ![Damage][105] Damage: armouredplanes = 4.125, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.5, ships = 0.0001, shipturrets = 24.75, unarmouredvehicles = 33, default = 5.5, 
 
-[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.{iconExt}
-[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.{iconExt}
-[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.{iconExt}
-[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.{iconExt}
-[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.{iconExt}
-[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.{iconExt}
-[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.{iconExt}
-[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.{iconExt}
+[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
+[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
+[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.png
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
+[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.png
+[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.png

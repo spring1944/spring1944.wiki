@@ -33,20 +33,20 @@ from behind.
 | ![LOS][4] Sight range | 300 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
 
 
-[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.{iconExt}
-[2]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/heart_icon.{iconExt}
-[3]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/flag_icon.{iconExt}
-[4]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/binocs_icon.{iconExt}
-[5]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/airplane_icon.{iconExt}
-[6]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/tank_icon.{iconExt}
-[7]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/run_icon.{iconExt}
-[8]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/turn_icon.{iconExt}
-[9]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/slope_icon.{iconExt}
-[10]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/water_icon.{iconExt}
-[11]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.{iconExt}
-[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.{iconExt}
-[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.{iconExt}
-[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.{iconExt}
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
+[2]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/heart_icon.png
+[3]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/flag_icon.png
+[4]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/binocs_icon.png
+[5]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/airplane_icon.png
+[6]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/tank_icon.png
+[7]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/run_icon.png
+[8]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/turn_icon.png
+[9]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/slope_icon.png
+[10]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/water_icon.png
+[11]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.png
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
+[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
 
 ## Weapons
 
@@ -70,11 +70,11 @@ from behind.
 
 ![Damage][105] Damage: armouredplanes = 2100, armouredvehicles = 2100, bunkers = 2100, guns = 2100, hardships = 2100, heavytanks = 2100, infantry = 2100, invincible = 2100, lightbuildings = 2100, lighttanks = 2100, mediumtanks = 2100, mines = 2100, planes = 2100, ships = 2100, shipturrets = 2100, unarmouredvehicles = 2100, default = 2100, 
 
-[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.{iconExt}
-[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.{iconExt}
-[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.{iconExt}
-[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.{iconExt}
-[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.{iconExt}
-[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.{iconExt}
-[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.{iconExt}
-[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.{iconExt}
+[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
+[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
+[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.png
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
+[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.png
+[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.png

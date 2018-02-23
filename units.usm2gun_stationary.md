@@ -22,14 +22,14 @@
 
 ![Damage][105] Damage: armouredplanes = 3488, armouredvehicles = 2906.66675, bunkers = 2180, guns = 2616, hardships = 2180, heavytanks = 2180, infantry = 6540, invincible = 0.0001, lightbuildings = 3488, lighttanks = 2180, mediumtanks = 2180, mines = 4360, planes = 4360, ships = 4905, shipturrets = 3488, unarmouredvehicles = 4360, default = 4360, 
 
-[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.{iconExt}
-[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.{iconExt}
-[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.{iconExt}
-[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.{iconExt}
-[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.{iconExt}
-[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.{iconExt}
-[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.{iconExt}
-[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.{iconExt}
+[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
+[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
+[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.png
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
+[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.png
+[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.png
 ### m2smoke
 
 
@@ -50,14 +50,14 @@
 
 ![Damage][105] Damage: armouredplanes = 10, armouredvehicles = 10, bunkers = 10, guns = 10, hardships = 10, heavytanks = 10, infantry = 10, invincible = 10, lightbuildings = 10, lighttanks = 10, mediumtanks = 10, mines = 10, planes = 10, ships = 10, shipturrets = 10, unarmouredvehicles = 10, default = 10, 
 
-[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.{iconExt}
-[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.{iconExt}
-[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.{iconExt}
-[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.{iconExt}
-[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.{iconExt}
-[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.{iconExt}
-[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.{iconExt}
-[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.{iconExt}
+[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
+[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
+[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.png
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
+[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.png
+[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.png
 ## Transformations
 
 This unit can be converted in the following ones:
