@@ -15,7 +15,10 @@
    id="svg2"
    sodipodi:version="0.32"
    inkscape:version="0.92.2 5c3e80d, 2017-08-06"
-   sodipodi:docname="slope_icon.svg">
+   sodipodi:docname="slope_icon.svg"
+   inkscape:export-filename="/home/pepe/spring1944/spring1944.wiki/images/wiki_widget/slope_icon.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96">
   <metadata
      id="metadata32">
     <rdf:RDF>
@@ -24,7 +27,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -38,7 +41,7 @@
      pagecolor="#8b8b8b"
      id="base"
      inkscape:zoom="4.34375"
-     inkscape:cx="29.352518"
+     inkscape:cx="-5.5251798"
      inkscape:cy="57.811402"
      inkscape:window-x="0"
      inkscape:window-y="0"

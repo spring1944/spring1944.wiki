@@ -15,7 +15,10 @@
    id="svg2"
    sodipodi:version="0.32"
    inkscape:version="0.92.2 5c3e80d, 2017-08-06"
-   sodipodi:docname="water_icon.svg">
+   sodipodi:docname="water_icon.svg"
+   inkscape:export-filename="/home/pepe/spring1944/spring1944.wiki/images/wiki_widget/water_icon.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96">
   <metadata
      id="metadata4341">
     <rdf:RDF>
@@ -28,7 +31,7 @@
            rdf:resource="http://web.resource.org/cc/PublicDomain" />
         <dc:source>
 http://commons.mediawiki.org/wiki/Image:Panzer_Zusatzzeichen_1049-12.svg</dc:source>
-        <dc:title></dc:title>
+        <dc:title />
         <dc:creator>
           <cc:Agent>
             <dc:title>Purodha Blissenbach</dc:title>
@@ -59,7 +62,7 @@ http://commons.mediawiki.org/wiki/Image:Panzer_Zusatzzeichen_1049-12.svg</dc:sou
      pagecolor="white"
      id="base"
      inkscape:zoom="15.839192"
-     inkscape:cx="5.2865554"
+     inkscape:cx="-4.2783264"
      inkscape:cy="11.007995"
      inkscape:window-x="0"
      inkscape:window-y="0"
