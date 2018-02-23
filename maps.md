@@ -31,7 +31,7 @@ Spring:1944 can be played in the same maps than the other Spring games, like Bal
 
 ### [1944 Titan V1 (2v2 or 3v3)](map/1944_titan)
 
-[![[/images/maps/000.png]]](map/1944_titan)
+[ [[/images/maps/000.png]] ](map/1944_titan)
 
 ### [1944_Road_To_Rome_V3 (2v2)](map/1944_road_to_rome)
 
