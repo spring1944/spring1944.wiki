@@ -31,48 +31,48 @@ Spring:1944 can be played in the same maps than the other Spring games, like Bal
 
 ### [1944 Titan V1 (2v2 or 3v3)](map/1944_titan)
 
-[ [[/images/maps/000.png]] ](map/1944_titan)
+[[[/images/maps/1944_titan/000.png]]](map/1944_titan)
 
 ### [1944_Road_To_Rome_V3 (2v2)](map/1944_road_to_rome)
 
-[![[/images/maps/1944_titan/000.png)]]](map/1944_road_to_rome)
+[[[/images/maps/1944_road_to_rome/000.png]]](map/1944_road_to_rome)
 
 ### [1944 Hill 128 (2v2)](map/1944_hill_128)
 
-[![[/images/maps/1944_hill_128/000.png)]]](map/1944_hill_128)
+[[[/images/maps/1944_hill_128/000.png]]](map/1944_hill_128)
 
 ### [1944_Terra_Firma (2v2 or 3v3)](map/1944_terra_firma)
 
-[![[/images/maps/1944_terra_firma/000.png)]]](map/1944_terra_firma)
+[[[/images/maps/1944_terra_firma/000.png]]](map/1944_terra_firma)
 
 ### [1944_Kiev_V4 (2v2, 3v3 or even 4v4)](map/1944_kiev)
 
-[![[/images/maps/1944_kiev/000.png)]]](map/1944_kiev)
+[[[/images/maps/1944_kiev/000.png]]](map/1944_kiev)
 
 ### [1944_1944_Moro_River_V1 (1v1 or 2v2)](map/1944_moro_river)
 
-[![[/images/maps/1944_moro_river/000.png)]]](map/moro_river)
+[[[/images/maps/1944_moro_river/000.png]]](map/moro_river)
 
 ### [1944 Liege V2 (1v1 or 2v2)](map/1944_liege)
 
-[![[/images/maps/1944_liege/000.png)]]](map/1944_liege)
+[[[/images/maps/1944_liege/000.png]]](map/1944_liege)
 
 ### [1944_River_Valley_V4 (1v1, 2v2 or even 3v3)](map/1944_river_valley)
 
-[![[/images/maps/1944_river_valley/000.png)]]](map/1944_river_valley)
+[[[/images/maps/1944_river_valley/000.png]]](map/1944_river_valley)
 
 ### [1944 Cooper Hill v3 (1v1)](map/1944_cooper_hill)
 
-[![[/images/maps/1944_cooper_hill/000.png)]]](map/1944_cooper_hill)
+[[[/images/maps/1944_cooper_hill/000.png]]](map/1944_cooper_hill)
 
 ### [1944_BocageSkirmish (1v1 or 2v2)](map/1944_bocage)
 
-[![[/images/maps/1944_bocage/000.png)]]](map/1944_bocage)
+[[[/images/maps/1944_bocage/000.png]]](map/1944_bocage)
 
 ### [1944_plateau (1v1 or 2v2)](map/1944_plateau)
 
-[![[/images/maps/1944_plateau/000.png)]]](map/1944_plateau)
+[[[/images/maps/1944_plateau/000.png]]](map/1944_plateau)
 
 ### [1944_Village_Crossing_V2 (2v2)](map/1944_village_crossing)
 
-[![[/images/maps/1944_village_crossing/000.png)]]](map/1944_village_crossing)
+[[[/images/maps/1944_village_crossing/000.png]]](map/1944_village_crossing)
