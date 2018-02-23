@@ -28,7 +28,7 @@ sudo pacman -Sy springlobby
 
 When [SpringLobby](http://springlobby.info/) is already installed you can create a new Spring user account just launching it, as can be appreciated in the following figure:
 
-![](docs/imgs/register.png)
+[[/images/register.png]]
 
 No email confirmation is required.
 
@@ -41,11 +41,11 @@ Currently there are 2 official rooms to play **S:1944**
 
 Please, head to one of them just moving to **Battlelist** tab, and making double click on the appropiate room:
 
-![](docs/imgs/s44_dev_room.png)
+[[/images/s44_dev_room.png]]
 
 [SpringLobby](http://springlobby.info/) will ask for confirmation to download the engine, game and map:
 
-![](docs/imgs/s44_dev_room_download.png)
+[[/images/s44_dev_room_download.png]]
 
 And will join the game room! Be patient as SpringLobby downloads the appropriate engine and game versions and the required map. While waiting for the downloads to complete (about 300MB), you can check out our [old official website](http://spring1944.net), and the [in-progress new one](https://spring1944.github.io).
 
@@ -74,11 +74,11 @@ Now you must wait for other players. Sometimes it would take some time... Don't 
 
 If you find yourself alone, come into our lobby chat channel and do not hesitate to ask for a game. To do that you can use [SpringLobby](http://springlobby.info/) IRC client, by clicking *Tools/Join Channel...*:
 
-![](docs/imgs/s44_irc_join.png)
+[[/images/s44_irc_join.png]]
 
 To make [SpringLobby](http://springlobby.info/) autoconnect to the channel at start use *Edit/Autojoin channels*:
 
-![](docs/imgs/s44_irc_autojoin.png)
+[[/images/s44_irc_autojoin.png]]
 
 After joining the channel, you can chat at tab **Chat**.
 
@@ -88,7 +88,7 @@ We can usually be found every evening (GMT) in the development room where you ca
 
 Some versions of [SpringLobby](http://springlobby.info/) have an annoying error that makes impossible to launch the game, reporting the following message in a constant basis:
 
-![](docs/imgs/springlobby_annoyingbug.png)
+[[/images/springlobby_annoyingbug.png]]
 
 *The spring executable version "was not found at the set location", please re-check.*
 
@@ -98,11 +98,11 @@ To fix that, just simply restart springlobby. If you are about to start an onlin
 
 The most relevant [Spring](https://springrts.com) setting can be edited directly at [SpringLobby](http://springlobby.info/), by clicking on Edit/Spring settings:
 
-![](docs/imgs/spring_settings.png)
+[[/images/spring_settings.png]]
 
 However, some additional postprocessing effects can be enabled/disabled directly in game, like "Screen Space Ambient Occlusion" and "Color Correction". Just press F11 while in game, and click over them to enable/disable ("Screen Space Ambient Occlusion" may require to quit and restart the game):
 
-![](docs/imgs/postprocessing_effects.png)
+[[/images/postprocessing_effects.png]]
 
 ## Other:
 
