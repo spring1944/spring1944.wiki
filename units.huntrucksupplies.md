@@ -1,0 +1,35 @@
+# ![huntrucksupplies-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/huntrucksupplies.png) Unloaded Truck Supplies
+
+## Introduction
+
+This is a supply spot. Its very only objective is providing an ammo resupply area that your units may conveniently use. You can learn more about Ammo storage and supply [here](ammo).
+
+Supply spots are always very frafile, so althought they are cheap units, try to keep away from fire.
+
+
+
+## Structural details
+
+| Parameter                  | Value       | Parameter                 | Value         |
+|----------------------------|-------------|---------------------------|---------------|
+| ![Cost][1] Cost            | 720 | ![Time][2] Build time     | 720   |
+| ![Health][3] Health points | 400 | ![Supply][4] Supply range | 560 |
+
+![Category][104] Targeted as: building, 
+
+![Armor][105] Damaged as: lightbuildings
+
+
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[2]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/clock_icon.svg
+[3]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/heart_icon.svg
+[4]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.svg
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.svg
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.svg
+
+## Transformations
+
+This unit can be converted in the following ones:
+
+![hun38mbotond-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun38mbotond.png) [38M Botond](units.hun38mbotond)
+

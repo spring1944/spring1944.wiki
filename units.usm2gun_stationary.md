@@ -1,0 +1,66 @@
+# ![usm2gun_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm2gun_stationary.png) Deployed 105mm M2
+
+## Weapons
+
+### m2he
+
+
+
+| Parameter | Minimum | Maximum | Speed |
+|-----------|---------|---------|-------|
+| ![Heading][101] Heading | -22.499996 º | 22.4999962 º | 12 º/s |
+| ![Pitch][102] Pitch | -22.499996 º | 22.4999962 º | 12 º/s |
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Range][103] Range | 4320 m | ![Explosion][105] Effect radius | 65.5 m |
+| ![Accuracy][104] Inaccuracy | 0.09437864 | ![Accuracy][104] Moving inaccuracy | 0.09437864 |
+| ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
+| ![Reload][107] Fire rate | 0.08888889 bullets/s | ![AmmoCost][108] Ammo cost | 30 units/bullet | 
+
+![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
+
+![Damage][105] Damage: armouredplanes = 3488, armouredvehicles = 2906.66675, bunkers = 2180, guns = 2616, hardships = 2180, heavytanks = 2180, infantry = 6540, invincible = 0.0001, lightbuildings = 3488, lighttanks = 2180, mediumtanks = 2180, mines = 4360, planes = 4360, ships = 4905, shipturrets = 3488, unarmouredvehicles = 4360, default = 4360, 
+
+[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.svg
+[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.svg
+[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.svg
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.svg
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.svg
+[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.svg
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.svg
+[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.svg
+### m2smoke
+
+
+
+| Parameter | Minimum | Maximum | Speed |
+|-----------|---------|---------|-------|
+| ![Heading][101] Heading | -22.499996 º | 22.4999962 º | 12 º/s |
+| ![Pitch][102] Pitch | -22.499996 º | 22.4999962 º | 12 º/s |
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Range][103] Range | 4320 m | ![Explosion][105] Effect radius | 65.5 m |
+| ![Accuracy][104] Inaccuracy | 0.09437864 | ![Accuracy][104] Moving inaccuracy | 0.09437864 |
+| ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
+| ![Reload][107] Fire rate | 0.08888889 bullets/s | ![AmmoCost][108] Ammo cost | 30 units/bullet | 
+
+![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
+
+![Damage][105] Damage: armouredplanes = 10, armouredvehicles = 10, bunkers = 10, guns = 10, hardships = 10, heavytanks = 10, infantry = 10, invincible = 10, lightbuildings = 10, lighttanks = 10, mediumtanks = 10, mines = 10, planes = 10, ships = 10, shipturrets = 10, unarmouredvehicles = 10, default = 10, 
+
+[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.svg
+[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.svg
+[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.svg
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.svg
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.svg
+[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.svg
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.svg
+[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.svg
+## Transformations
+
+This unit can be converted in the following ones:
+
+![usm2gun_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm2gun_truck.png) [Towed 105mm M2](units.usm2gun_truck)
+

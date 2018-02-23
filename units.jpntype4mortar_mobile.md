@@ -1,0 +1,68 @@
+# ![jpntype4mortar_mobile-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype4mortar_mobile.png) Type 4 200mm Mortar
+
+## Introduction
+
+This is an infantry soldier. Soldiers are the basic unit in Spring-1944, and you always want to have a number of them deployed along the battlefield... Don't stop recruiting them!
+Along this line, infantry units are the very only units that can capture terrain flags, and are one of the most efficient ways to provide a line of sight for armoured vehicles (it should be recalled that vehicles have in general a quite limite sight distance).
+
+Infantry is cheap, but very fragile... And vulnerable to almost every weapon of the game. On top of that, infantry can be easily [suppressed by fear](inffear).
+
+Mortars are a long-range indirect fire
+weapon, very valuable to support infantry in battle. Due to the long range, and
+the indirect fire, they can shoot from a safe position, and due to the explosion
+range, they can inflict a number of casualties among enemy infantry by a
+single shot. This unit is also effective against deployed guns and structures.
+It's a quite exprensive unit, with a painfully low performance in close-quarters
+combat. Hence, If you lost your front line then you should consider retreating
+your mortars to a safer position.
+
+Watch out, mortars are ammo hungry! They can eventually drain your storages...
+
+
+
+## Structural details
+
+| Parameter | Value | Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|-----------|-------|
+| ![Cost][1] Cost | 1500 | ![Health][2] Health points | 188 | ![Flag][3] Flag capturing | 0 |
+
+![Category][104] Targeted as: minetrigger, infantry, 
+
+![Armor][105] Damaged as: infantry
+
+![Ammo][11] Max ammo: 1
+
+## Line of sight
+
+| Parameter | Value | Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|-----------|-------|
+| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 840 |
+
+## Motion
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Speed][7] Max speed | 8.4375 km/h | ![Turn][8] Turn rate | 161.599991 º/s |
+| ![Slope][9] Max slope | 0.4122147 | ![Depth][10] Max water depth | 1.25 m |
+
+
+[1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.svg
+[2]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/heart_icon.svg
+[3]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/flag_icon.svg
+[4]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/binocs_icon.svg
+[5]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/airplane_icon.svg
+[6]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/tank_icon.svg
+[7]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/run_icon.svg
+[8]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/turn_icon.svg
+[9]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/slope_icon.svg
+[10]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/water_icon.svg
+[11]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.svg
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.svg
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.svg
+
+## Transformations
+
+This unit can be converted in the following ones:
+
+![jpntype4mortar_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype4mortar_stationary.png) [Type 4 200mm Mortar](units.jpntype4mortar_stationary)
+
