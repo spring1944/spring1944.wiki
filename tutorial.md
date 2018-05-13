@@ -1,25 +1,24 @@
 ## 1) COMMAND
 
-[[/images/tutorial/header.png]]
-
-
-On the top of the display, you have two meters, one is white and represents command.
+On the top of the display, you have two meters. One of them is white and represents "command".
 
 [[/images/tutorial/command_bar.png]]
 
-You need command for building stuff and you get it by capturing flags.
+Command is required for building units, buildings and ordering aircraft. At the start of the game most of your command income will come from base command income, which is by default set to 25 per second. You can increase the amount of income you get beside base income by capturing flags:
 
 [[/images/tutorial/flags.png]]
 
 
-Flags produce command income, some more, some less.
-The income rate however will increase over time while held, i.e. income will reset after it is half-captured by an enemy.
-It is indeed important not to lose flags in the back, while those near front will change hands many times and thus are less important.
+Flags are the main command income generating object in the game. They will start giving you income once you capture them, starting at their base rate which can be seen over the flag at the start of the game.
+The income rate however will increase over time, proportional to the time you had owned the flag. If someone else captures the flag then the income will reset.
+It is CRITICAL to capture high value flags in the back as early as possible and to guard them, while those near the front line will change hands many times and are thus less important.
 
-Terrain flags can be captured by having either rifle soldiers or assault troops, or soviet commissars, within its radius.
-The more troops there the faster it gets captured.
-You do not need to keep them there after the flag has been captured.
-Along the same line, sea flags can be captured by combat ships.
+Terrain flags can be captured by moving either rifle, submachinegun soldiers or soviet commissars within the flag's radius (at start white and subsequently team-coloured ring around the flag post).
+The more troops there are the faster it gets captured. For most factions a single soldiers will capture in 10s, but soviet players will require the whole squad or a single commissar.
+Sea flags can be captured by armed boats. Rafts and dinghies will not work.
+
+You do not need to keep them there after the flag has been captured, but it is wise to do so as minimal protection against enemy capturing skirmishes with a single soldier or commissar (they are invisible until very close but have only a pistol) snuck behind enemy lines.
+
 
 When you start playing, absolutely do not build 10 engineers.
 Managing you economy well is one of the keys to success.
