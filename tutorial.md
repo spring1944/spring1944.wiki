@@ -19,30 +19,25 @@ Sea flags can be captured by armed boats. Rafts and dinghies will not work.
 
 You do not need to keep them there after the flag has been captured, but it is wise to do so as minimal protection against enemy capturing skirmishes with a single soldier or commissar (they are invisible until very close but have only a pistol) snuck behind enemy lines.
 
+Managing you economy well is perhaps the most important key to success. When you start playing, absolutely do not build 10 engineers as every engineer building something wants to drain up to 15 command per second and you only have enough command income at the start to support HQ infantry production and a single working engineer. Having 10 of them will only speed up whatever it is they are building at the expense of other production. Thus it is far better to invest 9*300=2700 command used for building excessive engineers into more useful units. It is also not possible to speed up factory production by having engineers or other units assist.
 
-When you start playing, absolutely do not build 10 engineers.
-Managing you economy well is one of the keys to success.
-Every engineer building something drains 15 command.
-It does not matter if you have 10 engineers or 1 engineer building something if your income is only 15.
-The thing will take equal time or more to build as you've needlessly spent command on extra engineers.
 Speaking of that, always have the headquarters building producing infantry squads, they are the cheapest there!
-You may want set your headquarters to on REPEAT and then to build one infantry squad.
+You may want to set your headquarters on REPEAT and then to build one infantry squad. After it is finished building the game will submit another order for them to be built and so on:
 
 [[/images/tutorial/hq_repeat.png]]
 
-Factories cannot be assisted by builders.
-Here are the informative command drain figures for the usual stuff:
+Factories cannot be assisted by builders. Below are some informative command drain figures:
 
-| Unit | Command points cost rate |
+| Unit | Command points per second max |
 |------|--------------------------|
 | Engineer               | 15  |
 | Barracks               | 15  |
 | Headquarters           | 20  |
 | Towed gun factory      | 50  |
 | Vehicle yard           | 30  |
-| Radar (air)            | 100 |
+| Radar (aeroplanes)     | 100 |
 | Boat yard              | 75  |
-| Fire support boat yard | 100 |
+| Upgraded boat yard     | 100 |
 | Tank yard              | 100 |
 
 ## 2) LOGISTICS
