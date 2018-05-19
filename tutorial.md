@@ -14,8 +14,8 @@ The income rate however will increase over time, proportional to the time you ha
 It is CRITICAL to capture high value flags in the back as early as possible and to guard them, while those near the front line will change hands many times and are thus less important.
 
 Terrain flags can be captured by moving either rifle, submachinegun soldiers or soviet commissars within the flag's radius (at start white and subsequently team-coloured ring around the flag post).
-The more troops there are the faster it gets captured. For most factions a single soldiers will capture in 10s, but soviet players will require the whole squad or a single commissar.
-Sea flags can be captured by armed boats. Rafts and dinghies will not work.
+The more troops there are the faster it gets captured. For most factions a single soldiers will capture in 10 seconds, but soviet players will require either the whole squad or a single commissar to achieve this effect.
+Sea flags can only be captured by armed boats and amphibious tanks. Rafts and dinghies will not work.
 
 You do not need to keep them there after the flag has been captured, but it is wise to do so as minimal protection against enemy capturing skirmishes with a single soldier or commissar (they are invisible until very close but have only a pistol) snuck behind enemy lines.
 
@@ -42,29 +42,28 @@ Factories cannot be assisted by builders. Below are some informative command dra
 
 ## 2) LOGISTICS
 
-The other meter at the top is yellow and represents logistics or better known as ammo.
+The other meter at the top is yellow and represents logistics, which is for all intents and purposes equal to ammunition.
 
 [[/images/tutorial/ammo_bar.png]]
 
-Anything other than bullet based weapons and anti tank infantry need it to fire.
-The ammo usage of a unit can be seen by hovering over it and looking into the bottom left corner.
-First row will feature a line like: log. usage: N, where N is the usage for EVERY SINGLE SHOT.
-On the same line, you will find how much ammo a unit can carry.
-Beware though, that if your logistics in storage ever drops below 50, our infantry will receive a 30% rate-of-fire penalty.
+Ammo is consumed by anything other than small arms, grenades and RPGs.
+Beware that when your logistics/ammo in storage drops below 50 (not 50%, but 50), your infantry will receive a 30% rate-of-fire penalty. See the image below to learn how to see ammo usage of a unit.
+
 
 [[/images/tutorial/unit_ammo.png]]
 
-You get ammo from storage, you always get one free storage when you start the game.
-For soviets this is a truck but all other factions have it as a building.
-You can build more storage using builders (every storage gives ~1000 ammo).
-Each faction also has a unique storage upgrade for late game, these however with the exception of UK are expensive.
-Storages are refilled every seven and a half minutes and the time until refill is indicated above the yellow bar.
-Ammo cannot be gained otherwise, except for the japanese who can get a little extra after the supply tunnel upgrade.
+### obtaining ammunition:
+Your ammunition is stored both in units themselves (you cannot take it out yet) and in special buildings called "storages". You always get one free storage when you start the game. For soviets this is a truck that can deploy into a building for added protection and back again, but all other factions have it as a permanent building.
+You can build more storages using builders (every storage gives you roughly ~1000 additional ammo storage capacity).
+Each faction also has a unique storage upgrade for late game. These are usually expensive per amount of storage gained, but often have additional desirable properties.
 
-Never build storages at the frontline, they are very fragile, volatile, expensive and doesn't help the fighting, you don't want to lose it.
+Storages are refilled every seven and a half minutes (think of a supply convoy reaching you) and the time until refill is indicated above the yellow bar.
+The only other way to refill ammo is to be japanese and upgrade your storages as they slowly refill all the time.
+
+**Never** build storages at the frontline, they are very fragile, expensive and they are not helpful there. You don't want to lose them.
 Instead, build it somewhere behind your base, preferably as far away from the enemy as possible.
-It is also recommended to build some tank traps round them and guard them with reserve infantry.
-Be careful to always put a space the size of two storages between them to prevent them blowing up in a chain reaction.
+It is also recommended to protect them against infantry raids by placing some soldiers around them and against vehicle/tank raids by walling of the area with tank traps and placing anti-tank infantry at the openings.
+Be careful to always put a space the size of two storages between them to prevent a chain reaction if one of them is destroyed.
 
 ## 3) SUPPLY PROVIDERS
 
