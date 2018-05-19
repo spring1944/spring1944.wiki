@@ -65,31 +65,31 @@ Instead, build it somewhere behind your base, preferably as far away from the en
 It is also recommended to protect them against infantry raids by placing some soldiers around them and against vehicle/tank raids by walling of the area with tank traps and placing anti-tank infantry at the openings.
 Be careful to always put a space the size of two storages between them to prevent a chain reaction if one of them is destroyed.
 
-## 3) SUPPLY PROVIDERS
+### Supplying units with ammo
 
-However it is not enough to just have ammo, ammo-using units must also be resupplied with it.
-For resupplying units, you need them in supply radius, which is indicated by yellow dotted circles around every supply provider.
-If you hover over one of those, you will see all supply ranges on the map.
-
-The most commonly used suppliers:
--> Factories: these are the providers you start with.
-They are essential for giving newly-built units their initial ordinance load.
-You may want to set your factories destination to still be within range of the supply so they dont go into battle empty-handed.
--> Deployed trucks: in every factory except tank yards there is a unit called a truck, which costs about 500 command.
-To use it, build it, then send it of to some map area and press the deploy button.
-After it is deployed (it will take roughly 20s), It will supply all units with a factory-like radius around it.
--> Large Supply Depot: This is mostly later in the game as you can only build it using construction vehicles.
-This building's supply range is huge, it can cover half of a medium map.
-In addition it has the ability to build trucks and halftracks.
-Not that it also explodes violently despite not actually storing ammo.
--> Support Troop Carriers: This is only available in the light vehicle yard and large supply depot.
+However it is not enough to just have ammo in storages, ammo-using units must also be re-supplied with it.
+For re-supplying units, you need them to be in supply radius around a supply provider. 
+Supply ranges will be indicated by yellow dotted circles if your hover over any of your supply providers.
+The size of this radius depends on the provider and is listed here from smallest to greatest:
+* **support troop carriers**: This is only available in the light vehicle yard and large supply depot.
 Its range is the most limited of all ammo suppliers, but it can supply ammo on the move without needing to pick it up.
 Use it to follow tanks, so they are supplied when making a breakthrough.
 In addition it can carry troops and usually has a machinegun, this makes it an excellent support vehicle
--> Ships: landing ships also feature resupply ability, to supply ships and units near the coast.
+* **infrantry landing boat**
+* **tank landing boat**
+* **factories**: these are the providers you start with.
+They are essential for giving newly-built units their initial ordinance load.
+You may want to set your factories destination to still be within range of the supply so they dont go into battle almost empty.
+* **deployed transport trucks**: in every factory except tank yards there is a unit called a truck, which costs about 500 command.
+To use it, build it, then send it of to some map area and press the deploy button.
+After it is deployed (it will take roughly 20s), It will supply all units with a factory-like radius around it.
+* **Large Supply Depot**: This is mostly later in the game as you can only build it using construction vehicles.
+This building's supply range is huge, it can cover half of a small map.
+In addition it has the ability to build trucks and halftracks and stores some minimal ammo itself.
 
-The above supply units do not just resupply units, they also make them fight better!
+The above supply units do not just resupply units, they also make infantry fight better!
 Currently, infantry within supply range gets a 30% rate-of-fire boost.
+
 ## 4) STRATEGIES
 
 You cannot afford to build all factories in normal games, usually you can only have one at start and more later.
