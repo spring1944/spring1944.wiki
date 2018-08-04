@@ -60,7 +60,7 @@ Now you must wait for other players. Sometimes it would take some time... Don't 
 * **Official websites**: [old](http://spring1944.net) and [new](https://spring1944.github.io)
 * **IRC**: (live help) freenode #spring1944 (irc.freenode.net) [click here (webchat)](https://webchat.freenode.net/?channels=%23spring1944)
 * **Matrix**: (live help) Matrix channel s44 [click here for webchat](https://riot.im/app/#/room/#s44:matrix.org)
-* **Forum**: [springrts community subforum](https://springrts.com/phpbb/viewforum.php?f=45) and [new dedicated forum](https://forum.spring1944.tk/)
+* **Forum**: [springrts community subforum](https://springrts.com/phpbb/viewforum.php?f=45) and [our dedicated forum](https://discuss.s44.eu/)
 * **Wiki**: [main](http://spring1944.net/wiki/index.php?title=Main_Page) and [new](https://github.com/spring1944/spring1944/wiki)
 * **Github**: [link](https://github.com/spring1944)
 * **Game demo repository**: [here](http://replays.springrts.com/browse/?game_pref=5) and [here](https://think.nsupdate.info/s44/autohosts/demos)
