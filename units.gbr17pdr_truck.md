@@ -33,7 +33,7 @@ This unit is unarmed until it is not deployed.
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
-| ![Speed][7] Max speed | 60.75 km/h | ![Turn][8] Turn rate | 35.2000008 º/s |
+| ![Speed][7] Max speed | 48.5999985 km/h | ![Turn][8] Turn rate | 35.2000008 º/s |
 | ![Slope][9] Max slope | 0.09741467 | ![Depth][10] Max water depth | 0.625 m |
 
 

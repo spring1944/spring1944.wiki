@@ -17,7 +17,7 @@ instead.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 1100 | ![Health][2] Health points | 1733.89343 | ![Armour][106] Front armour | 13 mm |
+| ![Cost][1] Cost | 900 | ![Health][2] Health points | 1733.89343 | ![Armour][106] Front armour | 13 mm |
 | ![Armour][106] Rear armour | 8 mm | ![Armour][106] Sides armour | 13 mm | ![Armour][106] Top armour | 0 mm |
 
 

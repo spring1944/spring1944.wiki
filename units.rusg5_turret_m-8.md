@@ -60,14 +60,14 @@ suppresed and destroyed. Keep it away from enemy fire
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
-| ![Range][103] Range | 1779.00012 m | ![Explosion][105] Effect radius | 30 m |
+| ![Range][103] Range | 2136 m | ![Explosion][105] Effect radius | 30 m |
 | ![Accuracy][104] Inaccuracy | 0 | ![Accuracy][104] Moving inaccuracy | 0 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
 | ![Reload][107] Fire rate | 0.17777778 bullets/s | ![AmmoCost][108] Ammo cost | 60 units/bullet | 
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, flag, infantry, mine, hardveh, largeship, building, para, air, turrets, softveh, minetrigger, none, 
 
-![Damage][105] Damage: armouredplanes = 1056, armouredvehicles = 880, bunkers = 660, guns = 792.000061, hardships = 660, heavytanks = 660, infantry = 1980, invincible = 0.0001, lightbuildings = 1056, lighttanks = 660, mediumtanks = 660, mines = 1320, planes = 1320, ships = 1485, shipturrets = 1056, unarmouredvehicles = 1320, default = 1320, 
+![Damage][105] Damage: armouredplanes = 1056, armouredvehicles = 880, bunkers = 660, guns = 792.000061, hardships = 660, heavytanks = 660, infantry = 1980, invincible = 0.0001, lightbuildings = 1056, lighttanks = 660, mediumtanks = 660, mines = 1320, planes = 1320, ships = 1485, shipturrets = 792.000061, unarmouredvehicles = 1320, default = 1320, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

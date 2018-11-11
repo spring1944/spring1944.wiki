@@ -100,9 +100,9 @@ may performs nice.
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
 | ![Reload][107] Fire rate | 0.08888889 bullets/s | ![AmmoCost][108] Ammo cost | 22 units/bullet | 
 
-![Targets][104] Targets: building, infantry, deployed, 
+![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 3360, armouredvehicles = 2800, bunkers = 2100, guns = 2520, hardships = 2100, heavytanks = 2100, infantry = 6300, invincible = 0.0001, lightbuildings = 3360, lighttanks = 2100, mediumtanks = 2100, mines = 4200, planes = 4200, ships = 4725, shipturrets = 3360, unarmouredvehicles = 4200, default = 4200, 
+![Damage][105] Damage: armouredplanes = 3360, armouredvehicles = 2800, bunkers = 2100, guns = 2520, hardships = 2100, heavytanks = 2100, infantry = 6300, invincible = 0.0001, lightbuildings = 3360, lighttanks = 2100, mediumtanks = 2100, mines = 4200, planes = 4200, ships = 4725, shipturrets = 2520, unarmouredvehicles = 4200, default = 4200, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

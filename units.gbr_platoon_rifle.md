@@ -1,6 +1,6 @@
 # ![gbr_platoon_rifle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrrifle.png) Enfield Rifle Platoon
 
-![Cost][1] Cost: 2140
+![Cost][1] Cost: 1926
 
 This is a team composed by the following members:
 

@@ -63,14 +63,14 @@ Boats are the units meant to move and fight by water.
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
-| ![Range][103] Range | 655.800049 m | ![Explosion][105] Effect radius | 50 m |
+| ![Range][103] Range | 787.200012 m | ![Explosion][105] Effect radius | 50 m |
 | ![Accuracy][104] Inaccuracy | 0 | ![Accuracy][104] Moving inaccuracy | 0 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
 | ![Reload][107] Fire rate | 0.26666668 bullets/s | ![AmmoCost][108] Ammo cost | 60 units/bullet | 
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, flag, infantry, mine, hardveh, largeship, building, para, air, turrets, softveh, minetrigger, none, 
 
-![Damage][105] Damage: armouredplanes = 2000, armouredvehicles = 1666.66675, bunkers = 1250, guns = 1500, hardships = 1250, heavytanks = 1250, infantry = 3750, invincible = 0.0001, lightbuildings = 2000, lighttanks = 1250, mediumtanks = 1250, mines = 2500, planes = 2500, ships = 2812.5, shipturrets = 2000, unarmouredvehicles = 2500, default = 2500, 
+![Damage][105] Damage: armouredplanes = 2000, armouredvehicles = 1666.66675, bunkers = 1250, guns = 1500, hardships = 1250, heavytanks = 1250, infantry = 3750, invincible = 0.0001, lightbuildings = 2000, lighttanks = 1250, mediumtanks = 1250, mines = 2500, planes = 2500, ships = 2812.5, shipturrets = 1500, unarmouredvehicles = 2500, default = 2500, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -91,14 +91,14 @@ Boats are the units meant to move and fight by water.
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
-| ![Range][103] Range | 655.800049 m | ![Explosion][105] Effect radius | 50 m |
+| ![Range][103] Range | 787.200012 m | ![Explosion][105] Effect radius | 50 m |
 | ![Accuracy][104] Inaccuracy | 0 | ![Accuracy][104] Moving inaccuracy | 0 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
 | ![Reload][107] Fire rate | 0.26666668 bullets/s | ![AmmoCost][108] Ammo cost | 60 units/bullet | 
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, flag, infantry, mine, hardveh, largeship, building, para, air, turrets, softveh, minetrigger, none, 
 
-![Damage][105] Damage: armouredplanes = 2000, armouredvehicles = 1666.66675, bunkers = 1250, guns = 1500, hardships = 1250, heavytanks = 1250, infantry = 3750, invincible = 0.0001, lightbuildings = 2000, lighttanks = 1250, mediumtanks = 1250, mines = 2500, planes = 2500, ships = 2812.5, shipturrets = 2000, unarmouredvehicles = 2500, default = 2500, 
+![Damage][105] Damage: armouredplanes = 2000, armouredvehicles = 1666.66675, bunkers = 1250, guns = 1500, hardships = 1250, heavytanks = 1250, infantry = 3750, invincible = 0.0001, lightbuildings = 2000, lighttanks = 1250, mediumtanks = 1250, mines = 2500, planes = 2500, ships = 2812.5, shipturrets = 1500, unarmouredvehicles = 2500, default = 2500, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -126,7 +126,7 @@ Boats are the units meant to move and fight by water.
 
 ![Targets][104] Targets: air, para, 
 
-![Damage][105] Damage: armouredplanes = 6.25, armouredvehicles = 41.6666641, bunkers = 0.0001, guns = 50, hardships = 0.0001, heavytanks = 0.0001, infantry = 62.5, invincible = 0.0001, lightbuildings = 3.125, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 8.33333397, ships = 0.0001, shipturrets = 37.5, unarmouredvehicles = 50, default = 8.33333397, 
+![Damage][105] Damage: armouredplanes = 6.25, armouredvehicles = 41.6666641, bunkers = 0.0001, guns = 50, hardships = 0.0001, heavytanks = 0.0001, infantry = 62.5, invincible = 0.0001, lightbuildings = 3.125, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 8.33333397, ships = 0.0001, shipturrets = 21.4285717, unarmouredvehicles = 50, default = 8.33333397, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -148,13 +148,13 @@ Boats are the units meant to move and fight by water.
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
 | ![Range][103] Range | 528 m | ![Explosion][105] Effect radius | 0.5 m |
-| ![Accuracy][104] Inaccuracy | 0 | ![Accuracy][104] Moving inaccuracy | 0.03485691 |
+| ![Accuracy][104] Inaccuracy | 0.01980275 | ![Accuracy][104] Moving inaccuracy | 0.03485691 |
 | ![Penetration][106] Penetration (100m) | 11.0621347 mm | ![Penetration][106] Penetration (1000m) | 1.77270651 mm |
 | ![Reload][107] Fire rate | 1.5 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, para, softveh, infantry, largeship, 
 
-![Damage][105] Damage: armouredplanes = 6.25, armouredvehicles = 41.6666641, bunkers = 0.0001, guns = 50, hardships = 0.0001, heavytanks = 0.0001, infantry = 62.5, invincible = 0.0001, lightbuildings = 3.125, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 8.33333397, ships = 0.0001, shipturrets = 37.5, unarmouredvehicles = 50, default = 8.33333397, 
+![Damage][105] Damage: armouredplanes = 6.25, armouredvehicles = 41.6666641, bunkers = 0.0001, guns = 50, hardships = 0.0001, heavytanks = 0.0001, infantry = 62.5, invincible = 0.0001, lightbuildings = 3.125, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 8.33333397, ships = 0.0001, shipturrets = 21.4285717, unarmouredvehicles = 50, default = 8.33333397, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

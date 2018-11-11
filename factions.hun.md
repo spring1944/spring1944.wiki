@@ -2,15 +2,16 @@
 
 ## Introduction
 
-.
+Hungary joined the Axis forces. However, in 1944, while they were battling Soviet forces, an armistice was signed with United States and United Kingdom. At that point Hitler decided to invade Hungary, turning in fact the Hungarian goverment in nothing else but a puppet.
 
 ## Strengths
 
-.
+Germany feeded Hungary with good weapons, which turns it a very dangerous faction in the early stages of the battle, with great light armoured vehicles.
+Hungary has also one of the best naval series of the game.
 
 ## Weakness
 
-.
+Even Turan tanks can be considered good enough tanks for the very first steps of the armoured battle, when largest tier tanks dominates the battlefield, Hungarian forces will be probably driven out.
 
 ## Units tree
 
@@ -84,35 +85,39 @@
 
 01.03.10.07.05.07.- ![hunspyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hungunyard.png) [Tank Destroyer Yard](units.hunspyard1)
 
-01.03.10.07.05.07.01.- ![hun38mbotond-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun38mbotond.png) [38M Botond](units.hun38mbotond)
+01.03.10.07.05.07.01.- ![hunhetzer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunhetzer.png) [Sd.Kfz. 138/2 JagdPanzer 38 Hetzer](units.hunhetzer)
 
-01.03.10.07.05.07.02.- ![hunhetzer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunhetzer.png) [Sd.Kfz. 138/2 JagdPanzer 38 Hetzer](units.hunhetzer)
+01.03.10.07.05.07.02.- ![hun38mbotond-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun38mbotond.png) [38M Botond](units.hun38mbotond)
 
-01.03.10.07.05.07.03.- ![hunbergehetzer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunbergehetzer.png) [Berge Hetzer](units.hunbergehetzer)
+01.03.10.07.05.07.03.- ![hun40mnimrod-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun40mnimrod.png) [40.M Nimrod](units.hun40mnimrod)
 
-01.03.10.07.05.07.04.- ![hunlefh18_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunlefh18_truck.png) [Towed 10.5cm LeFH 18M](units.hunlefh18_truck)
+01.03.10.07.05.07.04.- ![hunbergehetzer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunbergehetzer.png) [Berge Hetzer](units.hunbergehetzer)
 
-01.03.10.07.05.07.05.- ![hun36mbofors_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun36mbofors_truck.png) [Towed 36M Bofors](units.hun36mbofors_truck)
+01.03.10.07.05.07.05.- ![hunlefh18_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunlefh18_truck.png) [Towed 10.5cm LeFH 18M](units.hunlefh18_truck)
 
-01.03.10.07.05.07.06.- ![hunpak40_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpak40_truck.png) [Towed 7.5cm PaK 40](units.hunpak40_truck)
+01.03.10.07.05.07.06.- ![hun36mbofors_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun36mbofors_truck.png) [Towed 36M Bofors](units.hun36mbofors_truck)
 
-01.03.10.07.05.07.07.- ![hun44mbuzoganyveto_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun44mbuzoganyveto_truck.png) [Kfz.69 with 44M Buzogányvető](units.hun44mbuzoganyveto_truck)
+01.03.10.07.05.07.07.- ![hunpak40_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpak40_truck.png) [Towed 7.5cm PaK 40](units.hunpak40_truck)
+
+01.03.10.07.05.07.08.- ![hun44mbuzoganyveto_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun44mbuzoganyveto_truck.png) [Kfz.69 with 44M Buzogányvető](units.hun44mbuzoganyveto_truck)
 
 01.03.10.07.05.08.- ![hunspyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hungunyard.png) [Self-Propelled Gun Yard](units.hunspyard)
 
-01.03.10.07.05.08.01.- ![hun38mbotond-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun38mbotond.png) [38M Botond](units.hun38mbotond)
+01.03.10.07.05.08.01.- ![hun43mzrynyiii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun43mzrynyiii.png) [43.M Zrynyi II](units.hun43mzrynyiii)
 
-01.03.10.07.05.08.02.- ![hun43mzrynyiii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun43mzrynyiii.png) [43.M Zrynyi II](units.hun43mzrynyiii)
+01.03.10.07.05.08.02.- ![hun38mbotond-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun38mbotond.png) [38M Botond](units.hun38mbotond)
 
-01.03.10.07.05.08.03.- ![hunbergehetzer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunbergehetzer.png) [Berge Hetzer](units.hunbergehetzer)
+01.03.10.07.05.08.03.- ![hun40mnimrod-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun40mnimrod.png) [40.M Nimrod](units.hun40mnimrod)
 
-01.03.10.07.05.08.04.- ![hunlefh18_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunlefh18_truck.png) [Towed 10.5cm LeFH 18M](units.hunlefh18_truck)
+01.03.10.07.05.08.04.- ![hunbergehetzer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunbergehetzer.png) [Berge Hetzer](units.hunbergehetzer)
 
-01.03.10.07.05.08.05.- ![hun36mbofors_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun36mbofors_truck.png) [Towed 36M Bofors](units.hun36mbofors_truck)
+01.03.10.07.05.08.05.- ![hunlefh18_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunlefh18_truck.png) [Towed 10.5cm LeFH 18M](units.hunlefh18_truck)
 
-01.03.10.07.05.08.06.- ![hunpak40_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpak40_truck.png) [Towed 7.5cm PaK 40](units.hunpak40_truck)
+01.03.10.07.05.08.06.- ![hun36mbofors_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun36mbofors_truck.png) [Towed 36M Bofors](units.hun36mbofors_truck)
 
-01.03.10.07.05.08.07.- ![hun44mbuzoganyveto_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun44mbuzoganyveto_truck.png) [Kfz.69 with 44M Buzogányvető](units.hun44mbuzoganyveto_truck)
+01.03.10.07.05.08.07.- ![hunpak40_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpak40_truck.png) [Towed 7.5cm PaK 40](units.hunpak40_truck)
+
+01.03.10.07.05.08.08.- ![hun44mbuzoganyveto_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun44mbuzoganyveto_truck.png) [Kfz.69 with 44M Buzogányvető](units.hun44mbuzoganyveto_truck)
 
 01.03.10.07.05.09.- ![hungunyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hungunyard.png) [Long Range Artillery Yard](units.hungunyard2)
 

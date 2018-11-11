@@ -102,7 +102,7 @@ may performs nice.
 
 ![Targets][104] Targets: building, infantry, deployed, 
 
-![Damage][105] Damage: armouredplanes = 1024, armouredvehicles = 853.333374, bunkers = 640, guns = 768, hardships = 640, heavytanks = 640, infantry = 1920, invincible = 0.0001, lightbuildings = 1024, lighttanks = 640, mediumtanks = 640, mines = 1280, planes = 1280, ships = 1440, shipturrets = 1024, unarmouredvehicles = 1280, default = 1280, 
+![Damage][105] Damage: armouredplanes = 1024, armouredvehicles = 853.333374, bunkers = 640, guns = 768, hardships = 640, heavytanks = 640, infantry = 1920, invincible = 0.0001, lightbuildings = 1024, lighttanks = 640, mediumtanks = 640, mines = 1280, planes = 1280, ships = 1440, shipturrets = 768, unarmouredvehicles = 1280, default = 1280, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

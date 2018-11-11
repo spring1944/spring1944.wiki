@@ -100,7 +100,7 @@ tank that can be hardly penetrated by the biggest weapons of the game.
 
 ![Targets][104] Targets: building, infantry, deployed, 
 
-![Damage][105] Damage: armouredplanes = 976, armouredvehicles = 813.333374, bunkers = 610, guns = 732, hardships = 610, heavytanks = 610, infantry = 1830, invincible = 0.0001, lightbuildings = 976, lighttanks = 610, mediumtanks = 610, mines = 1220, planes = 1220, ships = 1372.5, shipturrets = 976, unarmouredvehicles = 1220, default = 1220, 
+![Damage][105] Damage: armouredplanes = 976, armouredvehicles = 813.333374, bunkers = 610, guns = 732, hardships = 610, heavytanks = 610, infantry = 1830, invincible = 0.0001, lightbuildings = 976, lighttanks = 610, mediumtanks = 610, mines = 1220, planes = 1220, ships = 1372.5, shipturrets = 732, unarmouredvehicles = 1220, default = 1220, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -128,7 +128,7 @@ tank that can be hardly penetrated by the biggest weapons of the game.
 
 ![Targets][104] Targets: deployed, softveh, infantry, para, 
 
-![Damage][105] Damage: armouredplanes = 4.125, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.5, ships = 0.0001, shipturrets = 24.75, unarmouredvehicles = 33, default = 5.5, 
+![Damage][105] Damage: armouredplanes = 4.125, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.5, ships = 0.0001, shipturrets = 14.1428576, unarmouredvehicles = 33, default = 5.5, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -156,7 +156,7 @@ tank that can be hardly penetrated by the biggest weapons of the game.
 
 ![Targets][104] Targets: deployed, softveh, infantry, para, 
 
-![Damage][105] Damage: armouredplanes = 4.125, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.5, ships = 0.0001, shipturrets = 24.75, unarmouredvehicles = 33, default = 5.5, 
+![Damage][105] Damage: armouredplanes = 4.125, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.5, ships = 0.0001, shipturrets = 14.1428576, unarmouredvehicles = 33, default = 5.5, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

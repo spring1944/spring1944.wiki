@@ -8,8 +8,8 @@
 
 | Parameter | Minimum | Maximum | Speed |
 |-----------|---------|---------|-------|
-| ![Heading][101] Heading | -360 º | 360 º | 75 º/s |
-| ![Pitch][102] Pitch | -90 º | 90 º | 90 º/s |
+| ![Heading][101] Heading | -360 º | 360 º | 60 º/s |
+| ![Pitch][102] Pitch | -90 º | 90 º | 75 º/s |
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
@@ -20,7 +20,7 @@
 
 ![Targets][104] Targets: air, 
 
-![Damage][105] Damage: armouredplanes = 120, armouredvehicles = 100, bunkers = 75, guns = 90, hardships = 75, heavytanks = 75, infantry = 225, invincible = 0.0001, lightbuildings = 120, lighttanks = 75, mediumtanks = 75, mines = 150, planes = 150, ships = 168.75, shipturrets = 120, unarmouredvehicles = 150, default = 150, 
+![Damage][105] Damage: armouredplanes = 120, armouredvehicles = 100, bunkers = 75, guns = 90, hardships = 75, heavytanks = 75, infantry = 225, invincible = 0.0001, lightbuildings = 120, lighttanks = 75, mediumtanks = 75, mines = 150, planes = 150, ships = 168.75, shipturrets = 90, unarmouredvehicles = 150, default = 150, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -36,8 +36,8 @@
 
 | Parameter | Minimum | Maximum | Speed |
 |-----------|---------|---------|-------|
-| ![Heading][101] Heading | -360 º | 360 º | 75 º/s |
-| ![Pitch][102] Pitch | -90 º | 90 º | 90 º/s |
+| ![Heading][101] Heading | -360 º | 360 º | 60 º/s |
+| ![Pitch][102] Pitch | -90 º | 90 º | 75 º/s |
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
@@ -48,7 +48,7 @@
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 120, armouredvehicles = 100, bunkers = 75, guns = 90, hardships = 75, heavytanks = 75, infantry = 225, invincible = 0.0001, lightbuildings = 120, lighttanks = 75, mediumtanks = 75, mines = 150, planes = 150, ships = 168.75, shipturrets = 120, unarmouredvehicles = 150, default = 150, 
+![Damage][105] Damage: armouredplanes = 120, armouredvehicles = 100, bunkers = 75, guns = 90, hardships = 75, heavytanks = 75, infantry = 225, invincible = 0.0001, lightbuildings = 120, lighttanks = 75, mediumtanks = 75, mines = 150, planes = 150, ships = 168.75, shipturrets = 90, unarmouredvehicles = 150, default = 150, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

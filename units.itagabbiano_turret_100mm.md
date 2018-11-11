@@ -50,7 +50,7 @@ from behind.
 
 ## Weapons
 
-### oto100mml47he
+### oto100mml47ap
 
 
 
@@ -61,14 +61,14 @@ from behind.
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
-| ![Range][103] Range | 1020.00006 m | ![Explosion][105] Effect radius | 55 m |
-| ![Accuracy][104] Inaccuracy | 0.02700223 | ![Accuracy][104] Moving inaccuracy | 0.04182457 |
-| ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
-| ![Reload][107] Fire rate | 0.16666667 bullets/s | ![AmmoCost][108] Ammo cost | 20 units/bullet | 
+| ![Range][103] Range | 1086 m | ![Explosion][105] Effect radius | 4 m |
+| ![Accuracy][104] Inaccuracy | 0.00900172 | ![Accuracy][104] Moving inaccuracy | 0.04182457 |
+| ![Penetration][106] Penetration (100m) | 125.605438 mm | ![Penetration][106] Penetration (1000m) | 68.9334106 mm |
+| ![Reload][107] Fire rate | 0.16 bullets/s | ![AmmoCost][108] Ammo cost | 20 units/bullet | 
 
-![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
+![Targets][104] Targets: largeship, openveh, turret, ship, softveh, hardveh, 
 
-![Damage][105] Damage: armouredplanes = 2400, armouredvehicles = 2000, bunkers = 1500, guns = 1800.00012, hardships = 1500, heavytanks = 1500, infantry = 4500, invincible = 0.0001, lightbuildings = 2400, lighttanks = 1500, mediumtanks = 1500, mines = 3000, planes = 3000, ships = 3375, shipturrets = 2400, unarmouredvehicles = 3000, default = 3000, 
+![Damage][105] Damage: armouredplanes = 3600, armouredvehicles = 5040, bunkers = 1800, guns = 3600, hardships = 4800, heavytanks = 3240, infantry = 3600, invincible = 0.0001, lightbuildings = 225, lighttanks = 3240, mediumtanks = 3240, mines = 0.0001, planes = 3600, ships = 3600, shipturrets = 3600, unarmouredvehicles = 7200, default = 3600, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

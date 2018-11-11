@@ -2,15 +2,22 @@
 
 ## Introduction
 
-.
+Even Sweden built an army for an eventual geopolitical change that enforce it to enter in the war, actually the goverment achieved to kept neutral during the whole conflict, making in fact some concessions in favor of both, Allies and Axis.
+
+Said that, is notyworthy that Sweden supported Finland in the Winter War against the Soviet troops.
 
 ## Strengths
 
-.
+Sweden have probably one of the best infantry, well supported by great field guns.
+Sweden also enjoys a costly but very effective air force and landing support naval series combat boats.
+
+Finally, Sweden structures can be packed and moved to a different place, either to run away of enemy fire, or to get a better strategical configuration.
 
 ## Weakness
 
-.
+A poorly developed tanks industry leads Sweden forces to a very bad position when the fight evolves in a heavily armoured confrontation, that can be only  balanced by a dense guns distribution planned in detail, or by the great air support.
+
+Unfortunately, guns are consuming ammo quite fast, so take a look to your storages. Also, Sweden air support may be too costly, so you must try to get back your planes at all cost!
 
 ## Units tree
 

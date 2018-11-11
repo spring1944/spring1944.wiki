@@ -1,6 +1,6 @@
 # ![rus_platoon_sniper-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russniper.png) Sniper Team
 
-![Cost][1] Cost: 1120
+![Cost][1] Cost: 1060
 
 This is a team composed by the following members:
 

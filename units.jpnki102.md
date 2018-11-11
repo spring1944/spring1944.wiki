@@ -134,25 +134,25 @@ AA defenses
 [106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
 [107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.png
 [108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.png
-### te4
+### type93aa
 
 
 
 | Parameter | Minimum | Maximum | Speed |
 |-----------|---------|---------|-------|
-| ![Heading][101] Heading | -205 º | -155 º | 8 º/s |
-| ![Pitch][102] Pitch | 20.0000038 º | 70 º | 8 º/s |
+| ![Heading][101] Heading | -225 º | -135 º | 8 º/s |
+| ![Pitch][102] Pitch | -30.963757 º | 59.0362434 º | 8 º/s |
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
-| ![Range][103] Range | 925 m | ![Explosion][105] Effect radius | 0.5 m |
-| ![Accuracy][104] Inaccuracy | 0.02788756 | ![Accuracy][104] Moving inaccuracy | 0.05575344 |
-| ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
+| ![Range][103] Range | 1050 m | ![Explosion][105] Effect radius | 0.5 m |
+| ![Accuracy][104] Inaccuracy | 0.01394514 | ![Accuracy][104] Moving inaccuracy | 0.05575344 |
+| ![Penetration][106] Penetration (100m) | 11.0621347 mm | ![Penetration][106] Penetration (1000m) | 1.77270651 mm |
 | ![Reload][107] Fire rate | 4 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
 
 ![Targets][104] Targets: air, para, 
 
-![Damage][105] Damage: armouredplanes = 4.125, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.5, ships = 0.0001, shipturrets = 24.75, unarmouredvehicles = 33, default = 5.5, 
+![Damage][105] Damage: armouredplanes = 6.25, armouredvehicles = 41.6666641, bunkers = 0.0001, guns = 50, hardships = 0.0001, heavytanks = 0.0001, infantry = 62.5, invincible = 0.0001, lightbuildings = 3.125, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 8.33333397, ships = 0.0001, shipturrets = 21.4285717, unarmouredvehicles = 50, default = 8.33333397, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

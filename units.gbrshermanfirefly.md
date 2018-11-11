@@ -102,7 +102,7 @@ damage.
 
 ![Targets][104] Targets: building, infantry, deployed, 
 
-![Damage][105] Damage: armouredplanes = 1136, armouredvehicles = 946.666687, bunkers = 710, guns = 852.000061, hardships = 710, heavytanks = 710, infantry = 2130, invincible = 0.0001, lightbuildings = 1136, lighttanks = 710, mediumtanks = 710, mines = 1420, planes = 1420, ships = 1597.5, shipturrets = 1136, unarmouredvehicles = 1420, default = 1420, 
+![Damage][105] Damage: armouredplanes = 1136, armouredvehicles = 946.666687, bunkers = 710, guns = 852.000061, hardships = 710, heavytanks = 710, infantry = 2130, invincible = 0.0001, lightbuildings = 1136, lighttanks = 710, mediumtanks = 710, mines = 1420, planes = 1420, ships = 1597.5, shipturrets = 852.000061, unarmouredvehicles = 1420, default = 1420, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -124,13 +124,13 @@ damage.
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
 | ![Range][103] Range | 492.000031 m | ![Explosion][105] Effect radius | 0.5 m |
-| ![Accuracy][104] Inaccuracy | 0 | ![Accuracy][104] Moving inaccuracy | 0.0696019 |
+| ![Accuracy][104] Inaccuracy | 0.01980275 | ![Accuracy][104] Moving inaccuracy | 0.0696019 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
 | ![Reload][107] Fire rate | 2.33333325 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
 
 ![Targets][104] Targets: deployed, softveh, infantry, para, 
 
-![Damage][105] Damage: armouredplanes = 4.125, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.5, ships = 0.0001, shipturrets = 24.75, unarmouredvehicles = 33, default = 5.5, 
+![Damage][105] Damage: armouredplanes = 4.125, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.5, ships = 0.0001, shipturrets = 14.1428576, unarmouredvehicles = 33, default = 5.5, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -152,13 +152,13 @@ damage.
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
 | ![Range][103] Range | 540 m | ![Explosion][105] Effect radius | 0.5 m |
-| ![Accuracy][104] Inaccuracy | 0 | ![Accuracy][104] Moving inaccuracy | 0.0696019 |
+| ![Accuracy][104] Inaccuracy | 0.01980275 | ![Accuracy][104] Moving inaccuracy | 0.0696019 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
 | ![Reload][107] Fire rate | 2.85714293 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
 
 ![Targets][104] Targets: deployed, softveh, infantry, para, 
 
-![Damage][105] Damage: armouredplanes = 4.125, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.5, ships = 0.0001, shipturrets = 24.75, unarmouredvehicles = 33, default = 5.5, 
+![Damage][105] Damage: armouredplanes = 4.125, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.5, ships = 0.0001, shipturrets = 14.1428576, unarmouredvehicles = 33, default = 5.5, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

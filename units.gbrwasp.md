@@ -16,7 +16,7 @@ are cheap enough to worth making a couple of them.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 1100 | ![Health][2] Health points | 1115.61694 | ![Armour][106] Front armour | 10 mm |
+| ![Cost][1] Cost | 935 | ![Health][2] Health points | 1115.61694 | ![Armour][106] Front armour | 10 mm |
 | ![Armour][106] Rear armour | 8 mm | ![Armour][106] Sides armour | 8 mm | ![Armour][106] Top armour | 0 mm |
 
 

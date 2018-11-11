@@ -89,6 +89,8 @@ This unit can build the following items:
 
 ![fracitroentype45-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fracitroentype45.png) [Citroen Type 45](units.fracitroentype45)
 
+![fraflag-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fraflag.png) [fraFlag](units.fraflag)
+
 ![frah35-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/frah35.png) [Char lÃ©ger d'accompagnement 1935 H](units.frah35)
 
 ![frah39-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/frah39.png) [Char lÃ©ger d'accompagnement 1939 H](units.frah39)
@@ -206,6 +208,8 @@ This unit can build the following items:
 ![gbrfairmiled_turret_vickers30_right-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrfairmiled_turret_vickers30_right.png) [Vickers 30cal Turret](units.gbrfairmiled_turret_vickers30_right)
 
 ![gbrfairmiled_turret_vickers50-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrfairmiled_turret_vickers50.png) [Vickers 50cal Turret](units.gbrfairmiled_turret_vickers50)
+
+![gbrflag-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrflag.png) [gbrFlag](units.gbrflag)
 
 ![gbrglidersupplies-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrglidersupplies.png) [Small Supply Dump](units.gbrglidersupplies)
 
@@ -391,6 +395,8 @@ This unit can build the following items:
 
 ![gerfi156-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerfi156.png) [Fi 156 Storch](units.gerfi156)
 
+![gerflag-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerflag.png) [gerFlag](units.gerflag)
+
 ![gerflak38_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerflak38_stationary.png) [Deployed 2cm FlaK 38](units.gerflak38_stationary)
 
 ![gerflak38_stationary_base-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerflak38_stationary.png) [Deployed 2cm FlaK 38](units.gerflak38_stationary_base)
@@ -442,6 +448,16 @@ This unit can build the following items:
 ![germarder-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germarder.png) [SdKfz 138 Panzerjäger Marder III Ausf. M](units.germarder)
 
 ![germfp-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germfp.png) [Marinefahrprahm](units.germfp)
+
+![germfp_turret_20mm_left-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germfp_turret_20mm_left.png) [20mm Turret](units.germfp_turret_20mm_left)
+
+![germfp_turret_20mm_rear-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germfp_turret_20mm_rear.png) [20mm Turret](units.germfp_turret_20mm_rear)
+
+![germfp_turret_20mm_right-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germfp_turret_20mm_right.png) [20mm Turret](units.germfp_turret_20mm_right)
+
+![germfp_turret_37mm-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germfp_turret_37mm.png) [37mm Turret](units.germfp_turret_37mm)
+
+![germfp_turret_37mm_rear-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germfp_turret_37mm_rear.png) [37mm Turret](units.germfp_turret_37mm_rear)
 
 ![germg42-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germg42.png) [MG42 Machinegun](units.germg42)
 
@@ -642,6 +658,8 @@ This unit can build the following items:
 ![hunengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunengineer.png) [Engineer](units.hunengineer)
 
 ![hunfiat508cm-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunfiat508cm.png) [Fiat 508CM](units.hunfiat508cm)
+
+![hunflag-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunflag.png) [hunFlag](units.hunflag)
 
 ![hunfortifiedstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunfortifiedstorage.png) [Fortified Storage Shed](units.hunfortifiedstorage)
 
@@ -863,6 +881,8 @@ This unit can build the following items:
 
 ![itafiatcr42-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itafiatcr42.png) [Fiat CR.42 Falco](units.itafiatcr42)
 
+![itaflag-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaflag.png) [itaFlag](units.itaflag)
+
 ![itagabbiano-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itagabbiano.png) [Classe Gabbiano](units.itagabbiano)
 
 ![itagabbiano_turret_100mm-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itagabbiano_turret_100mm.png) [100mm Turret](units.itagabbiano_turret_100mm)
@@ -912,6 +932,12 @@ This unit can build the following items:
 ![itams_turret_20mm_rear-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itams_turret_20mm_rear.png) [20mm Turret](units.itams_turret_20mm_rear)
 
 ![itamz-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamz.png) [Motozattera](units.itamz)
+
+![itamz_turret_20mm-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamz_turret_20mm.png) [20mm Turret](units.itamz_turret_20mm)
+
+![itamz_turret_20mm_rear-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamz_turret_20mm_rear.png) [20mm Turret](units.itamz_turret_20mm_rear)
+
+![itamz_turret_76mm-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamz_turret_76mm.png) [Ansaldo 76mm Turret](units.itamz_turret_76mm)
 
 ![itaobice100_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaobice100_stationary.png) [Deployed Obice da 100/22](units.itaobice100_stationary)
 
@@ -1046,6 +1072,8 @@ This unit can build the following items:
 ![jpnchinu-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnchinu.png) [Type 3 Chi-Nu](units.jpnchinu)
 
 ![jpndaihatsu-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpndaihatsu.png) [Daihatsu Landing Craft](units.jpndaihatsu)
+
+![jpnflag-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnflag.png) [jpnFlag](units.jpnflag)
 
 ![jpngunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpngunyard.png) [Towed Gun Yard](units.jpngunyard)
 
@@ -1211,6 +1239,10 @@ This unit can build the following items:
 
 ![rus_d2_turret_rear-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rus_d2_turret_rear.png) [76.2mm mod. 1902/30](units.rus_d2_turret_rear)
 
+![rus_lct_turret_20mm_left-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rus_lct_turret_20mm_left.png) [Oerlikon 20mm Turret](units.rus_lct_turret_20mm_left)
+
+![rus_lct_turret_20mm_right-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rus_lct_turret_20mm_right.png) [Oerlikon 20mm Turret](units.rus_lct_turret_20mm_right)
+
 ![rus_ni_rifle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rus_ni_rifle.png) [SVT-40 Rifle](units.rus_ni_rifle)
 
 ![rus_platoon_assault-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusppsh.png) [Assault Platoon](units.rus_platoon_assault)
@@ -1294,6 +1326,8 @@ This unit can build the following items:
 ![rusdp-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusdp.png) [DP 28 Light Machinegun](units.rusdp)
 
 ![rusengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusengineer.png) [Engineer](units.rusengineer)
+
+![rusflag-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusflag.png) [rusFlag](units.rusflag)
 
 ![rusg5-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusg5.png) [G-5 torpedo boat with M-8 rocket launcher](units.rusg5)
 
@@ -1451,6 +1485,10 @@ This unit can build the following items:
 
 ![spam_hq-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerflakturmg.png) [Flakturm G](units.spam_hq)
 
+![swe_lct_turret_20mm_left-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swe_lct_turret_20mm_left.png) [Oerlikon 20mm Turret](units.swe_lct_turret_20mm_left)
+
+![swe_lct_turret_20mm_right-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swe_lct_turret_20mm_right.png) [Oerlikon 20mm Turret](units.swe_lct_turret_20mm_right)
+
 ![swe_platoon_assault-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swekpistm3739.png) [Assault Platoon](units.swe_platoon_assault)
 
 ![swe_platoon_at-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepskottm45.png) [Anti-Tank Squad](units.swe_platoon_at)
@@ -1514,6 +1552,8 @@ This unit can build the following items:
 ![sweboforsm36_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweboforsm36_truck.png) [Towed 4cm LvAkan m/36](units.sweboforsm36_truck)
 
 ![sweengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweengineer.png) [Ingenjörer](units.sweengineer)
+
+![sweflag-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweflag.png) [sweFlag](units.sweflag)
 
 ![swegunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swegunyard.png) [Towed Gun Yard](units.swegunyard)
 
@@ -1665,6 +1705,10 @@ This unit can build the following items:
 
 ![swevolvotvc_swevehicleyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevolvotvc.png) [Volvo TVC m/42](units.swevolvotvc_swevehicleyard1)
 
+![us_lct_turret_20mm_left-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/us_lct_turret_20mm_left.png) [Oerlikon 20mm Turret](units.us_lct_turret_20mm_left)
+
+![us_lct_turret_20mm_right-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/us_lct_turret_20mm_right.png) [Oerlikon 20mm Turret](units.us_lct_turret_20mm_right)
+
 ![us_platoon_assault-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usthompson.png) [Assault Platoon](units.us_platoon_assault)
 
 ![us_platoon_at-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usbazooka.png) [Anti-Tank Squad](units.us_platoon_at)
@@ -1722,6 +1766,8 @@ This unit can build the following items:
 ![usdukw-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usdukw.png) [DUKW](units.usdukw)
 
 ![usdukwsupplies-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usdukwsupplies.png) [Unloaded Truck Supplies](units.usdukwsupplies)
+
+![usflag-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usflag.png) [usFlag](units.usflag)
 
 ![usflamethrower-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usflamethrower.png) [M2 Flamethrower](units.usflamethrower)
 

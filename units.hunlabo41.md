@@ -13,7 +13,7 @@ armoured task force in the beach.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 6622 | ![Health][2] Health points | 8713.62891 | ![Armour][106] Front armour | 0 mm |
+| ![Cost][1] Cost | 6622 | ![Health][2] Health points | 47800 | ![Armour][106] Front armour | 0 mm |
 | ![Armour][106] Rear armour | 0 mm | ![Armour][106] Sides armour | 0 mm | ![Armour][106] Top armour | 0 mm |
 
 

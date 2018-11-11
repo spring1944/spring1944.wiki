@@ -57,7 +57,7 @@ accuracy). Stay away from enemy AA.
 | Parameter | Minimum | Maximum | Speed |
 |-----------|---------|---------|-------|
 | ![Heading][101] Heading | -225 º | -135 º | 8 º/s |
-| ![Pitch][102] Pitch | -8.1301041 º | 81.8698959 º | 8 º/s |
+| ![Pitch][102] Pitch | -30.963757 º | 59.0362434 º | 8 º/s |
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
@@ -68,7 +68,7 @@ accuracy). Stay away from enemy AA.
 
 ![Targets][104] Targets: air, para, 
 
-![Damage][105] Damage: armouredplanes = 4.125, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.5, ships = 0.0001, shipturrets = 24.75, unarmouredvehicles = 33, default = 5.5, 
+![Damage][105] Damage: armouredplanes = 4.125, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.5, ships = 0.0001, shipturrets = 14.1428576, unarmouredvehicles = 33, default = 5.5, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

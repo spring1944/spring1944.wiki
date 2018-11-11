@@ -70,13 +70,13 @@ combination of a short range sub-machinegun and grenades.
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
 | ![Range][103] Range | 180 m | ![Explosion][105] Effect radius | 0.5 m |
-| ![Accuracy][104] Inaccuracy | 0.00900172 | ![Accuracy][104] Moving inaccuracy | 0.08149124 |
+| ![Accuracy][104] Inaccuracy | 0.02700223 | ![Accuracy][104] Moving inaccuracy | 0.08149124 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
 | ![Reload][107] Fire rate | 3.52941155 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
 
 ![Targets][104] Targets: deployed, softveh, infantry, para, 
 
-![Damage][105] Damage: armouredplanes = 2.125, armouredvehicles = 14.166666, bunkers = 0.0001, guns = 17, hardships = 0.0001, heavytanks = 0.0001, infantry = 21.25, invincible = 0.0001, lightbuildings = 1.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 2.83333349, ships = 0.0001, shipturrets = 12.75, unarmouredvehicles = 17, default = 2.83333349, 
+![Damage][105] Damage: armouredplanes = 2.125, armouredvehicles = 14.166666, bunkers = 0.0001, guns = 17, hardships = 0.0001, heavytanks = 0.0001, infantry = 21.25, invincible = 0.0001, lightbuildings = 1.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 2.83333349, ships = 0.0001, shipturrets = 7.28571415, unarmouredvehicles = 17, default = 2.83333349, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

@@ -76,7 +76,7 @@ run strategy.
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 1296, armouredvehicles = 1080, bunkers = 810, guns = 972.000061, hardships = 810, heavytanks = 810, infantry = 2430, invincible = 0.0001, lightbuildings = 1296, lighttanks = 810, mediumtanks = 810, mines = 1620, planes = 1620, ships = 1822.5, shipturrets = 1296, unarmouredvehicles = 1620, default = 1620, 
+![Damage][105] Damage: armouredplanes = 1296, armouredvehicles = 1080, bunkers = 810, guns = 972.000061, hardships = 810, heavytanks = 810, infantry = 2430, invincible = 0.0001, lightbuildings = 1296, lighttanks = 810, mediumtanks = 810, mines = 1620, planes = 1620, ships = 1822.5, shipturrets = 972.000061, unarmouredvehicles = 1620, default = 1620, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -104,7 +104,7 @@ run strategy.
 
 ![Targets][104] Targets: air, para, 
 
-![Damage][105] Damage: armouredplanes = 6.25, armouredvehicles = 41.6666641, bunkers = 0.0001, guns = 50, hardships = 0.0001, heavytanks = 0.0001, infantry = 62.5, invincible = 0.0001, lightbuildings = 3.125, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 8.33333397, ships = 0.0001, shipturrets = 37.5, unarmouredvehicles = 50, default = 8.33333397, 
+![Damage][105] Damage: armouredplanes = 6.25, armouredvehicles = 41.6666641, bunkers = 0.0001, guns = 50, hardships = 0.0001, heavytanks = 0.0001, infantry = 62.5, invincible = 0.0001, lightbuildings = 3.125, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 8.33333397, ships = 0.0001, shipturrets = 21.4285717, unarmouredvehicles = 50, default = 8.33333397, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

@@ -2,7 +2,7 @@
 
 ## Weapons
 
-### type38150mml11he
+### haubm06150mml11he
 
 
 
@@ -13,14 +13,14 @@
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
-| ![Range][103] Range | 1140 m | ![Explosion][105] Effect radius | 82.5 m |
+| ![Range][103] Range | 1368 m | ![Explosion][105] Effect radius | 79 m |
 | ![Accuracy][104] Inaccuracy | 0.00900172 | ![Accuracy][104] Moving inaccuracy | 0.04182457 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
-| ![Reload][107] Fire rate | 0.06666667 bullets/s | ![AmmoCost][108] Ammo cost | 63 units/bullet | 
+| ![Reload][107] Fire rate | 0.05555556 bullets/s | ![AmmoCost][108] Ammo cost | 64 units/bullet | 
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 6800, armouredvehicles = 5666.66699, bunkers = 4250, guns = 5100, hardships = 4250, heavytanks = 4250, infantry = 12750, invincible = 0.0001, lightbuildings = 6800, lighttanks = 4250, mediumtanks = 4250, mines = 8500, planes = 8500, ships = 9562.5, shipturrets = 6800, unarmouredvehicles = 8500, default = 8500, 
+![Damage][105] Damage: armouredplanes = 7360, armouredvehicles = 6133.3335, bunkers = 4600, guns = 5520, hardships = 4600, heavytanks = 4600, infantry = 13800, invincible = 0.0001, lightbuildings = 7360, lighttanks = 4600, mediumtanks = 4600, mines = 9200, planes = 9200, ships = 10350, shipturrets = 5520, unarmouredvehicles = 9200, default = 9200, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -30,7 +30,7 @@
 [106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
 [107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.png
 [108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.png
-### type38150mml11smoke
+### haubm06150mml11smoke
 
 
 
@@ -41,10 +41,10 @@
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
-| ![Range][103] Range | 1140 m | ![Explosion][105] Effect radius | 15 m |
+| ![Range][103] Range | 1368 m | ![Explosion][105] Effect radius | 15 m |
 | ![Accuracy][104] Inaccuracy | 0.00900172 | ![Accuracy][104] Moving inaccuracy | 0.04182457 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
-| ![Reload][107] Fire rate | 0.06666667 bullets/s | ![AmmoCost][108] Ammo cost | 63 units/bullet | 
+| ![Reload][107] Fire rate | 0.05555556 bullets/s | ![AmmoCost][108] Ammo cost | 64 units/bullet | 
 
 ![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
 

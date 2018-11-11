@@ -76,11 +76,11 @@ Watch out, mortars are ammo hungry! They can eventually drain your storages...
 | ![Range][103] Range | 390.000031 m | ![Explosion][105] Effect radius | 25 m |
 | ![Accuracy][104] Inaccuracy | 0.04364505 | ![Accuracy][104] Moving inaccuracy | 0.04364505 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
-| ![Reload][107] Fire rate | 0.08333334 bullets/s | ![AmmoCost][108] Ammo cost | 7 units/bullet | 
+| ![Reload][107] Fire rate | 0.08333334 bullets/s | ![AmmoCost][108] Ammo cost | 5 units/bullet | 
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 240, armouredvehicles = 200, bunkers = 150, guns = 180, hardships = 150, heavytanks = 150, infantry = 450, invincible = 0.0001, lightbuildings = 240, lighttanks = 150, mediumtanks = 150, mines = 300, planes = 300, ships = 337.5, shipturrets = 240, unarmouredvehicles = 300, default = 300, 
+![Damage][105] Damage: armouredplanes = 240, armouredvehicles = 200, bunkers = 150, guns = 180, hardships = 150, heavytanks = 150, infantry = 450, invincible = 0.0001, lightbuildings = 240, lighttanks = 150, mediumtanks = 150, mines = 300, planes = 300, ships = 337.5, shipturrets = 180, unarmouredvehicles = 300, default = 300, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -104,7 +104,7 @@ Watch out, mortars are ammo hungry! They can eventually drain your storages...
 | ![Range][103] Range | 390.000031 m | ![Explosion][105] Effect radius | 25 m |
 | ![Accuracy][104] Inaccuracy | 0.04364505 | ![Accuracy][104] Moving inaccuracy | 0.04364505 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
-| ![Reload][107] Fire rate | 0.08333334 bullets/s | ![AmmoCost][108] Ammo cost | 7 units/bullet | 
+| ![Reload][107] Fire rate | 0.08333334 bullets/s | ![AmmoCost][108] Ammo cost | 5 units/bullet | 
 
 ![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
 

@@ -67,7 +67,7 @@ suppresed and destroyed. Keep it away from enemy fire
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 668, armouredvehicles = 556.666687, bunkers = 417.5, guns = 501.000031, hardships = 417.5, heavytanks = 417.5, infantry = 1252.5, invincible = 0.0001, lightbuildings = 668, lighttanks = 417.5, mediumtanks = 417.5, mines = 835, planes = 835, ships = 939.375, shipturrets = 668, unarmouredvehicles = 835, default = 835, 
+![Damage][105] Damage: armouredplanes = 668, armouredvehicles = 556.666687, bunkers = 417.5, guns = 501.000031, hardships = 417.5, heavytanks = 417.5, infantry = 1252.5, invincible = 0.0001, lightbuildings = 668, lighttanks = 417.5, mediumtanks = 417.5, mines = 835, planes = 835, ships = 939.375, shipturrets = 501.000031, unarmouredvehicles = 835, default = 835, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

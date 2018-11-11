@@ -1,6 +1,6 @@
 # ![hun_platoon_mg-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunhmg.png) Machinegun Squad
 
-![Cost][1] Cost: 1150
+![Cost][1] Cost: 1220
 
 This is a team composed by the following members:
 

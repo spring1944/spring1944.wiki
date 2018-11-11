@@ -72,13 +72,13 @@ cloacked scout, because it has a very short sight range.
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
 | ![Range][103] Range | 108.000008 m | ![Explosion][105] Effect radius | 0.5 m |
-| ![Accuracy][104] Inaccuracy | 0 | ![Accuracy][104] Moving inaccuracy | 0.06187886 |
+| ![Accuracy][104] Inaccuracy | 0.00900172 | ![Accuracy][104] Moving inaccuracy | 0.06187886 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
 | ![Reload][107] Fire rate | 0.66666669 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
 
 ![Targets][104] Targets: deployed, softveh, infantry, para, 
 
-![Damage][105] Damage: armouredplanes = 4.375, armouredvehicles = 29.166666, bunkers = 0.0001, guns = 35, hardships = 0.0001, heavytanks = 0.0001, infantry = 43.75, invincible = 0.0001, lightbuildings = 2.1875, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.83333349, ships = 0.0001, shipturrets = 26.25, unarmouredvehicles = 35, default = 5.83333349, 
+![Damage][105] Damage: armouredplanes = 4.375, armouredvehicles = 29.166666, bunkers = 0.0001, guns = 35, hardships = 0.0001, heavytanks = 0.0001, infantry = 43.75, invincible = 0.0001, lightbuildings = 2.1875, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.83333349, ships = 0.0001, shipturrets = 15, unarmouredvehicles = 35, default = 5.83333349, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

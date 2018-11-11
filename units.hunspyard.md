@@ -47,5 +47,7 @@ This unit can build the following items:
 
 ![hun44mbuzoganyveto_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun44mbuzoganyveto_truck.png) [Kfz.69 with 44M Buzogányvető](units.hun44mbuzoganyveto_truck)
 
+![hun40mnimrod-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun40mnimrod.png) [40.M Nimrod](units.hun40mnimrod)
+
 ![hun43mzrynyiii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun43mzrynyiii.png) [43.M Zrynyi II](units.hun43mzrynyiii)
 

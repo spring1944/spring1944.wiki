@@ -71,7 +71,7 @@ armoured task force in the beach.
 
 ![Targets][104] Targets: air, 
 
-![Damage][105] Damage: armouredplanes = 124, armouredvehicles = 103.333336, bunkers = 77.5, guns = 93, hardships = 77.5, heavytanks = 77.5, infantry = 232.5, invincible = 0.0001, lightbuildings = 124, lighttanks = 77.5, mediumtanks = 77.5, mines = 155, planes = 155, ships = 174.375, shipturrets = 124, unarmouredvehicles = 155, default = 155, 
+![Damage][105] Damage: armouredplanes = 124, armouredvehicles = 103.333336, bunkers = 77.5, guns = 93, hardships = 77.5, heavytanks = 77.5, infantry = 232.5, invincible = 0.0001, lightbuildings = 124, lighttanks = 77.5, mediumtanks = 77.5, mines = 155, planes = 155, ships = 174.375, shipturrets = 93, unarmouredvehicles = 155, default = 155, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -99,7 +99,7 @@ armoured task force in the beach.
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 116, armouredvehicles = 96.6666718, bunkers = 72.5, guns = 87, hardships = 72.5, heavytanks = 72.5, infantry = 217.5, invincible = 0.0001, lightbuildings = 116, lighttanks = 72.5, mediumtanks = 72.5, mines = 145, planes = 145, ships = 163.125, shipturrets = 116, unarmouredvehicles = 145, default = 145, 
+![Damage][105] Damage: armouredplanes = 116, armouredvehicles = 96.6666718, bunkers = 72.5, guns = 87, hardships = 72.5, heavytanks = 72.5, infantry = 217.5, invincible = 0.0001, lightbuildings = 116, lighttanks = 72.5, mediumtanks = 72.5, mines = 145, planes = 145, ships = 163.125, shipturrets = 87, unarmouredvehicles = 145, default = 145, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

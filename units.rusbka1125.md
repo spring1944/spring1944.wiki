@@ -19,7 +19,7 @@ This ship can capture buoys, i.e. water flags
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 3312 | ![Health][2] Health points | 5860 | ![Armour][106] Front armour | 0 mm |
+| ![Cost][1] Cost | 2815 | ![Health][2] Health points | 5860 | ![Armour][106] Front armour | 0 mm |
 | ![Armour][106] Rear armour | 0 mm | ![Armour][106] Sides armour | 0 mm | ![Armour][106] Top armour | 0 mm |
 
 

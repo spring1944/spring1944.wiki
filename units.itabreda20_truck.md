@@ -13,7 +13,7 @@ This unit is unarmed until it is not deployed.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 1250 | ![Health][2] Health points | 926.759827 | ![Armour][106] Front armour | 0 mm |
+| ![Cost][1] Cost | 1100 | ![Health][2] Health points | 926.759827 | ![Armour][106] Front armour | 0 mm |
 | ![Armour][106] Rear armour | 0 mm | ![Armour][106] Sides armour | 0 mm | ![Armour][106] Top armour | 0 mm |
 
 
@@ -33,7 +33,7 @@ This unit is unarmed until it is not deployed.
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
-| ![Speed][7] Max speed | 60.75 km/h | ![Turn][8] Turn rate | 35.2000008 º/s |
+| ![Speed][7] Max speed | 48.5999985 km/h | ![Turn][8] Turn rate | 35.2000008 º/s |
 | ![Slope][9] Max slope | 0.09741467 | ![Depth][10] Max water depth | 0.625 m |
 
 

@@ -104,7 +104,7 @@ run strategy.
 
 ![Targets][104] Targets: building, infantry, deployed, 
 
-![Damage][105] Damage: armouredplanes = 176, armouredvehicles = 146.666672, bunkers = 110, guns = 132, hardships = 110, heavytanks = 110, infantry = 330, invincible = 0.0001, lightbuildings = 176, lighttanks = 110, mediumtanks = 110, mines = 220, planes = 220, ships = 247.5, shipturrets = 176, unarmouredvehicles = 220, default = 220, 
+![Damage][105] Damage: armouredplanes = 176, armouredvehicles = 146.666672, bunkers = 110, guns = 132, hardships = 110, heavytanks = 110, infantry = 330, invincible = 0.0001, lightbuildings = 176, lighttanks = 110, mediumtanks = 110, mines = 220, planes = 220, ships = 247.5, shipturrets = 132, unarmouredvehicles = 220, default = 220, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

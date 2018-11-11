@@ -14,7 +14,7 @@ the power of infantry behind the enemy lines..
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 3900 | ![Health][2] Health points | 1671.92651 | ![Armour][106] Front armour | 0 mm |
+| ![Cost][1] Cost | 3900 | ![Health][2] Health points | 1900 | ![Armour][106] Front armour | 0 mm |
 | ![Armour][106] Rear armour | 0 mm | ![Armour][106] Sides armour | 0 mm | ![Armour][106] Top armour | 0 mm |
 
 

@@ -47,5 +47,7 @@ This unit can build the following items:
 
 ![hun44mbuzoganyveto_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun44mbuzoganyveto_truck.png) [Kfz.69 with 44M Buzogányvető](units.hun44mbuzoganyveto_truck)
 
+![hun40mnimrod-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun40mnimrod.png) [40.M Nimrod](units.hun40mnimrod)
+
 ![hunhetzer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunhetzer.png) [Sd.Kfz. 138/2 JagdPanzer 38 Hetzer](units.hunhetzer)
 

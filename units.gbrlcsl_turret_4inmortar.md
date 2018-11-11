@@ -23,7 +23,7 @@ suppresed and destroyed. Keep it away from enemy fire
 
 ![Armor][105] Damaged as: shipturrets
 
-![Ammo][11] Max ammo: 10
+![Ammo][11] Max ammo: 4
 
 ## Line of sight
 

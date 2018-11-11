@@ -80,7 +80,7 @@ Watch out, mortars are ammo hungry! They can eventually drain your storages...
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 640, armouredvehicles = 533.333374, bunkers = 400, guns = 480.000031, hardships = 400, heavytanks = 400, infantry = 1200, invincible = 0.0001, lightbuildings = 640, lighttanks = 400, mediumtanks = 400, mines = 800, planes = 800, ships = 900, shipturrets = 640, unarmouredvehicles = 800, default = 800, 
+![Damage][105] Damage: armouredplanes = 640, armouredvehicles = 533.333374, bunkers = 400, guns = 480.000031, hardships = 400, heavytanks = 400, infantry = 1200, invincible = 0.0001, lightbuildings = 640, lighttanks = 400, mediumtanks = 400, mines = 800, planes = 800, ships = 900, shipturrets = 480.000031, unarmouredvehicles = 800, default = 800, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

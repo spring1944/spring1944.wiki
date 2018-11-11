@@ -1,6 +1,6 @@
 # ![gbr_platoon_mg-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbren.png) Machinegun Squad
 
-![Cost][1] Cost: 1050
+![Cost][1] Cost: 1280
 
 This is a team composed by the following members:
 
