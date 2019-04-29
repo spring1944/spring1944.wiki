@@ -1,6 +1,6 @@
 [[/images/header.png]]
 
-**Spring:1944** is a free, open source (See [License.txt file](docs/License.txt)) WWII themed 3D multiplayer game based on the libre SpringRTS Engine. Our goal is to create a game that is as realistic as possible while still being fun and accessible to play. Games on average take 40 minutes and feature up to 6 factions battling to the last man standing. All factions are complete with several types of infantry, towed and self-propelled guns, normal and rocket artillery, tanks, aircraft and littoral naval assets. The game supports big matches with thousands of units and double digit player counts.
+**Spring:1944** is a free, open source (See [License.txt file](docs/License.txt)) WWII themed 3D multiplayer game based on the libre SpringRTS Engine. Our goal is to create a game that is as realistic as possible while still being fun and accessible to play. Games on average take 40 minutes and feature up to 8 factions battling to the last man standing. All factions are complete with several types of infantry, towed and self-propelled guns, normal and rocket artillery, tanks, aircraft and littoral naval assets. The game supports big matches with thousands of units and double digit player counts.
 
 Latest version of the game lets you play either as one of the axis powers (Germany, Italy, Japan, Hungary), or one of the allies (Great Britain, Soviet Union, United States), or even the Sweeden neutral faction. Of course you can team all of them together as there is no limit to which factions can play in the same in-game alliance.
 
@@ -8,11 +8,11 @@ Latest version of the game lets you play either as one of the axis powers (Germa
 
 # How to play
 
-4 simple steps are required to start playing **Spring:1944...
+4 simple steps are required to start playing **Spring:1944**:
 
-## Install springlobby
+## Install Springlobby
 
-To start playing you should install [SpringLobby](http://springlobby.info/). Windows users may download and install it from the [web page](http://springlobby.info/), while almost all Linux users can install it directly from the distro repositories. For instance, in Debian based distributions (like Ubuntu or Mint) you may type:
+To start playing install [SpringLobby](http://springlobby.info/), the official lobby client for the spring lobby. It will handle downloading of Spring:1944 and everything else. Windows users may download and install it from the [web page](http://springlobby.info/), while almost all Linux users can install it directly from their distro repositories. For instance, in Debian based distributions (like Ubuntu or Mint) you may type:
 
 ```
 sudo apt-get install springlobby
@@ -26,20 +26,13 @@ sudo pacman -Sy springlobby
 
 ## Create a Spring account
 
-When [SpringLobby](http://springlobby.info/) is already installed you can create a new Spring user account just launching it, as can be appreciated in the following figure:
+After [Springlobby](http://springlobby.info/) is installed and launched, you can create a new spring lobby user account:
 
 [[/images/register.png]]
 
-No email confirmation is required.
-
 ## Head to one of the rooms
 
-Currently there are 2 official rooms to play **S:1944**
-
-* S:1944 Stable! (World War Two game) [2]
-* S:1944 Stable! (World War Two game) [3]
-
-Please, head to one of them just moving to **Battlelist** tab, and making double click on the appropiate room:
+There are usually two or more official rooms for playing the stable version of **Spring:1944** and one or two development rooms, as shown on the **Battlelist** tab. You can join by double clicking on one of them:
 
 [[/images/s44_dev_room.png]]
 
@@ -47,28 +40,29 @@ Please, head to one of them just moving to **Battlelist** tab, and making double
 
 [[/images/s44_dev_room_download.png]]
 
-And will join the game room! Be patient as SpringLobby downloads the appropriate engine and game versions and the required map. While waiting for the downloads to complete (about 300MB), you can check out our [old official website](http://spring1944.net), and the [in-progress new one](https://spring1944.github.io).
+And will join the game room! Be patient as SpringLobby downloads the appropriate engine and game versions and the required map. While waiting for the downloads to complete (about 300MB), you can check out our [official website](http://spring1944.net).
 
 ## Wait for other players
 
 Now you must wait for other players. Sometimes it would take some time... Don't despair... it'll come, eventually...
+If none come, then seek us out during european evenings or on the s44 channel (in Tools->Join channel type s44).
 
 # Notes:
 
 ## Important links:
 
-* **Official websites**: [old](http://spring1944.net) and [new](https://spring1944.github.io)
-* **IRC**: (live help) freenode #spring1944 (irc.freenode.net) [click here (webchat)](https://webchat.freenode.net/?channels=%23spring1944)
-* **Matrix**: (live help) Matrix channel s44 [click here for webchat](https://riot.im/app/#/room/#s44:matrix.org)
-* **Forum**: [springrts community subforum](https://springrts.com/phpbb/viewforum.php?f=45) and [our dedicated forum](https://discuss.s44.eu/)
-* **Wiki**: [main](http://spring1944.net/wiki/index.php?title=Main_Page) and [new](https://github.com/spring1944/spring1944/wiki)
+* **Official website**: http://spring1944.net
+* **IRC** (live help): #s44 on Freenode (irc.freenode.net) [click here (webchat)](https://webchat.freenode.net/?channels=%23spring1944)
+* **Matrix** (live help): Matrix channel s44 [click here for webchat](https://riot.im/app/#/room/#s44:matrix.org)
+* **Forum**: [our dedicated forum](https://discuss.s44.eu/) and the [springrts community subforum](https://springrts.com/phpbb/viewforum.php?f=45)
+* **Wiki**: https://github.com/spring1944/spring1944/wiki
 * **Github**: [link](https://github.com/spring1944)
-* **Game demo repository**: [here](http://replays.springrts.com/browse/?game_pref=5) and [here](https://think.nsupdate.info/s44/autohosts/demos)
+* **Game demo repository**: [here](http://replays.springrts.com/browse/?game_pref=5) [bulk downloads here](https://think.nsupdate.info/s44/autohosts/demos)
 
 ## Minimum system requirements:
 
-* Mid-range x86 64-bit machine built in this decade.
-* GNU/Linux, Windows or (depending on your skill level) Mac OS X.
+* Mid-range x86 64-bit game machine built in the last 8 or so years.
+* GNU/Linux, Windows or (depending on your skill level - manual engine downloads on the forum) Mac OS X.
 
 ## Looking for help, or contact other players
 
@@ -112,4 +106,4 @@ However, some additional postprocessing effects can be enabled/disabled directly
 
 # Developers guide
 
-Developing: first install Spring. Then, in your Spring data directory (`~/.spring/` or `Documents & Settings/Games/Spring`), clone this repo into `games/Sll44Main.sdd`. Hack away!
+Developing: first install Spring. Then, in your Spring data directory (`~/.spring/` or `Documents & Settings/Games/Spring`), clone this repo into `games/S1944Main.sdd`. Use tools->reload maps&games and select Spring:1944 dev-$VERSION as the game. Hack away!
