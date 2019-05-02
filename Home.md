@@ -24,7 +24,7 @@ Or in Arch-Linux based distributions (like Antergos or Manjaro) you may type:
 sudo pacman -Sy springlobby
 ```
 
-## Create a Spring account
+## Create a Spring lobby account
 
 After [Springlobby](http://springlobby.info/) is installed and launched, you can create a new spring lobby user account:
 
