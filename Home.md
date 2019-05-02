@@ -30,6 +30,10 @@ After [Springlobby](http://springlobby.info/) is installed and launched, you can
 
 [[/images/register.png]]
 
+## Join our chat room
+
+In the Edit menu, pick "Autojoin channels" and add "s44" to the list of channels. Press OK and you will be joined to our chat room.
+
 ## Head to one of the rooms
 
 There are usually two or more official rooms for playing the stable version of **Spring:1944** and one or two development rooms, as shown on the **Battlelist** tab. You can join by double clicking on one of them:
@@ -41,6 +45,8 @@ There are usually two or more official rooms for playing the stable version of *
 [[/images/s44_dev_room_download.png]]
 
 And will join the game room! Be patient as SpringLobby downloads the appropriate engine and game versions and the required map. While waiting for the downloads to complete (about 300MB), you can check out our [official website](http://spring1944.net).
+
+If you have problems downloading, check your antivirus. In any case, inform us in the s44 channel, that you joined earlier.
 
 ## Wait for other players
 
