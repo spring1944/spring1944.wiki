@@ -78,7 +78,7 @@ In addition it can carry troops and usually has a machinegun, this makes it an e
 * **infrantry landing boat**
 * **tank landing boat**
 * **factories**: these are the providers you start with.
-They are essential for giving newly-built units their initial ordinance load.
+They are essential for giving newly-built units their initial ordnance load.
 You may want to set your factories destination to still be within range of the supply so they dont go into battle almost empty.
 * **deployed transport trucks**: in every factory except tank yards there is a unit called a truck, which costs about 500 command.
 To use it, build it, then send it of to some map area and press the deploy button.
