@@ -1,10 +1,12 @@
 [[/images/header.png]]
 
-**Spring:1944** is a free, open source (See [License.txt file](docs/License.txt)) WWII themed 3D multiplayer game based on the libre SpringRTS Engine. Our goal is to create a game that is as realistic as possible while still being fun and accessible to play. Games on average take 40 minutes and feature up to 8 factions battling to the last man standing. All factions are complete with several types of infantry, towed and self-propelled guns, normal and rocket artillery, tanks, aircraft and littoral naval assets. The game supports big matches with thousands of units and double digit player counts.
+**Spring:1944** is a gratis libre software game with non-commercial assets (see [License.txt file](docs/License.txt)) WWII themed 3D multiplayer game based on the libre SpringRTS Engine. A game as realistic as possible, while still being fun and accessible to play.
 
-Latest version of the game lets you play either as one of the axis powers (Germany, Italy, Japan, Hungary), or one of the allies (Great Britain, Soviet Union, United States), or even the Sweeden neutral faction. Of course you can team all of them together as there is no limit to which factions can play in the same in-game alliance.
+Games on average take 40 minutes and feature up to 8 factions battling to the last man standing. All factions are complete with several types of infantry, towed and self-propelled guns, normal and rocket artillery, tanks, aircraft and littoral naval assets. The game supports big matches with thousands of units and double digit player counts.
 
-**Spring:1944** is a full featured game with complex in-game mechanics. To learn more about them we have prepared commented replays, which can be watched [here](https://www.youtube.com/channel/UCuL4DSXgglXR_4LF53HZSZw).
+The latest version of the game lets you play either as one of the axis powers (Germany, Italy, Japan, Hungary), or one of the allies (Great Britain, Soviet Union, United States), or even the Swedish neutral faction. Of course you can team all of them together as there is no limit to which factions can play in the same in-game alliance.
+
+**Spring:1944** is a full featured game with complex in-game mechanics. To learn more about, peruse the commented replays [here](https://www.youtube.com/channel/UCuL4DSXgglXR_4LF53HZSZw).
 
 # How to play
 
@@ -12,7 +14,7 @@ Latest version of the game lets you play either as one of the axis powers (Germa
 
 ## Install Springlobby
 
-To start playing install [SpringLobby](http://springlobby.info/), the official lobby client for the spring lobby. It will handle downloading of Spring:1944 and everything else. Windows users may download and install it from the [web page](http://springlobby.info/), while almost all Linux users can install it directly from their distro repositories. For instance, in Debian based distributions (like Ubuntu or Mint) you may type:
+[SpringLobby](http://springlobby.info/) is the official Spring lobby client. It will handle downloading Spring:1944 and everything else. Windows users may download and install it from the [web page](http://springlobby.info/), while almost all GNU/Linux users can install it directly from their distro repositories. For instance, in Debian based distributions (like Ubuntu or Mint) you may type:
 
 ```
 sudo apt-get install springlobby
@@ -26,17 +28,17 @@ sudo pacman -Sy springlobby
 
 ## Create a Spring lobby account
 
-After [Springlobby](http://springlobby.info/) is installed and launched, you can create a new spring lobby user account:
+After [SpringLobby](http://springlobby.info/) is installed and launched, you can create a new spring lobby user account:
 
 [[/images/register.png]]
 
 ## Join our chat room
 
-In the Edit menu, pick "Autojoin channels" and add "s44" to the list of channels. Press OK and you will be joined to our chat room.
+In the Edit menu, pick "Autojoin channels" and add "s44" to the list of channels. Press "OK" and you will join the chatroom.
 
 ## Head to one of the rooms
 
-There are usually two or more official rooms for playing the stable version of **Spring:1944** and one or two development rooms, as shown on the **Battlelist** tab. You can join by double clicking on one of them:
+There are usually two or more official rooms for playing the stable version of **Spring:1944**, and one or two development rooms, as shown on the **Battlelist** tab. You can join by double-clicking on one of them:
 
 [[/images/s44_dev_room.png]]
 
@@ -44,72 +46,73 @@ There are usually two or more official rooms for playing the stable version of *
 
 [[/images/s44_dev_room_download.png]]
 
-And will join the game room! Be patient as SpringLobby downloads the appropriate engine and game versions and the required map. While waiting for the downloads to complete (about 300MB), you can check out our [official website](http://spring1944.net).
+And will join the game-room! Be patient as SpringLobby downloads the appropriate engine and game versions and the required map. While waiting for the downloads to complete (about 300 MB), you can check out our [official website](http://spring1944.net).
 
 If you have problems downloading, check your antivirus. In any case, inform us in the s44 channel, that you joined earlier.
 
 ## Wait for other players
 
-Now you must wait for other players. Sometimes it would take some time... Don't despair... it'll come, eventually...
-If none come, then seek us out during european evenings or on the s44 channel (in Tools->Join channel type s44).
+Now you must wait for other players. Sometimes it would take some time… Don't despair… it'll come, eventually…
+
+If you are forever alone, seek us out during European evenings or on the s44 channel (in Tools → Join channel type "s44").
 
 # Notes:
 
 ## Important links:
 
 * **Official website**: http://spring1944.net
-* **IRC** (live help): #s44 on Freenode (irc.freenode.net) [click here (webchat)](https://webchat.freenode.net/?channels=%23spring1944)
+* **IRC** (live help): #s44 on freenode (irc.freenode.net) [click here (webchat)](https://webchat.freenode.net/?channels=%23spring1944)
 * **Matrix** (live help): Matrix channel s44 [click here for webchat](https://riot.im/app/#/room/#s44:matrix.org)
 * **Forum**: [our dedicated forum](https://discuss.s44.eu/) and the [springrts community subforum](https://springrts.com/phpbb/viewforum.php?f=45)
 * **Wiki**: https://github.com/spring1944/spring1944/wiki
-* **Github**: [link](https://github.com/spring1944)
+* **GitHub**: [link](https://github.com/spring1944)
 * **Game demo repository**: [here](http://replays.springrts.com/browse/?game_pref=5) [bulk downloads here](https://think.nsupdate.info/s44/autohosts/demos)
 
 ## Minimum system requirements:
 
 * Mid-range x86 64-bit game machine built in the last 8 or so years.
-* GNU/Linux, Windows or (depending on your skill level - manual engine downloads on the forum) Mac OS X.
+* GNU/Linux, Windows or (depending on your skill level - manual engine downloads on the forum) macOS.
 
 ## Looking for help, or contact other players
 
-If you find yourself alone, come into our lobby chat channel and do not hesitate to ask for a game. To do that you can use [SpringLobby](http://springlobby.info/) IRC client, by clicking *Tools/Join Channel...*:
+If you find yourself to be alone, come to our lobby chat channel and do not hesitate to ask for a game. To do that you can use [SpringLobby](http://springlobby.info/) IRC client, by clicking *Tools/Join Channel…*:
 
 [[/images/s44_irc_join.png]]
 
-To make [SpringLobby](http://springlobby.info/) autoconnect to the channel at start use *Edit/Autojoin channels*:
+To make [SpringLobby](http://springlobby.info/) auto-connect to the channel right away, use *Edit/Autojoin channels*:
 
 [[/images/s44_irc_autojoin.png]]
 
 After joining the channel, you can chat at tab **Chat**.
 
-We can usually be found every evening (GMT) in the development room where you can join us in testing two new factions: Hungary has been added to the axis team and Sweden is available to those who would rather not to pick sides in this war.
+We can usually be found every evening (GMT) in the development room where you can join us in testing two new factions: Hungary has been added to the axis team and Sweden is available to those who would rather not to pick sides in the war.
 
 ## Executable not found annoying bug
 
-Some versions of [SpringLobby](http://springlobby.info/) have an annoying error that makes impossible to launch the game, reporting the following message in a constant basis:
+Some versions of [SpringLobby](http://springlobby.info/) have an annoying error making it impossible to launch the game, reporting the following message on a constant basis:
 
 [[/images/springlobby_annoyingbug.png]]
 
 *The spring executable version "was not found at the set location", please re-check.*
 
-To fix that, just simply restart springlobby. If you are about to start an online game, don't worry, after that you can join the same room, and press **Start** button to enter the game again.
+To fix that, just simply restart SpringLobby. If you are about to start an online game, don't worry, after that you can join the same room, and press the **Start** button to enter the game again.
 
 ## Boosting graphics
 
-The most relevant [Spring](https://springrts.com) setting can be edited directly at [SpringLobby](http://springlobby.info/), by clicking on Edit/Spring settings:
+The most relevant [Spring](https://springrts.com) setting can be edited directly at [SpringLobby](http://springlobby.info/), by clicking "Edit/Spring settings":
 
 [[/images/spring_settings.png]]
 
-However, some additional postprocessing effects can be enabled/disabled directly in game, like "Screen Space Ambient Occlusion" and "Color Correction". Just press F11 while in game, and click over them to enable/disable ("Screen Space Ambient Occlusion" may require to quit and restart the game):
+However, some additional post-processing effects can be turned on/off directly in game, like "Screen Space Ambient Occlusion" and "Color Correction". Just press F11 while in game, and click over them to turn on/off ("Screen Space Ambient Occlusion" may require quitting and restarting the game):
 
 [[/images/postprocessing_effects.png]]
 
 ## Other:
 
 * You can of course use other lobbies like [Weblobby](http://weblobby.springrts.com/) or [flobby](https://github.com/cleanrock/flobby) (GNU/Linux only).
-* If you cannot zoom, type /viewta into in-game chat or press ctrl+f2.
-* To players using Radeon cards: if you experience crashes, try turning off "forced shaders" in springsettings.
+* If you cannot zoom, type /viewta into in-game chat or press Ctrl+F2.
+* To players using Radeon cards: If you experience crashes, try turning off "forced shaders" in springsettings.
 
 # Developers guide
 
-Developing: first install Spring. Then, in your Spring data directory (`~/.spring/` or `Documents & Settings/Games/Spring`), clone this repo into `games/S1944Main.sdd`. Use tools->reload maps&games and select Spring:1944 dev-$VERSION as the game. Hack away!
+Developing: First install Spring. Then, in your Spring data directory (`~/.spring/` or `Documents & Settings/Games/Spring`), clone this repo into `games/S1944Main.sdd`. Use "Tools" → "Reload maps&games" and select "Spring:1944 dev-$VERSION" as the game. Hack away!
