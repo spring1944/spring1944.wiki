@@ -12,7 +12,7 @@ The latest version of the game lets you play either as one of the axis powers (G
 
 4 simple steps are required to start playing **Spring:1944**:
 
-## Install Springlobby
+## Install SpringLobby
 
 [SpringLobby](http://springlobby.info/) is the official Spring lobby client. It will handle downloading Spring:1944 and everything else. Windows users may download and install it from the [web page](http://springlobby.info/), while almost all GNU/Linux users can install it directly from their distro repositories. For instance, in Debian based distributions (like Ubuntu or Mint) you may type:
 
@@ -26,13 +26,13 @@ Or in Arch-Linux based distributions (like Antergos or Manjaro) you may type:
 sudo pacman -Sy springlobby
 ```
 
-## Create a Spring lobby account
+## Create a SpringLobby account
 
 After [SpringLobby](http://springlobby.info/) is installed and launched, you can create a new spring lobby user account:
 
 [[/images/register.png]]
 
-## Join our chat room
+## Join our chatroom
 
 In the Edit menu, pick "Autojoin channels" and add "s44" to the list of channels. Press "OK" and you will join the chatroom.
 
