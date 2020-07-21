@@ -31,14 +31,17 @@ Factories cannot be assisted by builders. Below are some informative command dra
 | Unit | Command points per second max |
 |------|--------------------------|
 | Engineer               | 15  |
-| Barracks               | 15  |
+| Engineer Vehicle       | 30  |
+| Barracks               | 20  |
 | Headquarters           | 20  |
-| Towed gun factory      | 50  |
+| Towed Gun Yard         | 30  |
+| Towed Gun Yard (Self-Propelled & Tank Destroyer) | 50  |
+| Towed Gun Yard (Long-Range Artillery) | 75  |
 | Vehicle yard           | 30  |
 | Radar (aeroplanes)     | 100 |
 | Boat yard              | 75  |
 | Upgraded boat yard     | 100 |
-| Tank yard              | 100 |
+| Tank yard              | 75 |
 
 ## 2) LOGISTICS
 
