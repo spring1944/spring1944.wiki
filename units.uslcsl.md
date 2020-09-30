@@ -33,13 +33,13 @@ This ship can capture buoys, i.e. water flags
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 300 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 180 | ![AirLOS][5] Air detection | 600 | ![SeismicLOS][6] Noise detection | 0 |
 
 ## Motion
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![Speed][7] Max speed | 24.2999992 km/h | ![Turn][8] Turn rate | 11.1999998 º/s | ![Depth][10] Min water depth | 2 m |
+| ![Speed][7] Max speed | 24.2999992 km/h | ![Turn][8] Turn rate | 11.1999998 º/s | ![Depth][10] Min water depth | 10 m |
 
 
 [1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png

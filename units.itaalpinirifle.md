@@ -1,4 +1,4 @@
-# ![itaalpinirifle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaalpinirifle.png) Carcano Mod.91/38 Rifle
+# ![itaalpinirifle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaalpinirifle.png) Breda Mod. 1935 PG Rifle
 
 ## Introduction
 
@@ -34,7 +34,7 @@ be only carried out in a dramatically short range.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 840 |
+| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 840 |
 
 ## Motion
 
@@ -60,7 +60,7 @@ be only carried out in a dramatically short range.
 
 ## Weapons
 
-### mod91
+### breda_35pg
 
 
 
@@ -71,14 +71,14 @@ be only carried out in a dramatically short range.
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
-| ![Range][103] Range | 366 m | ![Explosion][105] Effect radius | 0.5 m |
-| ![Accuracy][104] Inaccuracy | 0.01755268 | ![Accuracy][104] Moving inaccuracy | 0.06187886 |
+| ![Range][103] Range | 368.400024 m | ![Explosion][105] Effect radius | 0.5 m |
+| ![Accuracy][104] Inaccuracy | 0.01665263 | ![Accuracy][104] Moving inaccuracy | 0.06187886 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
-| ![Reload][107] Fire rate | 0.38461539 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
+| ![Reload][107] Fire rate | 0.66666669 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
 
 ![Targets][104] Targets: deployed, softveh, infantry, para, 
 
-![Damage][105] Damage: armouredplanes = 3.75, armouredvehicles = 25, bunkers = 0.0001, guns = 30, hardships = 0.0001, heavytanks = 0.0001, infantry = 37.5, invincible = 0.0001, lightbuildings = 1.875, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5, ships = 0.0001, shipturrets = 12.8571434, unarmouredvehicles = 30, default = 5, 
+![Damage][105] Damage: armouredplanes = 3.33333325, armouredvehicles = 25, bunkers = 0.0001, guns = 30, hardships = 0.0001, heavytanks = 0.0001, infantry = 37.5, invincible = 0.0001, lightbuildings = 1.875, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 20, ships = 2.39999986, shipturrets = 12.8571434, unarmouredvehicles = 30, default = 5, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -104,7 +104,7 @@ be only carried out in a dramatically short range.
 | ![Penetration][106] Penetration (100m) | 25 mm | ![Penetration][106] Penetration (1000m) | 25 mm |
 | ![Reload][107] Fire rate | 0.125 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
 
-![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
+![Targets][104] Targets: infantry, softveh, 
 
 ![Damage][105] Damage: armouredplanes = 880, armouredvehicles = 880, bunkers = 880, guns = 660, hardships = 880, heavytanks = 352, infantry = 2640, invincible = 0.0001, lightbuildings = 586.666687, lighttanks = 352, mediumtanks = 352, mines = 880, planes = 880, ships = 1760, shipturrets = 1760, unarmouredvehicles = 880, default = 880, 
 
@@ -132,7 +132,7 @@ be only carried out in a dramatically short range.
 | ![Penetration][106] Penetration (100m) | 59 mm | ![Penetration][106] Penetration (1000m) | 59 mm |
 | ![Reload][107] Fire rate | 0.08333334 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
 
-![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
+![Targets][104] Targets: deployed, openveh, ship, building, hardveh, 
 
 ![Damage][105] Damage: armouredplanes = 2040, armouredvehicles = 3060, bunkers = 8160, guns = 2550, hardships = 2040, heavytanks = 1020, infantry = 2720, invincible = 0.0001, lightbuildings = 3060, lighttanks = 2040, mediumtanks = 1530, mines = 2040, planes = 2040, ships = 3060, shipturrets = 3060, unarmouredvehicles = 4080, default = 2040, 
 

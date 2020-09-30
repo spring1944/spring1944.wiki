@@ -19,7 +19,7 @@ suppresed and destroyed. Keep it away from enemy fire
 | ![Armour][106] Rear armour | 0 mm | ![Armour][106] Sides armour | 0 mm | ![Armour][106] Top armour | 0 mm |
 
 
-![Category][104] Targeted as: deployed, turret, minetrigger, ship, 
+![Category][104] Targeted as: turret, minetrigger, ship, 
 
 ![Armor][105] Damaged as: shipturrets
 
@@ -29,7 +29,7 @@ suppresed and destroyed. Keep it away from enemy fire
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 300 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 180 | ![AirLOS][5] Air detection | 600 | ![SeismicLOS][6] Noise detection | 0 |
 
 
 [1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
@@ -65,9 +65,9 @@ suppresed and destroyed. Keep it away from enemy fire
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
 | ![Reload][107] Fire rate | 0.2857143 bullets/s | ![AmmoCost][108] Ammo cost | 12 units/bullet | 
 
-![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
+![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
 
-![Damage][105] Damage: armouredplanes = 1060, armouredvehicles = 883.333374, bunkers = 662.5, guns = 795.000061, hardships = 662.5, heavytanks = 662.5, infantry = 1987.5, invincible = 0.0001, lightbuildings = 1060, lighttanks = 662.5, mediumtanks = 662.5, mines = 1325, planes = 1325, ships = 1490.625, shipturrets = 795.000061, unarmouredvehicles = 1325, default = 1325, 
+![Damage][105] Damage: armouredplanes = 795.000061, armouredvehicles = 662.5, bunkers = 662.5, guns = 795.000061, hardships = 662.5, heavytanks = 441.666687, infantry = 1987.5, invincible = 0.0001, lightbuildings = 1060, lighttanks = 441.666687, mediumtanks = 441.666687, mines = 1325, planes = 1325, ships = 2839.28564, shipturrets = 795.000061, unarmouredvehicles = 1325, default = 1325, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

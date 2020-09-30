@@ -15,11 +15,9 @@ run strategy.
 
 ## Structural details
 
-| Parameter | Value | Parameter | Value | Parameter | Value |
-|-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 1350 | ![Health][2] Health points | 1365.86206 | ![Armour][106] Front armour | 35 mm |
-| ![Armour][106] Rear armour | 16 mm | ![Armour][106] Sides armour | 17 mm | ![Armour][106] Top armour | 10 mm |
-
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Cost][1] Cost | 1350 | ![Health][2] Health points |1365.86206 |
 
 ![Category][104] Targeted as: minetrigger, hardveh, 
 
@@ -27,11 +25,30 @@ run strategy.
 
 ![Ammo][11] Max ammo: 8
 
+
+### Base armour
+
+| ![Armour][106] Front armour | 30 mm | ![ArmourSlope][107] Front armour slope | 11 º |
+| ![Armour][106] Rear armour | 15 mm | ![ArmourSlope][107] Rear armour slope | 1 º |
+| ![Armour][106] Sides armour | 15 mm | ![ArmourSlope][107] Sides armour slope | 11 º |
+| ![Armour][106] Top armour | 10 mm | ![ArmourSlope][107] Top armour slope | 0 º |
+
+
+### Turret armour
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Armour][106] Front armour | 40 mm | ![ArmourSlope][107] Front armour slope | 12 º |
+| ![Armour][106] Rear armour | 15 mm | ![ArmourSlope][107] Rear armour slope | 16 º |
+| ![Armour][106] Sides armour | 15 mm | ![ArmourSlope][107] Sides armour slope | 20 º |
+| ![Armour][106] Top armour | 10 mm | ![ArmourSlope][107] Top armour slope | 0 º |
+
+
 ## Line of sight
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 75 | ![AirLOS][5] Air detection | 600 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 75 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 0 |
 
 ## Motion
 
@@ -55,7 +72,7 @@ run strategy.
 [104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
 [105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
 [106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
-
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/armor_slope.png
 ## Weapons
 
 ### l6lanciafiamme
@@ -72,7 +89,7 @@ run strategy.
 | ![Range][103] Range | 180 m | ![Explosion][105] Effect radius | 44 m |
 | ![Accuracy][104] Inaccuracy | 0 | ![Accuracy][104] Moving inaccuracy | 0 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
-| ![Reload][107] Fire rate | 5 bullets/s | ![AmmoCost][108] Ammo cost | 4 units/bullet | 
+| ![Reload][107] Fire rate | 5 bullets/s | ![AmmoCost][108] Ammo cost | 2 units/bullet | 
 
 ![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
 

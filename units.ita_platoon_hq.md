@@ -1,6 +1,6 @@
 # ![ita_platoon_hq-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itarifle.png) Rifle Squad
 
-![Cost][1] Cost: 580
+![Cost][1] Cost: 522
 
 This is a team composed by the following members:
 

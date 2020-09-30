@@ -15,11 +15,9 @@ instead.
 
 ## Structural details
 
-| Parameter | Value | Parameter | Value | Parameter | Value |
-|-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 900 | ![Health][2] Health points | 1733.89343 | ![Armour][106] Front armour | 13 mm |
-| ![Armour][106] Rear armour | 8 mm | ![Armour][106] Sides armour | 13 mm | ![Armour][106] Top armour | 0 mm |
-
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Cost][1] Cost | 900 | ![Health][2] Health points |1733.89343 |
 
 ![Category][104] Targeted as: minetrigger, openveh, 
 
@@ -27,11 +25,30 @@ instead.
 
 
 
+
+### Base armour
+
+| ![Armour][106] Front armour | 12 mm | ![ArmourSlope][107] Front armour slope | 60 º |
+| ![Armour][106] Rear armour | 12 mm | ![ArmourSlope][107] Rear armour slope | -33 º |
+| ![Armour][106] Sides armour | 13 mm | ![ArmourSlope][107] Sides armour slope | -15 º |
+| ![Armour][106] Top armour | 6 mm | ![ArmourSlope][107] Top armour slope | 0 º |
+
+<!--
+### Turret armour
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Armour][106] Front armour | {frontTurretArmour} mm | ![ArmourSlope][107] Front armour slope | {frontTurretArmourSlope} º |
+| ![Armour][106] Rear armour | {rearTurretArmour} mm | ![ArmourSlope][107] Rear armour slope | {rearTurretArmourSlope} º |
+| ![Armour][106] Sides armour | {sideTurretArmour} mm | ![ArmourSlope][107] Sides armour slope | {sideTurretArmourSlope} º |
+| ![Armour][106] Top armour | {topTurretArmour} mm | ![ArmourSlope][107] Top armour slope | {topTurretArmourSlope} º |
+-->
+
 ## Line of sight
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 90 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 90 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 0 |
 
 ## Motion
 
@@ -55,4 +72,4 @@ instead.
 [104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
 [105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
 [106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
-
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/armor_slope.png

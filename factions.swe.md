@@ -2,22 +2,22 @@
 
 ## Introduction
 
-Even Sweden built an army for an eventual geopolitical change that would force it to enter in the war, actually the government achieved neutrality during the whole conflict, making in fact some concessions in favor of both Allies and Axis.
+Even Sweden built an army for an eventual geopolitical change that enforce it to enter in the war, actually the goverment achieved to kept neutral during the whole conflict, making in fact some concessions in favor of both, Allies and Axis.
 
-It is noteworthy that Sweden and Norway supported Finland in the Winter War against the Soviet invasion.
+Said that, is notyworthy that Sweden supported Finland in the Winter War against the Soviet troops.
 
 ## Strengths
 
 Sweden have probably one of the best infantry, well supported by great field guns.
 Sweden also enjoys a costly but very effective air force and landing support naval series combat boats.
 
-Finally, Swedish structures can be packed and moved to a different place, either to retreat from enemy fire, or to gain improved strategical configuration.
+Finally, Sweden structures can be packed and moved to a different place, either to run away of enemy fire, or to get a better strategical configuration.
 
 ## Weakness
 
 A poorly developed tanks industry leads Sweden forces to a very bad position when the fight evolves in a heavily armoured confrontation, that can be only  balanced by a dense guns distribution planned in detail, or by the great air support.
 
-Unfortunately, guns are consuming ammo quite fast, so take a look to your storages. Also, Swedish air support may be too costly, so you must try to get back your planes at all cost!
+Unfortunately, guns are consuming ammo quite fast, so take a look to your storages. Also, Sweden air support may be too costly, so you must try to get back your planes at all cost!
 
 ## Units tree
 
@@ -29,7 +29,7 @@ Unfortunately, guns are consuming ammo quite fast, so take a look to your storag
 
 01.03.- ![swe_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swes14b.png) [Recon Sortie](units.swe_sortie_recon)
 
-01.04.- ![sweengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweengineer.png) [IngenjÃ¶rer](units.sweengineer)
+01.04.- ![sweengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweengineer.png) [Ingenjörer](units.sweengineer)
 
 01.04.01.- ![swetankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swetankobstacle.png) [Tank Obstacle](units.swetankobstacle)
 
@@ -61,7 +61,7 @@ Unfortunately, guns are consuming ammo quite fast, so take a look to your storag
 
 01.04.07.08.- ![swevolvotpv-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevolvotpv.png) [Volvo TPV](units.swevolvotpv)
 
-01.04.07.09.- ![swetgbilm42-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swetgbilm42.png) [TerrÃ¤ngbil m/42 KP](units.swetgbilm42)
+01.04.07.09.- ![swetgbilm42-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swetgbilm42.png) [Terrängbil m/42 KP](units.swetgbilm42)
 
 01.04.07.10.- ![swevehicleyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevehicleyard.png) [Light Vehicle & Armour Yard](units.swevehicleyard1)
 
@@ -83,7 +83,7 @@ Unfortunately, guns are consuming ammo quite fast, so take a look to your storag
 
 01.04.07.10.09.- ![swestrvm41-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swestrvm41.png) [Stridsvagn m/41 SII](units.swestrvm41)
 
-01.04.07.10.10.- ![swetgbilm42-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swetgbilm42.png) [TerrÃ¤ngbil m/42 KP](units.swetgbilm42)
+01.04.07.10.10.- ![swetgbilm42-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swetgbilm42.png) [Terrängbil m/42 KP](units.swetgbilm42)
 
 01.04.08.- ![swebarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swebarracks.png) [Barracks](units.swebarracks)
 
@@ -99,7 +99,7 @@ Unfortunately, guns are consuming ammo quite fast, so take a look to your storag
 
 01.04.08.06.- ![swe_platoon_sniper-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swesniper.png) [Sniper Team](units.swe_platoon_sniper)
 
-01.04.08.07.- ![sweengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweengineer.png) [IngenjÃ¶rer](units.sweengineer)
+01.04.08.07.- ![sweengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweengineer.png) [Ingenjörer](units.sweengineer)
 
 01.04.08.08.- ![swescaniavabisf11_barracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swescaniavabisf11.png) [Scania Vabis F11 Truck](units.swescaniavabisf11_barracks)
 

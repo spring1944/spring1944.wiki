@@ -32,7 +32,7 @@ late!
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 840 |
+| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 840 |
 
 ## Motion
 
@@ -76,7 +76,7 @@ late!
 
 ![Targets][104] Targets: deployed, softveh, infantry, para, 
 
-![Damage][105] Damage: armouredplanes = 2.125, armouredvehicles = 14.166666, bunkers = 0.0001, guns = 17, hardships = 0.0001, heavytanks = 0.0001, infantry = 21.25, invincible = 0.0001, lightbuildings = 1.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 2.83333349, ships = 0.0001, shipturrets = 7.28571415, unarmouredvehicles = 17, default = 2.83333349, 
+![Damage][105] Damage: armouredplanes = 1.88888896, armouredvehicles = 14.166666, bunkers = 0.0001, guns = 17, hardships = 0.0001, heavytanks = 0.0001, infantry = 21.25, invincible = 0.0001, lightbuildings = 1.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 11.333334, ships = 1.36000001, shipturrets = 7.28571415, unarmouredvehicles = 17, default = 2.83333349, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -104,7 +104,7 @@ late!
 
 ![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
 
-![Damage][105] Damage: armouredplanes = 4896, armouredvehicles = 4896, bunkers = 4896, guns = 4896, hardships = 6120, heavytanks = 4406.3999, infantry = 4896, invincible = 0.0001, lightbuildings = 489.600006, lighttanks = 4406.3999, mediumtanks = 4406.3999, mines = 4896, planes = 4896, ships = 9792, shipturrets = 9792, unarmouredvehicles = 4896, default = 4896, 
+![Damage][105] Damage: armouredplanes = 4896, armouredvehicles = 4896, bunkers = 4896, guns = 4896, hardships = 6120, heavytanks = 4406.3999, infantry = 4896, invincible = 0.0001, lightbuildings = 489.600006, lighttanks = 4406.3999, mediumtanks = 4406.3999, mines = 4896, planes = 4896, ships = 2448, shipturrets = 3264, unarmouredvehicles = 4896, default = 4896, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

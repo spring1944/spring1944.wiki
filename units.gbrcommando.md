@@ -32,7 +32,7 @@ combination of a short range sub-machinegun and grenades.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 195.000015 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 840 |
+| ![LOS][4] Sight range | 195.000015 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 840 |
 
 ## Motion
 
@@ -76,7 +76,7 @@ combination of a short range sub-machinegun and grenades.
 
 ![Targets][104] Targets: deployed, softveh, infantry, para, 
 
-![Damage][105] Damage: armouredplanes = 10, armouredvehicles = 66.6666641, bunkers = 0.0001, guns = 80, hardships = 0.0001, heavytanks = 0.0001, infantry = 100, invincible = 0.0001, lightbuildings = 5, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 13.333334, ships = 0.0001, shipturrets = 34.2857132, unarmouredvehicles = 80, default = 13.333334, 
+![Damage][105] Damage: armouredplanes = 8.88888931, armouredvehicles = 66.6666641, bunkers = 0.0001, guns = 80, hardships = 0.0001, heavytanks = 0.0001, infantry = 100, invincible = 0.0001, lightbuildings = 5, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 53.3333359, ships = 6.39999962, shipturrets = 34.2857132, unarmouredvehicles = 80, default = 13.333334, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

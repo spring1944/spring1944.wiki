@@ -14,8 +14,8 @@ the power of infantry behind the enemy lines..
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 4500 | ![Health][2] Health points | 1639.18896 | ![Armour][106] Front armour | 28.5 mm |
-| ![Armour][106] Rear armour | 19 mm | ![Armour][106] Sides armour | 19 mm | ![Armour][106] Top armour | 6 mm |
+| ![Cost][1] Cost | 4500 | ![Health][2] Health points | 1639.18896 | ![Armour][106] Front armour | 0 mm |
+| ![Armour][106] Rear armour | 0 mm | ![Armour][106] Sides armour | 0 mm | ![Armour][106] Top armour | 0 mm |
 
 
 ![Category][104] Targeted as: minetrigger, ship, 
@@ -28,7 +28,7 @@ the power of infantry behind the enemy lines..
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 300 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 180 | ![AirLOS][5] Air detection | 600 | ![SeismicLOS][6] Noise detection | 0 |
 
 ## Motion
 
@@ -72,7 +72,7 @@ the power of infantry behind the enemy lines..
 
 ![Targets][104] Targets: deployed, softveh, infantry, para, 
 
-![Damage][105] Damage: armouredplanes = 4.125, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.5, ships = 0.0001, shipturrets = 14.1428576, unarmouredvehicles = 33, default = 5.5, 
+![Damage][105] Damage: armouredplanes = 3.66666675, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 22, ships = 2.63999987, shipturrets = 14.1428576, unarmouredvehicles = 33, default = 5.5, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

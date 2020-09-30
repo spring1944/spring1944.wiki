@@ -19,7 +19,7 @@ suppressed.
 | ![Armour][106] Rear armour | 0 mm | ![Armour][106] Sides armour | 0 mm | ![Armour][106] Top armour | 0 mm |
 
 
-![Category][104] Targeted as: deployed, turret, minetrigger, ship, 
+![Category][104] Targeted as: turret, minetrigger, ship, 
 
 ![Armor][105] Damaged as: shipturrets
 
@@ -29,7 +29,7 @@ suppressed.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 300 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 180 | ![AirLOS][5] Air detection | 600 | ![SeismicLOS][6] Noise detection | 0 |
 
 
 [1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
@@ -67,7 +67,7 @@ suppressed.
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 1120, armouredvehicles = 933.333374, bunkers = 700, guns = 840.000061, hardships = 700, heavytanks = 700, infantry = 2100, invincible = 0.0001, lightbuildings = 1120, lighttanks = 700, mediumtanks = 700, mines = 1400, planes = 1400, ships = 1575, shipturrets = 840.000061, unarmouredvehicles = 1400, default = 1400, 
+![Damage][105] Damage: armouredplanes = 840.000061, armouredvehicles = 700, bunkers = 700, guns = 840.000061, hardships = 700, heavytanks = 466.666687, infantry = 2100, invincible = 0.0001, lightbuildings = 1120, lighttanks = 466.666687, mediumtanks = 466.666687, mines = 1400, planes = 1400, ships = 3000, shipturrets = 840.000061, unarmouredvehicles = 1400, default = 1400, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

@@ -15,11 +15,9 @@ run strategy.
 
 ## Structural details
 
-| Parameter | Value | Parameter | Value | Parameter | Value |
-|-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 1500 | ![Health][2] Health points | 1644.6886 | ![Armour][106] Front armour | 60 mm |
-| ![Armour][106] Rear armour | 35 mm | ![Armour][106] Sides armour | 18 mm | ![Armour][106] Top armour | 10 mm |
-
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Cost][1] Cost | 1500 | ![Health][2] Health points |1644.6886 |
 
 ![Category][104] Targeted as: minetrigger, hardveh, 
 
@@ -27,11 +25,30 @@ run strategy.
 
 ![Ammo][11] Max ammo: 18
 
+
+### Base armour
+
+| ![Armour][106] Front armour | 35 mm | ![ArmourSlope][107] Front armour slope | 62 º |
+| ![Armour][106] Rear armour | 25 mm | ![ArmourSlope][107] Rear armour slope | -42 º |
+| ![Armour][106] Sides armour | 15 mm | ![ArmourSlope][107] Sides armour slope | 0 º |
+| ![Armour][106] Top armour | 10 mm | ![ArmourSlope][107] Top armour slope | 0 º |
+
+
+### Turret armour
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Armour][106] Front armour | 35 mm | ![ArmourSlope][107] Front armour slope | 27 º |
+| ![Armour][106] Rear armour | 35 mm | ![ArmourSlope][107] Rear armour slope | 29 º |
+| ![Armour][106] Sides armour | 35 mm | ![ArmourSlope][107] Sides armour slope | 22 º |
+| ![Armour][106] Top armour | 15 mm | ![ArmourSlope][107] Top armour slope | 0 º |
+
+
 ## Line of sight
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 75 | ![AirLOS][5] Air detection | 600 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 75 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 0 |
 
 ## Motion
 
@@ -55,7 +72,7 @@ run strategy.
 [104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
 [105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
 [106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
-
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/armor_slope.png
 ## Weapons
 
 ### m1938_20k45mmap
@@ -76,7 +93,7 @@ run strategy.
 
 ![Targets][104] Targets: largeship, openveh, turret, ship, softveh, hardveh, 
 
-![Damage][105] Damage: armouredplanes = 1565, armouredvehicles = 2191, bunkers = 782.5, guns = 1565, hardships = 2086.66675, heavytanks = 1408.5, infantry = 1565, invincible = 0.0001, lightbuildings = 97.8125, lighttanks = 1408.5, mediumtanks = 1408.5, mines = 0.0001, planes = 1565, ships = 1565, shipturrets = 1565, unarmouredvehicles = 3130, default = 1565, 
+![Damage][105] Damage: armouredplanes = 1565, armouredvehicles = 2191, bunkers = 782.5, guns = 1565, hardships = 2608.33325, heavytanks = 1408.5, infantry = 1565, invincible = 0.0001, lightbuildings = 97.8125, lighttanks = 1408.5, mediumtanks = 1408.5, mines = 0.0001, planes = 1565, ships = 1565, shipturrets = 1565, unarmouredvehicles = 3130, default = 1565, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -104,7 +121,7 @@ run strategy.
 
 ![Targets][104] Targets: building, infantry, deployed, 
 
-![Damage][105] Damage: armouredplanes = 216, armouredvehicles = 180, bunkers = 135, guns = 162, hardships = 135, heavytanks = 135, infantry = 405, invincible = 0.0001, lightbuildings = 216, lighttanks = 135, mediumtanks = 135, mines = 270, planes = 270, ships = 303.75, shipturrets = 162, unarmouredvehicles = 270, default = 270, 
+![Damage][105] Damage: armouredplanes = 162, armouredvehicles = 135, bunkers = 135, guns = 162, hardships = 135, heavytanks = 90, infantry = 405, invincible = 0.0001, lightbuildings = 216, lighttanks = 90, mediumtanks = 90, mines = 270, planes = 270, ships = 578.571411, shipturrets = 162, unarmouredvehicles = 270, default = 270, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -132,7 +149,7 @@ run strategy.
 
 ![Targets][104] Targets: deployed, softveh, infantry, para, 
 
-![Damage][105] Damage: armouredplanes = 4.125, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.5, ships = 0.0001, shipturrets = 14.1428576, unarmouredvehicles = 33, default = 5.5, 
+![Damage][105] Damage: armouredplanes = 3.66666675, armouredvehicles = 27.5, bunkers = 0.0001, guns = 33, hardships = 0.0001, heavytanks = 0.0001, infantry = 41.25, invincible = 0.0001, lightbuildings = 2.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 22, ships = 2.63999987, shipturrets = 14.1428576, unarmouredvehicles = 33, default = 5.5, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

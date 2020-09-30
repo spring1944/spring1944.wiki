@@ -14,11 +14,9 @@ maximize the accuracy.
 
 ## Structural details
 
-| Parameter | Value | Parameter | Value | Parameter | Value |
-|-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 3150 | ![Health][2] Health points | 2204.12061 | ![Armour][106] Front armour | 30 mm |
-| ![Armour][106] Rear armour | 25 mm | ![Armour][106] Sides armour | 25 mm | ![Armour][106] Top armour | 0 mm |
-
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Cost][1] Cost | 3150 | ![Health][2] Health points |2204.12061 |
 
 ![Category][104] Targeted as: minetrigger, openveh, 
 
@@ -26,11 +24,30 @@ maximize the accuracy.
 
 ![Ammo][11] Max ammo: 4
 
+
+### Base armour
+
+| ![Armour][106] Front armour | 25 mm | ![ArmourSlope][107] Front armour slope | -37 º |
+| ![Armour][106] Rear armour | 20 mm | ![ArmourSlope][107] Rear armour slope | 25 º |
+| ![Armour][106] Sides armour | 25 mm | ![ArmourSlope][107] Sides armour slope | 40 º |
+| ![Armour][106] Top armour | 12 mm | ![ArmourSlope][107] Top armour slope | 0 º |
+
+<!--
+### Turret armour
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Armour][106] Front armour | {frontTurretArmour} mm | ![ArmourSlope][107] Front armour slope | {frontTurretArmourSlope} º |
+| ![Armour][106] Rear armour | {rearTurretArmour} mm | ![ArmourSlope][107] Rear armour slope | {rearTurretArmourSlope} º |
+| ![Armour][106] Sides armour | {sideTurretArmour} mm | ![ArmourSlope][107] Sides armour slope | {sideTurretArmourSlope} º |
+| ![Armour][106] Top armour | {topTurretArmour} mm | ![ArmourSlope][107] Top armour slope | {topTurretArmourSlope} º |
+-->
+
 ## Line of sight
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 90 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 90 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 0 |
 
 ## Motion
 
@@ -54,7 +71,7 @@ maximize the accuracy.
 [104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
 [105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
 [106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
-
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/armor_slope.png
 ## Weapons
 
 ### type91105mml24he
@@ -63,8 +80,8 @@ maximize the accuracy.
 
 | Parameter | Minimum | Maximum | Speed |
 |-----------|---------|---------|-------|
-| ![Heading][101] Heading | -10.000008 º | 10.0000076 º | 36 º/s |
-| ![Pitch][102] Pitch | -10.000008 º | 10.0000076 º | 36 º/s |
+| ![Heading][101] Heading | -10.000008 º | 10.0000076 º | 24 º/s |
+| ![Pitch][102] Pitch | -10.000008 º | 10.0000076 º | 24 º/s |
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
@@ -75,7 +92,7 @@ maximize the accuracy.
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 3240, armouredvehicles = 2700, bunkers = 2025, guns = 2430, hardships = 2025, heavytanks = 2025, infantry = 6075, invincible = 0.0001, lightbuildings = 3240, lighttanks = 2025, mediumtanks = 2025, mines = 4050, planes = 4050, ships = 4556.25, shipturrets = 2430, unarmouredvehicles = 4050, default = 4050, 
+![Damage][105] Damage: armouredplanes = 2430, armouredvehicles = 2025, bunkers = 2025, guns = 2430, hardships = 2025, heavytanks = 1350, infantry = 6075, invincible = 0.0001, lightbuildings = 3240, lighttanks = 1350, mediumtanks = 1350, mines = 4050, planes = 4050, ships = 8678.57129, shipturrets = 2430, unarmouredvehicles = 4050, default = 4050, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

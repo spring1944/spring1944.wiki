@@ -20,7 +20,7 @@
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 1608, armouredvehicles = 1340, bunkers = 1005, guns = 1206, hardships = 1005, heavytanks = 1005, infantry = 3015, invincible = 0.0001, lightbuildings = 1608, lighttanks = 1005, mediumtanks = 1005, mines = 2010, planes = 2010, ships = 2261.25, shipturrets = 1206, unarmouredvehicles = 2010, default = 2010, 
+![Damage][105] Damage: armouredplanes = 1206, armouredvehicles = 1005, bunkers = 1005, guns = 1206, hardships = 1005, heavytanks = 670, infantry = 3015, invincible = 0.0001, lightbuildings = 1608, lighttanks = 670, mediumtanks = 670, mines = 2010, planes = 2010, ships = 4307.14258, shipturrets = 1206, unarmouredvehicles = 2010, default = 2010, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -48,7 +48,7 @@
 
 ![Targets][104] Targets: largeship, openveh, turret, ship, softveh, hardveh, 
 
-![Damage][105] Damage: armouredplanes = 1800, armouredvehicles = 2520, bunkers = 900, guns = 1800, hardships = 2400, heavytanks = 1620, infantry = 1800, invincible = 0.0001, lightbuildings = 112.5, lighttanks = 1620, mediumtanks = 1620, mines = 0.0001, planes = 1800, ships = 1800, shipturrets = 1800, unarmouredvehicles = 3600, default = 1800, 
+![Damage][105] Damage: armouredplanes = 1800, armouredvehicles = 2520, bunkers = 900, guns = 1800, hardships = 3000, heavytanks = 1620, infantry = 1800, invincible = 0.0001, lightbuildings = 112.5, lighttanks = 1620, mediumtanks = 1620, mines = 0.0001, planes = 1800, ships = 1800, shipturrets = 1800, unarmouredvehicles = 3600, default = 1800, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

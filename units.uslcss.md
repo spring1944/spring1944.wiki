@@ -26,7 +26,7 @@ Boats are the units meant to move and fight by water.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 300 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 180 | ![AirLOS][5] Air detection | 600 | ![SeismicLOS][6] Noise detection | 0 |
 
 ## Motion
 
@@ -68,9 +68,9 @@ Boats are the units meant to move and fight by water.
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
 | ![Reload][107] Fire rate | 0.26666668 bullets/s | ![AmmoCost][108] Ammo cost | 60 units/bullet | 
 
-![Targets][104] Targets: deployed, openveh, turret, ship, flag, infantry, mine, hardveh, largeship, building, para, air, turrets, softveh, minetrigger, none, 
+![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
 
-![Damage][105] Damage: armouredplanes = 2000, armouredvehicles = 1666.66675, bunkers = 1250, guns = 1500, hardships = 1250, heavytanks = 1250, infantry = 3750, invincible = 0.0001, lightbuildings = 2000, lighttanks = 1250, mediumtanks = 1250, mines = 2500, planes = 2500, ships = 2812.5, shipturrets = 1500, unarmouredvehicles = 2500, default = 2500, 
+![Damage][105] Damage: armouredplanes = 1500, armouredvehicles = 1250, bunkers = 1250, guns = 1500, hardships = 1250, heavytanks = 833.333374, infantry = 3750, invincible = 0.0001, lightbuildings = 2000, lighttanks = 833.333374, mediumtanks = 833.333374, mines = 2500, planes = 2500, ships = 5357.14258, shipturrets = 1500, unarmouredvehicles = 2500, default = 2500, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -98,7 +98,7 @@ Boats are the units meant to move and fight by water.
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, flag, infantry, mine, hardveh, largeship, building, para, air, turrets, softveh, minetrigger, none, 
 
-![Damage][105] Damage: armouredplanes = 2000, armouredvehicles = 1666.66675, bunkers = 1250, guns = 1500, hardships = 1250, heavytanks = 1250, infantry = 3750, invincible = 0.0001, lightbuildings = 2000, lighttanks = 1250, mediumtanks = 1250, mines = 2500, planes = 2500, ships = 2812.5, shipturrets = 1500, unarmouredvehicles = 2500, default = 2500, 
+![Damage][105] Damage: armouredplanes = 1500, armouredvehicles = 1250, bunkers = 1250, guns = 1500, hardships = 1250, heavytanks = 833.333374, infantry = 3750, invincible = 0.0001, lightbuildings = 2000, lighttanks = 833.333374, mediumtanks = 833.333374, mines = 2500, planes = 2500, ships = 5357.14258, shipturrets = 1500, unarmouredvehicles = 2500, default = 2500, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -120,13 +120,13 @@ Boats are the units meant to move and fight by water.
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
 | ![Range][103] Range | 1170 m | ![Explosion][105] Effect radius | 0.5 m |
-| ![Accuracy][104] Inaccuracy | 0.02788756 | ![Accuracy][104] Moving inaccuracy | 0.05575344 |
-| ![Penetration][106] Penetration (100m) | 11.0621347 mm | ![Penetration][106] Penetration (1000m) | 1.77270651 mm |
+| ![Accuracy][104] Inaccuracy | 0.06271397 | ![Accuracy][104] Moving inaccuracy | 0.08357594 |
+| ![Penetration][106] Penetration (100m) | 28.2127113 mm | ![Penetration][106] Penetration (1000m) | 15.1879148 mm |
 | ![Reload][107] Fire rate | 5.33333349 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
 
 ![Targets][104] Targets: air, para, 
 
-![Damage][105] Damage: armouredplanes = 6.25, armouredvehicles = 41.6666641, bunkers = 0.0001, guns = 50, hardships = 0.0001, heavytanks = 0.0001, infantry = 62.5, invincible = 0.0001, lightbuildings = 3.125, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 8.33333397, ships = 0.0001, shipturrets = 21.4285717, unarmouredvehicles = 50, default = 8.33333397, 
+![Damage][105] Damage: armouredplanes = 5.55555582, armouredvehicles = 41.6666641, bunkers = 0.0001, guns = 50, hardships = 0.0001, heavytanks = 0.0001, infantry = 62.5, invincible = 0.0001, lightbuildings = 3.125, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 33.3333359, ships = 4, shipturrets = 21.4285717, unarmouredvehicles = 50, default = 8.33333397, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -149,12 +149,12 @@ Boats are the units meant to move and fight by water.
 |-----------|-------|-----------|-------|
 | ![Range][103] Range | 528 m | ![Explosion][105] Effect radius | 0.5 m |
 | ![Accuracy][104] Inaccuracy | 0.01980275 | ![Accuracy][104] Moving inaccuracy | 0.03485691 |
-| ![Penetration][106] Penetration (100m) | 11.0621347 mm | ![Penetration][106] Penetration (1000m) | 1.77270651 mm |
+| ![Penetration][106] Penetration (100m) | 28.2127113 mm | ![Penetration][106] Penetration (1000m) | 15.1879148 mm |
 | ![Reload][107] Fire rate | 1.5 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
 
-![Targets][104] Targets: deployed, openveh, turret, ship, para, softveh, infantry, largeship, 
+![Targets][104] Targets: deployed, openveh, ship, softveh, para, infantry, 
 
-![Damage][105] Damage: armouredplanes = 6.25, armouredvehicles = 41.6666641, bunkers = 0.0001, guns = 50, hardships = 0.0001, heavytanks = 0.0001, infantry = 62.5, invincible = 0.0001, lightbuildings = 3.125, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 8.33333397, ships = 0.0001, shipturrets = 21.4285717, unarmouredvehicles = 50, default = 8.33333397, 
+![Damage][105] Damage: armouredplanes = 5.55555582, armouredvehicles = 41.6666641, bunkers = 0.0001, guns = 50, hardships = 0.0001, heavytanks = 0.0001, infantry = 62.5, invincible = 0.0001, lightbuildings = 3.125, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 33.3333359, ships = 4, shipturrets = 21.4285717, unarmouredvehicles = 50, default = 8.33333397, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

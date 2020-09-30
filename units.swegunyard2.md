@@ -15,7 +15,7 @@ safe position. Watch out of your ammo storages, they will be quickly emptied.
 
 | Parameter                  | Value       | Parameter                 | Value         |
 |----------------------------|-------------|---------------------------|---------------|
-| ![Cost][1] Cost            | 5000 | ![Time][2] Build time     | 40   |
+| ![Cost][1] Cost            | 5000 | ![Time][2] Build time     | 66.6666641   |
 | ![Health][3] Health points | 6250 | ![Supply][4] Supply range | 500 |
 
 ![Category][104] Targeted as: building, 

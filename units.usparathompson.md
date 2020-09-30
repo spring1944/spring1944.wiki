@@ -32,7 +32,7 @@ combination of a short range sub-machinegun and grenades.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 840 |
+| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 840 |
 
 ## Motion
 
@@ -76,7 +76,7 @@ combination of a short range sub-machinegun and grenades.
 
 ![Targets][104] Targets: deployed, softveh, infantry, para, 
 
-![Damage][105] Damage: armouredplanes = 2.125, armouredvehicles = 14.166666, bunkers = 0.0001, guns = 17, hardships = 0.0001, heavytanks = 0.0001, infantry = 21.25, invincible = 0.0001, lightbuildings = 1.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 2.83333349, ships = 0.0001, shipturrets = 7.28571415, unarmouredvehicles = 17, default = 2.83333349, 
+![Damage][105] Damage: armouredplanes = 1.88888896, armouredvehicles = 14.166666, bunkers = 0.0001, guns = 17, hardships = 0.0001, heavytanks = 0.0001, infantry = 21.25, invincible = 0.0001, lightbuildings = 1.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 11.333334, ships = 1.36000001, shipturrets = 7.28571415, unarmouredvehicles = 17, default = 2.83333349, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -99,7 +99,7 @@ combination of a short range sub-machinegun and grenades.
 |-----------|-------|-----------|-------|
 | ![Range][103] Range | 108.000008 m | ![Explosion][105] Effect radius | 20 m |
 | ![Accuracy][104] Inaccuracy | 0.15928139 | ![Accuracy][104] Moving inaccuracy | 0.02091686 |
-| ![Penetration][106] Penetration (100m) | 40 mm | ![Penetration][106] Penetration (1000m) | 40 mm |
+| ![Penetration][106] Penetration (100m) | 28 mm | ![Penetration][106] Penetration (1000m) | 28 mm |
 | ![Reload][107] Fire rate | 0.125 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
 
 ![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 

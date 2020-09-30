@@ -34,7 +34,7 @@ be only carried out in a dramatically short range.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 840 |
+| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 840 |
 
 ## Motion
 
@@ -78,7 +78,7 @@ be only carried out in a dramatically short range.
 
 ![Targets][104] Targets: deployed, softveh, infantry, para, 
 
-![Damage][105] Damage: armouredplanes = 3.75, armouredvehicles = 25, bunkers = 0.0001, guns = 30, hardships = 0.0001, heavytanks = 0.0001, infantry = 37.5, invincible = 0.0001, lightbuildings = 1.875, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5, ships = 0.0001, shipturrets = 12.8571434, unarmouredvehicles = 30, default = 5, 
+![Damage][105] Damage: armouredplanes = 3.33333325, armouredvehicles = 25, bunkers = 0.0001, guns = 30, hardships = 0.0001, heavytanks = 0.0001, infantry = 37.5, invincible = 0.0001, lightbuildings = 1.875, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 20, ships = 2.39999986, shipturrets = 12.8571434, unarmouredvehicles = 30, default = 5, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -104,7 +104,7 @@ be only carried out in a dramatically short range.
 | ![Penetration][106] Penetration (100m) | 25 mm | ![Penetration][106] Penetration (1000m) | 25 mm |
 | ![Reload][107] Fire rate | 0.125 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
 
-![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
+![Targets][104] Targets: infantry, softveh, 
 
 ![Damage][105] Damage: armouredplanes = 880, armouredvehicles = 880, bunkers = 880, guns = 660, hardships = 880, heavytanks = 352, infantry = 2640, invincible = 0.0001, lightbuildings = 586.666687, lighttanks = 352, mediumtanks = 352, mines = 880, planes = 880, ships = 1760, shipturrets = 1760, unarmouredvehicles = 880, default = 880, 
 
@@ -132,7 +132,7 @@ be only carried out in a dramatically short range.
 | ![Penetration][106] Penetration (100m) | 52 mm | ![Penetration][106] Penetration (1000m) | 52 mm |
 | ![Reload][107] Fire rate | 0.11111111 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
 
-![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
+![Targets][104] Targets: deployed, openveh, ship, building, hardveh, 
 
 ![Damage][105] Damage: armouredplanes = 1390, armouredvehicles = 2085, bunkers = 5560, guns = 1737.5, hardships = 1390, heavytanks = 695, infantry = 1853.33337, invincible = 0.0001, lightbuildings = 2085, lighttanks = 1390, mediumtanks = 1042.5, mines = 1390, planes = 1390, ships = 2085, shipturrets = 2085, unarmouredvehicles = 2780, default = 1390, 
 

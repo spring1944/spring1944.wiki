@@ -34,7 +34,7 @@ great performance against them.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 840 |
+| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 840 |
 
 ## Motion
 
@@ -78,7 +78,7 @@ great performance against them.
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 1296, armouredvehicles = 1080, bunkers = 810, guns = 972.000061, hardships = 810, heavytanks = 810, infantry = 2430, invincible = 0.0001, lightbuildings = 1296, lighttanks = 810, mediumtanks = 810, mines = 1620, planes = 1620, ships = 1822.5, shipturrets = 972.000061, unarmouredvehicles = 1620, default = 1620, 
+![Damage][105] Damage: armouredplanes = 972.000061, armouredvehicles = 810, bunkers = 810, guns = 972.000061, hardships = 810, heavytanks = 540, infantry = 2430, invincible = 0.0001, lightbuildings = 1296, lighttanks = 540, mediumtanks = 540, mines = 1620, planes = 1620, ships = 3471.42847, shipturrets = 972.000061, unarmouredvehicles = 1620, default = 1620, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

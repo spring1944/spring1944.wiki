@@ -16,11 +16,11 @@
 | ![Range][103] Range | 1620 m | ![Explosion][105] Effect radius | 30 m |
 | ![Accuracy][104] Inaccuracy | 0.010459 | ![Accuracy][104] Moving inaccuracy | 0.010459 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
-| ![Reload][107] Fire rate | 1.31578946 bullets/s | ![AmmoCost][108] Ammo cost | 1 units/bullet | 
+| ![Reload][107] Fire rate | 1.33333337 bullets/s | ![AmmoCost][108] Ammo cost | 1 units/bullet | 
 
 ![Targets][104] Targets: air, 
 
-![Damage][105] Damage: armouredplanes = 145.600006, armouredvehicles = 121.333336, bunkers = 91, guns = 109.200005, hardships = 91, heavytanks = 91, infantry = 273, invincible = 0.0001, lightbuildings = 145.600006, lighttanks = 91, mediumtanks = 91, mines = 182, planes = 182, ships = 204.75, shipturrets = 109.200005, unarmouredvehicles = 182, default = 182, 
+![Damage][105] Damage: armouredplanes = 109.200005, armouredvehicles = 91, bunkers = 91, guns = 109.200005, hardships = 91, heavytanks = 60.6666679, infantry = 273, invincible = 0.0001, lightbuildings = 145.600006, lighttanks = 60.6666679, mediumtanks = 60.6666679, mines = 182, planes = 182, ships = 390, shipturrets = 109.200005, unarmouredvehicles = 182, default = 182, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -44,11 +44,11 @@
 | ![Range][103] Range | 435.000031 m | ![Explosion][105] Effect radius | 12 m |
 | ![Accuracy][104] Inaccuracy | 0.01350235 | ![Accuracy][104] Moving inaccuracy | 0.01350235 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
-| ![Reload][107] Fire rate | 1.31578946 bullets/s | ![AmmoCost][108] Ammo cost | 1 units/bullet | 
+| ![Reload][107] Fire rate | 1.33333337 bullets/s | ![AmmoCost][108] Ammo cost | 1 units/bullet | 
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 145.600006, armouredvehicles = 121.333336, bunkers = 91, guns = 109.200005, hardships = 91, heavytanks = 91, infantry = 273, invincible = 0.0001, lightbuildings = 145.600006, lighttanks = 91, mediumtanks = 91, mines = 182, planes = 182, ships = 204.75, shipturrets = 109.200005, unarmouredvehicles = 182, default = 182, 
+![Damage][105] Damage: armouredplanes = 109.200005, armouredvehicles = 91, bunkers = 91, guns = 109.200005, hardships = 91, heavytanks = 60.6666679, infantry = 273, invincible = 0.0001, lightbuildings = 145.600006, lighttanks = 60.6666679, mediumtanks = 60.6666679, mines = 182, planes = 182, ships = 390, shipturrets = 109.200005, unarmouredvehicles = 182, default = 182, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

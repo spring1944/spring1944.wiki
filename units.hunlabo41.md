@@ -13,7 +13,7 @@ armoured task force in the beach.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 6622 | ![Health][2] Health points | 47800 | ![Armour][106] Front armour | 0 mm |
+| ![Cost][1] Cost | 5172 | ![Health][2] Health points | 47800 | ![Armour][106] Front armour | 0 mm |
 | ![Armour][106] Rear armour | 0 mm | ![Armour][106] Sides armour | 0 mm | ![Armour][106] Top armour | 0 mm |
 
 
@@ -27,7 +27,7 @@ armoured task force in the beach.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 300 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 180 | ![AirLOS][5] Air detection | 600 | ![SeismicLOS][6] Noise detection | 0 |
 
 ## Motion
 

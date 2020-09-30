@@ -4,40 +4,58 @@
 
 Vehicles are in general faster and stronger than infantry, becoming by themselves a determinant factor in terrain battles. However, vehicles have some significant drawbacks to be considered as well: In general, manufacturing vehicles is not a cheap operation, and their line of sight is quite limited, usually requiring some infantry scouting support.
 
-Light vehicles are fast vehicles specifically
-aimed to provide infatry skirmish support. They are fast enough to quickly take
-position at front, or even to run away just in case.
-Maybe this vehicles cannot be applied in a heavy armour encounteer, but they
-are cheap enough to worth making a couple of them.
+This a light tank, that is, a fast armoured
+vehicle with a good performance in close-quarters combat. This tank is not rival
+for medium or heavy tanks, don't even try to engage them. However, its
+velocity and relatively good weaponry make it an excellent unit to overrun and
+surround the enemy lines, to rush over the enemy base, or even to apply a hit &
+run strategy.
 
 
 
 ## Structural details
 
-| Parameter | Value | Parameter | Value | Parameter | Value |
-|-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 935 | ![Health][2] Health points | 1115.61694 | ![Armour][106] Front armour | 10 mm |
-| ![Armour][106] Rear armour | 8 mm | ![Armour][106] Sides armour | 8 mm | ![Armour][106] Top armour | 0 mm |
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Cost][1] Cost | 795 | ![Health][2] Health points |1115.61694 |
 
+![Category][104] Targeted as: minetrigger, hardveh, 
 
-![Category][104] Targeted as: minetrigger, openveh, 
-
-![Armor][105] Damaged as: armouredvehicles
+![Armor][105] Damaged as: lighttanks
 
 ![Ammo][11] Max ammo: 7
+
+
+### Base armour
+
+| ![Armour][106] Front armour | 10 mm | ![ArmourSlope][107] Front armour slope | 0 º |
+| ![Armour][106] Rear armour | 8 mm | ![ArmourSlope][107] Rear armour slope | 0 º |
+| ![Armour][106] Sides armour | 8 mm | ![ArmourSlope][107] Sides armour slope | 0 º |
+| ![Armour][106] Top armour | 0 mm | ![ArmourSlope][107] Top armour slope | 0 º |
+
+<!--
+### Turret armour
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Armour][106] Front armour | {frontTurretArmour} mm | ![ArmourSlope][107] Front armour slope | {frontTurretArmourSlope} º |
+| ![Armour][106] Rear armour | {rearTurretArmour} mm | ![ArmourSlope][107] Rear armour slope | {rearTurretArmourSlope} º |
+| ![Armour][106] Sides armour | {sideTurretArmour} mm | ![ArmourSlope][107] Sides armour slope | {sideTurretArmourSlope} º |
+| ![Armour][106] Top armour | {topTurretArmour} mm | ![ArmourSlope][107] Top armour slope | {topTurretArmourSlope} º |
+-->
 
 ## Line of sight
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 90 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 75 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 0 |
 
 ## Motion
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
-| ![Speed][7] Max speed | 47.9999962 km/h | ![Turn][8] Turn rate | 64 º/s |
-| ![Slope][9] Max slope | 0.10899347 | ![Depth][10] Max water depth | 1 m |
+| ![Speed][7] Max speed | 47.9999962 km/h | ![Turn][8] Turn rate | 24 º/s |
+| ![Slope][9] Max slope | 0.16132945 | ![Depth][10] Max water depth | 1 m |
 
 
 [1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
@@ -54,7 +72,7 @@ are cheap enough to worth making a couple of them.
 [104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
 [105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
 [106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
-
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/armor_slope.png
 ## Weapons
 
 ### waspflamethrower
@@ -64,14 +82,14 @@ are cheap enough to worth making a couple of them.
 | Parameter | Minimum | Maximum | Speed |
 |-----------|---------|---------|-------|
 | ![Heading][101] Heading | -7.499989 º | 7.49998903 º | 36 º/s |
-| ![Pitch][102] Pitch | -7.499989 º | 7.49998903 º | 36 º/s |
+| ![Pitch][102] Pitch | -6.3542261 º | 8.64575195 º | 36 º/s |
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
 | ![Range][103] Range | 180 m | ![Explosion][105] Effect radius | 45 m |
 | ![Accuracy][104] Inaccuracy | 0 | ![Accuracy][104] Moving inaccuracy | 0 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
-| ![Reload][107] Fire rate | 5 bullets/s | ![AmmoCost][108] Ammo cost | 4 units/bullet | 
+| ![Reload][107] Fire rate | 5 bullets/s | ![AmmoCost][108] Ammo cost | 2 units/bullet | 
 
 ![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
 

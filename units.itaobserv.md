@@ -34,7 +34,7 @@ cloacked scout, because it has a very short sight range.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 195.000015 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 840 |
+| ![LOS][4] Sight range | 195.000015 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 840 |
 
 ## Motion
 
@@ -78,7 +78,7 @@ cloacked scout, because it has a very short sight range.
 
 ![Targets][104] Targets: deployed, softveh, infantry, para, 
 
-![Damage][105] Damage: armouredplanes = 3.875, armouredvehicles = 25.8333321, bunkers = 0.0001, guns = 31, hardships = 0.0001, heavytanks = 0.0001, infantry = 38.75, invincible = 0.0001, lightbuildings = 1.9375, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 5.16666698, ships = 0.0001, shipturrets = 13.2857141, unarmouredvehicles = 31, default = 5.16666698, 
+![Damage][105] Damage: armouredplanes = 3.44444442, armouredvehicles = 25.8333321, bunkers = 0.0001, guns = 31, hardships = 0.0001, heavytanks = 0.0001, infantry = 38.75, invincible = 0.0001, lightbuildings = 1.9375, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 20.6666679, ships = 2.48000002, shipturrets = 13.2857141, unarmouredvehicles = 31, default = 5.16666698, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

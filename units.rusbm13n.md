@@ -10,11 +10,9 @@ Vehicles are in general faster and stronger than infantry, becoming by themselve
 
 ## Structural details
 
-| Parameter | Value | Parameter | Value | Parameter | Value |
-|-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 6800 | ![Health][2] Health points | 926.759827 | ![Armour][106] Front armour | 0 mm |
-| ![Armour][106] Rear armour | 0 mm | ![Armour][106] Sides armour | 0 mm | ![Armour][106] Top armour | 0 mm |
-
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Cost][1] Cost | 6800 | ![Health][2] Health points |926.759827 |
 
 ![Category][104] Targeted as: minetrigger, softveh, 
 
@@ -22,11 +20,30 @@ Vehicles are in general faster and stronger than infantry, becoming by themselve
 
 ![Ammo][11] Max ammo: 1
 
+<!--
+### Base armour
+
+| ![Armour][106] Front armour | {frontArmour} mm | ![ArmourSlope][107] Front armour slope | {frontArmourSlope} º |
+| ![Armour][106] Rear armour | {rearArmour} mm | ![ArmourSlope][107] Rear armour slope | {rearArmourSlope} º |
+| ![Armour][106] Sides armour | {sideArmour} mm | ![ArmourSlope][107] Sides armour slope | {sideArmourSlope} º |
+| ![Armour][106] Top armour | {topArmour} mm | ![ArmourSlope][107] Top armour slope | {topArmourSlope} º |
+-->
+<!--
+### Turret armour
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Armour][106] Front armour | {frontTurretArmour} mm | ![ArmourSlope][107] Front armour slope | {frontTurretArmourSlope} º |
+| ![Armour][106] Rear armour | {rearTurretArmour} mm | ![ArmourSlope][107] Rear armour slope | {rearTurretArmourSlope} º |
+| ![Armour][106] Sides armour | {sideTurretArmour} mm | ![ArmourSlope][107] Sides armour slope | {sideTurretArmourSlope} º |
+| ![Armour][106] Top armour | {topTurretArmour} mm | ![ArmourSlope][107] Top armour slope | {topTurretArmourSlope} º |
+-->
+
 ## Line of sight
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 120.000008 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 120.000008 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 0 |
 
 ## Motion
 
@@ -50,7 +67,7 @@ Vehicles are in general faster and stronger than infantry, becoming by themselve
 [104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
 [105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
 [106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
-
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/armor_slope.png
 ## Weapons
 
 ### m13132mm
@@ -71,7 +88,7 @@ Vehicles are in general faster and stronger than infantry, becoming by themselve
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, flag, infantry, mine, hardveh, largeship, building, para, air, turrets, softveh, minetrigger, none, 
 
-![Damage][105] Damage: armouredplanes = 4420, armouredvehicles = 3683.3335, bunkers = 2762.5, guns = 3315.00024, hardships = 2762.5, heavytanks = 2762.5, infantry = 8287.5, invincible = 0.0001, lightbuildings = 4420, lighttanks = 2762.5, mediumtanks = 2762.5, mines = 5525, planes = 5525, ships = 6215.625, shipturrets = 3315.00024, unarmouredvehicles = 5525, default = 5525, 
+![Damage][105] Damage: armouredplanes = 3315.00024, armouredvehicles = 2762.5, bunkers = 2762.5, guns = 3315.00024, hardships = 2762.5, heavytanks = 1841.66675, infantry = 8287.5, invincible = 0.0001, lightbuildings = 4420, lighttanks = 1841.66675, mediumtanks = 1841.66675, mines = 5525, planes = 5525, ships = 11839.2852, shipturrets = 3315.00024, unarmouredvehicles = 5525, default = 5525, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

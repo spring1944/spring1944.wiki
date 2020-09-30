@@ -13,11 +13,9 @@ may performs nice.
 
 ## Structural details
 
-| Parameter | Value | Parameter | Value | Parameter | Value |
-|-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 4050 | ![Health][2] Health points | 2299.07666 | ![Armour][106] Front armour | 100 mm |
-| ![Armour][106] Rear armour | 35 mm | ![Armour][106] Sides armour | 60 mm | ![Armour][106] Top armour | 15 mm |
-
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Cost][1] Cost | 4050 | ![Health][2] Health points |2299.07666 |
 
 ![Category][104] Targeted as: minetrigger, hardveh, 
 
@@ -25,11 +23,30 @@ may performs nice.
 
 ![Ammo][11] Max ammo: 11
 
+
+### Base armour
+
+| ![Armour][106] Front armour | 50 mm | ![ArmourSlope][107] Front armour slope | 40 º |
+| ![Armour][106] Rear armour | 25 mm | ![ArmourSlope][107] Rear armour slope | -15 º |
+| ![Armour][106] Sides armour | 40 mm | ![ArmourSlope][107] Sides armour slope | 0 º |
+| ![Armour][106] Top armour | 15 mm | ![ArmourSlope][107] Top armour slope | 0 º |
+
+<!--
+### Turret armour
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Armour][106] Front armour | {frontTurretArmour} mm | ![ArmourSlope][107] Front armour slope | {frontTurretArmourSlope} º |
+| ![Armour][106] Rear armour | {rearTurretArmour} mm | ![ArmourSlope][107] Rear armour slope | {rearTurretArmourSlope} º |
+| ![Armour][106] Sides armour | {sideTurretArmour} mm | ![ArmourSlope][107] Sides armour slope | {sideTurretArmourSlope} º |
+| ![Armour][106] Top armour | {topTurretArmour} mm | ![ArmourSlope][107] Top armour slope | {topTurretArmourSlope} º |
+-->
+
 ## Line of sight
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 75 | ![AirLOS][5] Air detection | 600 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 75 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 0 |
 
 ## Motion
 
@@ -53,7 +70,7 @@ may performs nice.
 [104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
 [105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
 [106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
-
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/armor_slope.png
 ## Weapons
 
 ### ansaldo75mml46ap
@@ -74,7 +91,7 @@ may performs nice.
 
 ![Targets][104] Targets: largeship, openveh, turret, ship, softveh, hardveh, 
 
-![Damage][105] Damage: armouredplanes = 2613, armouredvehicles = 3658.19995, bunkers = 1306.5, guns = 2613, hardships = 3484, heavytanks = 2351.69995, infantry = 2613, invincible = 0.0001, lightbuildings = 163.3125, lighttanks = 2351.69995, mediumtanks = 2351.69995, mines = 0.0001, planes = 2613, ships = 2613, shipturrets = 2613, unarmouredvehicles = 5226, default = 2613, 
+![Damage][105] Damage: armouredplanes = 2613, armouredvehicles = 3658.19995, bunkers = 1306.5, guns = 2613, hardships = 4355, heavytanks = 2351.69995, infantry = 2613, invincible = 0.0001, lightbuildings = 163.3125, lighttanks = 2351.69995, mediumtanks = 2351.69995, mines = 0.0001, planes = 2613, ships = 2613, shipturrets = 2613, unarmouredvehicles = 5226, default = 2613, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -102,7 +119,7 @@ may performs nice.
 
 ![Targets][104] Targets: building, infantry, deployed, 
 
-![Damage][105] Damage: armouredplanes = 1024, armouredvehicles = 853.333374, bunkers = 640, guns = 768, hardships = 640, heavytanks = 640, infantry = 1920, invincible = 0.0001, lightbuildings = 1024, lighttanks = 640, mediumtanks = 640, mines = 1280, planes = 1280, ships = 1440, shipturrets = 768, unarmouredvehicles = 1280, default = 1280, 
+![Damage][105] Damage: armouredplanes = 768, armouredvehicles = 640, bunkers = 640, guns = 768, hardships = 640, heavytanks = 426.666687, infantry = 1920, invincible = 0.0001, lightbuildings = 1024, lighttanks = 426.666687, mediumtanks = 426.666687, mines = 1280, planes = 1280, ships = 2742.85693, shipturrets = 768, unarmouredvehicles = 1280, default = 1280, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

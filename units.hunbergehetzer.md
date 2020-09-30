@@ -13,11 +13,9 @@ significantly expensive and vulnerable, keep it safe!
 
 ## Structural details
 
-| Parameter | Value | Parameter | Value | Parameter | Value |
-|-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 2700 | ![Health][2] Health points | 2165.73218 | ![Armour][106] Front armour | 100 mm |
-| ![Armour][106] Rear armour | 21 mm | ![Armour][106] Sides armour | 26 mm | ![Armour][106] Top armour | 0 mm |
-
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Cost][1] Cost | 2700 | ![Health][2] Health points |2318.94141 |
 
 ![Category][104] Targeted as: hardveh, 
 
@@ -25,11 +23,30 @@ significantly expensive and vulnerable, keep it safe!
 
 
 
+
+### Base armour
+
+| ![Armour][106] Front armour | 60 mm | ![ArmourSlope][107] Front armour slope | -40 º |
+| ![Armour][106] Rear armour | 20 mm | ![ArmourSlope][107] Rear armour slope | 13 º |
+| ![Armour][106] Sides armour | 20 mm | ![ArmourSlope][107] Sides armour slope | -15 º |
+| ![Armour][106] Top armour | 8 mm | ![ArmourSlope][107] Top armour slope | 0 º |
+
+<!--
+### Turret armour
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Armour][106] Front armour | {frontTurretArmour} mm | ![ArmourSlope][107] Front armour slope | {frontTurretArmourSlope} º |
+| ![Armour][106] Rear armour | {rearTurretArmour} mm | ![ArmourSlope][107] Rear armour slope | {rearTurretArmourSlope} º |
+| ![Armour][106] Sides armour | {sideTurretArmour} mm | ![ArmourSlope][107] Sides armour slope | {sideTurretArmourSlope} º |
+| ![Armour][106] Top armour | {topTurretArmour} mm | ![ArmourSlope][107] Top armour slope | {topTurretArmourSlope} º |
+-->
+
 ## Line of sight
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 75 | ![AirLOS][5] Air detection | 600 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 75 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 0 |
 
 ## Motion
 
@@ -53,7 +70,7 @@ significantly expensive and vulnerable, keep it safe!
 [104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
 [105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
 [106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
-
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/armor_slope.png
 ## Build options
 
 This unit can build the following items:

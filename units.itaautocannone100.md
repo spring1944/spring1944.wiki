@@ -14,11 +14,9 @@ maximize the accuracy.
 
 ## Structural details
 
-| Parameter | Value | Parameter | Value | Parameter | Value |
-|-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 3750 | ![Health][2] Health points | 926.759827 | ![Armour][106] Front armour | 0 mm |
-| ![Armour][106] Rear armour | 0 mm | ![Armour][106] Sides armour | 0 mm | ![Armour][106] Top armour | 0 mm |
-
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Cost][1] Cost | 3750 | ![Health][2] Health points |926.759827 |
 
 ![Category][104] Targeted as: minetrigger, softveh, 
 
@@ -26,11 +24,30 @@ maximize the accuracy.
 
 ![Ammo][11] Max ammo: 8
 
+<!--
+### Base armour
+
+| ![Armour][106] Front armour | {frontArmour} mm | ![ArmourSlope][107] Front armour slope | {frontArmourSlope} º |
+| ![Armour][106] Rear armour | {rearArmour} mm | ![ArmourSlope][107] Rear armour slope | {rearArmourSlope} º |
+| ![Armour][106] Sides armour | {sideArmour} mm | ![ArmourSlope][107] Sides armour slope | {sideArmourSlope} º |
+| ![Armour][106] Top armour | {topArmour} mm | ![ArmourSlope][107] Top armour slope | {topArmourSlope} º |
+-->
+<!--
+### Turret armour
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Armour][106] Front armour | {frontTurretArmour} mm | ![ArmourSlope][107] Front armour slope | {frontTurretArmourSlope} º |
+| ![Armour][106] Rear armour | {rearTurretArmour} mm | ![ArmourSlope][107] Rear armour slope | {rearTurretArmourSlope} º |
+| ![Armour][106] Sides armour | {sideTurretArmour} mm | ![ArmourSlope][107] Sides armour slope | {sideTurretArmourSlope} º |
+| ![Armour][106] Top armour | {topTurretArmour} mm | ![ArmourSlope][107] Top armour slope | {topTurretArmourSlope} º |
+-->
+
 ## Line of sight
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 120.000008 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 120.000008 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 0 |
 
 ## Motion
 
@@ -54,7 +71,7 @@ maximize the accuracy.
 [104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
 [105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
 [106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
-
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/armor_slope.png
 ## Weapons
 
 ### obice100mml17he
@@ -75,7 +92,7 @@ maximize the accuracy.
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 3040, armouredvehicles = 2533.3335, bunkers = 1900, guns = 2280, hardships = 1900, heavytanks = 1900, infantry = 5700, invincible = 0.0001, lightbuildings = 3040, lighttanks = 1900, mediumtanks = 1900, mines = 3800, planes = 3800, ships = 4275, shipturrets = 2280, unarmouredvehicles = 3800, default = 3800, 
+![Damage][105] Damage: armouredplanes = 2280, armouredvehicles = 1900, bunkers = 1900, guns = 2280, hardships = 1900, heavytanks = 1266.66675, infantry = 5700, invincible = 0.0001, lightbuildings = 3040, lighttanks = 1266.66675, mediumtanks = 1266.66675, mines = 3800, planes = 3800, ships = 8142.85693, shipturrets = 2280, unarmouredvehicles = 3800, default = 3800, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

@@ -32,7 +32,7 @@ On the other hand, this unit is not able to damage structures or vehicles
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 195.000015 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 840 |
+| ![LOS][4] Sight range | 195.000015 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 840 |
 
 ## Motion
 
@@ -76,7 +76,7 @@ On the other hand, this unit is not able to damage structures or vehicles
 
 ![Targets][104] Targets: deployed, softveh, infantry, para, 
 
-![Damage][105] Damage: armouredplanes = 78.125, armouredvehicles = 520.833313, bunkers = 0.0001, guns = 625, hardships = 0.0001, heavytanks = 0.0001, infantry = 1700, invincible = 0.0001, lightbuildings = 39.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 104.166672, ships = 0.0001, shipturrets = 267.857147, unarmouredvehicles = 625, default = 104.166672, 
+![Damage][105] Damage: armouredplanes = 69.4444427, armouredvehicles = 520.833313, bunkers = 0.0001, guns = 625, hardships = 0.0001, heavytanks = 0.0001, infantry = 1700, invincible = 0.0001, lightbuildings = 39.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 416.666687, ships = 50, shipturrets = 267.857147, unarmouredvehicles = 625, default = 104.166672, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

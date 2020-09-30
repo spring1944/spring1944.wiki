@@ -39,7 +39,7 @@ This unit can build the following items:
 
 ![rust70-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust70.png) [T-70/M42](units.rust70)
 
-![rust3476-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust3476.png) [T-34-76](units.rust3476)
+![rust3476-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust3476.png) [T-34 Model 1943](units.rust3476)
 
 ![rusisu152-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusisu152.png) [ISU-152](units.rusisu152)
 

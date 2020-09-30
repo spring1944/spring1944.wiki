@@ -1,6 +1,6 @@
 # ![us_sortie_attack-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usp51dmustangga.png) Attack Sortie
 
-![Cost][1] Cost: 5100
+![Cost][1] Cost: 4600
 
 This is a team composed by the following members:
 

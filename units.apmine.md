@@ -20,7 +20,7 @@
 
 ![Targets][104] Targets: minetrigger, 
 
-![Damage][105] Damage: armouredplanes = 320, armouredvehicles = 266.666687, bunkers = 200, guns = 240.000015, hardships = 200, heavytanks = 200, infantry = 600, invincible = 0.0001, lightbuildings = 320, lighttanks = 200, mediumtanks = 200, mines = 0.0001, planes = 400, ships = 450, shipturrets = 240.000015, unarmouredvehicles = 400, default = 400, 
+![Damage][105] Damage: armouredplanes = 240.000015, armouredvehicles = 200, bunkers = 200, guns = 240.000015, hardships = 200, heavytanks = 133.333344, infantry = 600, invincible = 0.0001, lightbuildings = 320, lighttanks = 133.333344, mediumtanks = 133.333344, mines = 0.0001, planes = 400, ships = 857.142822, shipturrets = 240.000015, unarmouredvehicles = 400, default = 400, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

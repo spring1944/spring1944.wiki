@@ -19,7 +19,7 @@ suppresed and destroyed. Keep it away from enemy fire
 | ![Armour][106] Rear armour | 0 mm | ![Armour][106] Sides armour | 0 mm | ![Armour][106] Top armour | 0 mm |
 
 
-![Category][104] Targeted as: deployed, turret, minetrigger, ship, 
+![Category][104] Targeted as: turret, minetrigger, ship, 
 
 ![Armor][105] Damaged as: shipturrets
 
@@ -29,7 +29,7 @@ suppresed and destroyed. Keep it away from enemy fire
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 300 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 180 | ![AirLOS][5] Air detection | 600 | ![SeismicLOS][6] Noise detection | 0 |
 
 
 [1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
@@ -67,7 +67,7 @@ suppresed and destroyed. Keep it away from enemy fire
 
 ![Targets][104] Targets: largeship, openveh, turret, ship, softveh, hardveh, 
 
-![Damage][105] Damage: armouredplanes = 2646, armouredvehicles = 3704.3999, bunkers = 1323, guns = 2646, hardships = 3528, heavytanks = 2381.3999, infantry = 2646, invincible = 0.0001, lightbuildings = 165.375, lighttanks = 2381.3999, mediumtanks = 2381.3999, mines = 0.0001, planes = 2646, ships = 2646, shipturrets = 2646, unarmouredvehicles = 5292, default = 2646, 
+![Damage][105] Damage: armouredplanes = 2646, armouredvehicles = 3704.3999, bunkers = 1323, guns = 2646, hardships = 4410, heavytanks = 2381.3999, infantry = 2646, invincible = 0.0001, lightbuildings = 165.375, lighttanks = 2381.3999, mediumtanks = 2381.3999, mines = 0.0001, planes = 2646, ships = 2646, shipturrets = 2646, unarmouredvehicles = 5292, default = 2646, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -95,7 +95,7 @@ suppresed and destroyed. Keep it away from enemy fire
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 624, armouredvehicles = 520, bunkers = 390, guns = 468.000031, hardships = 390, heavytanks = 390, infantry = 1170, invincible = 0.0001, lightbuildings = 624, lighttanks = 390, mediumtanks = 390, mines = 780, planes = 780, ships = 877.5, shipturrets = 468.000031, unarmouredvehicles = 780, default = 780, 
+![Damage][105] Damage: armouredplanes = 468.000031, armouredvehicles = 390, bunkers = 390, guns = 468.000031, hardships = 390, heavytanks = 260, infantry = 1170, invincible = 0.0001, lightbuildings = 624, lighttanks = 260, mediumtanks = 260, mines = 780, planes = 780, ships = 1671.42847, shipturrets = 468.000031, unarmouredvehicles = 780, default = 780, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

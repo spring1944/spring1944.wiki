@@ -32,7 +32,7 @@ combination of a short range sub-machinegun and grenades.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 840 |
+| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 840 |
 
 ## Motion
 
@@ -76,7 +76,7 @@ combination of a short range sub-machinegun and grenades.
 
 ![Targets][104] Targets: deployed, softveh, infantry, para, 
 
-![Damage][105] Damage: armouredplanes = 2.125, armouredvehicles = 14.166666, bunkers = 0.0001, guns = 17, hardships = 0.0001, heavytanks = 0.0001, infantry = 21.25, invincible = 0.0001, lightbuildings = 1.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 2.83333349, ships = 0.0001, shipturrets = 7.28571415, unarmouredvehicles = 17, default = 2.83333349, 
+![Damage][105] Damage: armouredplanes = 1.88888896, armouredvehicles = 14.166666, bunkers = 0.0001, guns = 17, hardships = 0.0001, heavytanks = 0.0001, infantry = 21.25, invincible = 0.0001, lightbuildings = 1.0625, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 11.333334, ships = 1.36000001, shipturrets = 7.28571415, unarmouredvehicles = 17, default = 2.83333349, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -102,7 +102,7 @@ combination of a short range sub-machinegun and grenades.
 | ![Penetration][106] Penetration (100m) | 25 mm | ![Penetration][106] Penetration (1000m) | 25 mm |
 | ![Reload][107] Fire rate | 0.125 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
 
-![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
+![Targets][104] Targets: infantry, softveh, 
 
 ![Damage][105] Damage: armouredplanes = 880, armouredvehicles = 880, bunkers = 880, guns = 660, hardships = 880, heavytanks = 352, infantry = 2640, invincible = 0.0001, lightbuildings = 586.666687, lighttanks = 352, mediumtanks = 352, mines = 880, planes = 880, ships = 1760, shipturrets = 1760, unarmouredvehicles = 880, default = 880, 
 
@@ -130,7 +130,7 @@ combination of a short range sub-machinegun and grenades.
 | ![Penetration][106] Penetration (100m) | 52 mm | ![Penetration][106] Penetration (1000m) | 52 mm |
 | ![Reload][107] Fire rate | 0.11111111 bullets/s | ![AmmoCost][108] Ammo cost | 0 units/bullet | 
 
-![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
+![Targets][104] Targets: deployed, openveh, ship, building, hardveh, 
 
 ![Damage][105] Damage: armouredplanes = 1390, armouredvehicles = 2085, bunkers = 5560, guns = 1737.5, hardships = 1390, heavytanks = 695, infantry = 1853.33337, invincible = 0.0001, lightbuildings = 2085, lighttanks = 1390, mediumtanks = 1042.5, mines = 1390, planes = 1390, ships = 2085, shipturrets = 2085, unarmouredvehicles = 2780, default = 1390, 
 

@@ -174,7 +174,7 @@ While having speed and good aim helps, soviet guns are generally weaker and not 
 
 01.08.12.09.09.07.01.- ![rusisu152-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusisu152.png) [ISU-152](units.rusisu152)
 
-01.08.12.09.09.07.02.- ![rust3476-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust3476.png) [T-34-76](units.rust3476)
+01.08.12.09.09.07.02.- ![rust3476-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust3476.png) [T-34 Model 1943](units.rust3476)
 
 01.08.12.09.09.07.03.- ![rust70-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust70.png) [T-70/M42](units.rust70)
 
@@ -186,7 +186,7 @@ While having speed and good aim helps, soviet guns are generally weaker and not 
 
 01.08.12.09.09.07.05.02.- ![rusisu152-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusisu152.png) [ISU-152](units.rusisu152)
 
-01.08.12.09.09.07.05.03.- ![rust3476-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust3476.png) [T-34-76](units.rust3476)
+01.08.12.09.09.07.05.03.- ![rust3476-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust3476.png) [T-34 Model 1943](units.rust3476)
 
 01.08.12.09.09.07.05.04.- ![rust70-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust70.png) [T-70/M42](units.rust70)
 
@@ -198,7 +198,7 @@ While having speed and good aim helps, soviet guns are generally weaker and not 
 
 01.08.12.09.09.07.06.02.- ![rusisu152-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusisu152.png) [ISU-152](units.rusisu152)
 
-01.08.12.09.09.07.06.03.- ![rust3476-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust3476.png) [T-34-76](units.rust3476)
+01.08.12.09.09.07.06.03.- ![rust3476-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust3476.png) [T-34 Model 1943](units.rust3476)
 
 01.08.12.09.09.07.06.04.- ![rust70-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust70.png) [T-70/M42](units.rust70)
 

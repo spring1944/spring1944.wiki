@@ -19,7 +19,7 @@ suppresed and destroyed. Keep it away from enemy fire
 | ![Armour][106] Rear armour | 0 mm | ![Armour][106] Sides armour | 0 mm | ![Armour][106] Top armour | 0 mm |
 
 
-![Category][104] Targeted as: deployed, turret, minetrigger, ship, 
+![Category][104] Targeted as: turret, minetrigger, ship, 
 
 ![Armor][105] Damaged as: shipturrets
 
@@ -29,7 +29,7 @@ suppresed and destroyed. Keep it away from enemy fire
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 300 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 180 | ![AirLOS][5] Air detection | 600 | ![SeismicLOS][6] Noise detection | 0 |
 
 
 [1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
@@ -55,7 +55,7 @@ suppresed and destroyed. Keep it away from enemy fire
 
 | Parameter | Minimum | Maximum | Speed |
 |-----------|---------|---------|-------|
-| ![Heading][101] Heading | -360 º | 360 º | 30 º/s |
+| ![Heading][101] Heading | -360 º | 360 º | 45 º/s |
 | ![Pitch][102] Pitch | -90 º | 90 º | 20 º/s |
 
 | Parameter | Value | Parameter | Value |
@@ -67,7 +67,7 @@ suppresed and destroyed. Keep it away from enemy fire
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 668, armouredvehicles = 556.666687, bunkers = 417.5, guns = 501.000031, hardships = 417.5, heavytanks = 417.5, infantry = 1252.5, invincible = 0.0001, lightbuildings = 668, lighttanks = 417.5, mediumtanks = 417.5, mines = 835, planes = 835, ships = 939.375, shipturrets = 501.000031, unarmouredvehicles = 835, default = 835, 
+![Damage][105] Damage: armouredplanes = 501.000031, armouredvehicles = 417.5, bunkers = 417.5, guns = 501.000031, hardships = 417.5, heavytanks = 278.333344, infantry = 1252.5, invincible = 0.0001, lightbuildings = 668, lighttanks = 278.333344, mediumtanks = 278.333344, mines = 835, planes = 835, ships = 1789.28564, shipturrets = 501.000031, unarmouredvehicles = 835, default = 835, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

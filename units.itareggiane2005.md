@@ -31,7 +31,7 @@ vehicles.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![Speed][7] Max speed | 132.300003 km/h | ![Turn][8] Turn rate | 8 º/s | ![Fuel][9] Max fuel | 150 s |
+| ![Speed][7] Max speed | 152.550003 km/h | ![Turn][8] Turn rate | 8 º/s | ![Fuel][9] Max fuel | 150 s |
 
 
 [1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
@@ -67,7 +67,7 @@ vehicles.
 
 ![Targets][104] Targets: air, infantry, turret, ship, largeship, para, softveh, deployed, openveh, 
 
-![Damage][105] Damage: armouredplanes = 6.25, armouredvehicles = 41.6666641, bunkers = 0.0001, guns = 50, hardships = 0.0001, heavytanks = 0.0001, infantry = 62.5, invincible = 0.0001, lightbuildings = 3.125, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 8.33333397, ships = 0.0001, shipturrets = 21.4285717, unarmouredvehicles = 50, default = 8.33333397, 
+![Damage][105] Damage: armouredplanes = 5.55555582, armouredvehicles = 41.6666641, bunkers = 0.0001, guns = 50, hardships = 0.0001, heavytanks = 0.0001, infantry = 62.5, invincible = 0.0001, lightbuildings = 3.125, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 33.3333359, ships = 4, shipturrets = 21.4285717, unarmouredvehicles = 50, default = 8.33333397, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -95,7 +95,7 @@ vehicles.
 
 ![Targets][104] Targets: air, infantry, turret, ship, largeship, para, softveh, deployed, openveh, 
 
-![Damage][105] Damage: armouredplanes = 6.25, armouredvehicles = 41.6666641, bunkers = 0.0001, guns = 50, hardships = 0.0001, heavytanks = 0.0001, infantry = 62.5, invincible = 0.0001, lightbuildings = 3.125, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 8.33333397, ships = 0.0001, shipturrets = 21.4285717, unarmouredvehicles = 50, default = 8.33333397, 
+![Damage][105] Damage: armouredplanes = 5.55555582, armouredvehicles = 41.6666641, bunkers = 0.0001, guns = 50, hardships = 0.0001, heavytanks = 0.0001, infantry = 62.5, invincible = 0.0001, lightbuildings = 3.125, lighttanks = 0.0001, mediumtanks = 0.0001, mines = 0.0001, planes = 33.3333359, ships = 4, shipturrets = 21.4285717, unarmouredvehicles = 50, default = 8.33333397, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -123,7 +123,7 @@ vehicles.
 
 ![Targets][104] Targets: deployed, infantry, turret, ship, hardveh, largeship, softveh, air, openveh, 
 
-![Damage][105] Damage: armouredplanes = 41.6000023, armouredvehicles = 34.6666679, bunkers = 26, guns = 31.2000008, hardships = 26, heavytanks = 26, infantry = 78, invincible = 0.0001, lightbuildings = 41.6000023, lighttanks = 26, mediumtanks = 26, mines = 52, planes = 52, ships = 58.5, shipturrets = 31.2000008, unarmouredvehicles = 52, default = 52, 
+![Damage][105] Damage: armouredplanes = 31.2000008, armouredvehicles = 26, bunkers = 26, guns = 31.2000008, hardships = 26, heavytanks = 17.333334, infantry = 78, invincible = 0.0001, lightbuildings = 41.6000023, lighttanks = 17.333334, mediumtanks = 17.333334, mines = 52, planes = 52, ships = 111.428566, shipturrets = 31.2000008, unarmouredvehicles = 52, default = 52, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -151,7 +151,7 @@ vehicles.
 
 ![Targets][104] Targets: deployed, infantry, turret, ship, hardveh, largeship, softveh, air, openveh, 
 
-![Damage][105] Damage: armouredplanes = 41.6000023, armouredvehicles = 34.6666679, bunkers = 26, guns = 31.2000008, hardships = 26, heavytanks = 26, infantry = 78, invincible = 0.0001, lightbuildings = 41.6000023, lighttanks = 26, mediumtanks = 26, mines = 52, planes = 52, ships = 58.5, shipturrets = 31.2000008, unarmouredvehicles = 52, default = 52, 
+![Damage][105] Damage: armouredplanes = 31.2000008, armouredvehicles = 26, bunkers = 26, guns = 31.2000008, hardships = 26, heavytanks = 17.333334, infantry = 78, invincible = 0.0001, lightbuildings = 41.6000023, lighttanks = 17.333334, mediumtanks = 17.333334, mines = 52, planes = 52, ships = 111.428566, shipturrets = 31.2000008, unarmouredvehicles = 52, default = 52, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -179,7 +179,7 @@ vehicles.
 
 ![Targets][104] Targets: deployed, infantry, turret, ship, hardveh, largeship, softveh, air, openveh, 
 
-![Damage][105] Damage: armouredplanes = 41.6000023, armouredvehicles = 34.6666679, bunkers = 26, guns = 31.2000008, hardships = 26, heavytanks = 26, infantry = 78, invincible = 0.0001, lightbuildings = 41.6000023, lighttanks = 26, mediumtanks = 26, mines = 52, planes = 52, ships = 58.5, shipturrets = 31.2000008, unarmouredvehicles = 52, default = 52, 
+![Damage][105] Damage: armouredplanes = 31.2000008, armouredvehicles = 26, bunkers = 26, guns = 31.2000008, hardships = 26, heavytanks = 17.333334, infantry = 78, invincible = 0.0001, lightbuildings = 41.6000023, lighttanks = 17.333334, mediumtanks = 17.333334, mines = 52, planes = 52, ships = 111.428566, shipturrets = 31.2000008, unarmouredvehicles = 52, default = 52, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

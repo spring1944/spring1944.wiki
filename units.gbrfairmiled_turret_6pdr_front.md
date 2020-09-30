@@ -19,7 +19,7 @@ suppresed and destroyed. Keep it away from enemy fire
 | ![Armour][106] Rear armour | 0 mm | ![Armour][106] Sides armour | 0 mm | ![Armour][106] Top armour | 0 mm |
 
 
-![Category][104] Targeted as: deployed, turret, minetrigger, ship, 
+![Category][104] Targeted as: turret, minetrigger, ship, 
 
 ![Armor][105] Damaged as: shipturrets
 
@@ -29,7 +29,7 @@ suppresed and destroyed. Keep it away from enemy fire
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 300 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 180 | ![AirLOS][5] Air detection | 600 | ![SeismicLOS][6] Noise detection | 0 |
 
 
 [1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
@@ -63,11 +63,11 @@ suppresed and destroyed. Keep it away from enemy fire
 | ![Range][103] Range | 720 m | ![Explosion][105] Effect radius | 27.5 m |
 | ![Accuracy][104] Inaccuracy | 0.00900172 | ![Accuracy][104] Moving inaccuracy | 0.02091686 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
-| ![Reload][107] Fire rate | 0.66666669 bullets/s | ![AmmoCost][108] Ammo cost | 10 units/bullet | 
+| ![Reload][107] Fire rate | 0.83333331 bullets/s | ![AmmoCost][108] Ammo cost | 10 units/bullet | 
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 608, armouredvehicles = 506.666687, bunkers = 380, guns = 456.000031, hardships = 380, heavytanks = 380, infantry = 1140, invincible = 0.0001, lightbuildings = 608, lighttanks = 380, mediumtanks = 380, mines = 760, planes = 760, ships = 855, shipturrets = 456.000031, unarmouredvehicles = 760, default = 760, 
+![Damage][105] Damage: armouredplanes = 456.000031, armouredvehicles = 380, bunkers = 380, guns = 456.000031, hardships = 380, heavytanks = 253.333344, infantry = 1140, invincible = 0.0001, lightbuildings = 608, lighttanks = 253.333344, mediumtanks = 253.333344, mines = 760, planes = 760, ships = 1628.57141, shipturrets = 456.000031, unarmouredvehicles = 760, default = 760, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

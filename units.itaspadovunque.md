@@ -13,11 +13,9 @@ AA guns require some time to become deployed.
 
 ## Structural details
 
-| Parameter | Value | Parameter | Value | Parameter | Value |
-|-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 1200 | ![Health][2] Health points | 926.759827 | ![Armour][106] Front armour | 0 mm |
-| ![Armour][106] Rear armour | 0 mm | ![Armour][106] Sides armour | 0 mm | ![Armour][106] Top armour | 0 mm |
-
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Cost][1] Cost | 1200 | ![Health][2] Health points |926.759827 |
 
 ![Category][104] Targeted as: minetrigger, softveh, 
 
@@ -25,11 +23,30 @@ AA guns require some time to become deployed.
 
 ![Ammo][11] Max ammo: 19
 
+<!--
+### Base armour
+
+| ![Armour][106] Front armour | {frontArmour} mm | ![ArmourSlope][107] Front armour slope | {frontArmourSlope} º |
+| ![Armour][106] Rear armour | {rearArmour} mm | ![ArmourSlope][107] Rear armour slope | {rearArmourSlope} º |
+| ![Armour][106] Sides armour | {sideArmour} mm | ![ArmourSlope][107] Sides armour slope | {sideArmourSlope} º |
+| ![Armour][106] Top armour | {topArmour} mm | ![ArmourSlope][107] Top armour slope | {topArmourSlope} º |
+-->
+<!--
+### Turret armour
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Armour][106] Front armour | {frontTurretArmour} mm | ![ArmourSlope][107] Front armour slope | {frontTurretArmourSlope} º |
+| ![Armour][106] Rear armour | {rearTurretArmour} mm | ![ArmourSlope][107] Rear armour slope | {rearTurretArmourSlope} º |
+| ![Armour][106] Sides armour | {sideTurretArmour} mm | ![ArmourSlope][107] Sides armour slope | {sideTurretArmourSlope} º |
+| ![Armour][106] Top armour | {topTurretArmour} mm | ![ArmourSlope][107] Top armour slope | {topTurretArmourSlope} º |
+-->
+
 ## Line of sight
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 120.000008 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 120.000008 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 0 |
 
 ## Motion
 
@@ -53,7 +70,7 @@ AA guns require some time to become deployed.
 [104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
 [105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
 [106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
-
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/armor_slope.png
 ## Weapons
 
 ### bredam3520mmaa
@@ -74,7 +91,7 @@ AA guns require some time to become deployed.
 
 ![Targets][104] Targets: air, 
 
-![Damage][105] Damage: armouredplanes = 65.5999985, armouredvehicles = 54.6666679, bunkers = 41, guns = 49.2000008, hardships = 41, heavytanks = 41, infantry = 123, invincible = 0.0001, lightbuildings = 65.5999985, lighttanks = 41, mediumtanks = 41, mines = 82, planes = 82, ships = 92.25, shipturrets = 49.2000008, unarmouredvehicles = 82, default = 82, 
+![Damage][105] Damage: armouredplanes = 49.2000008, armouredvehicles = 41, bunkers = 41, guns = 49.2000008, hardships = 41, heavytanks = 27.333334, infantry = 123, invincible = 0.0001, lightbuildings = 65.5999985, lighttanks = 27.333334, mediumtanks = 27.333334, mines = 82, planes = 82, ships = 175.714279, shipturrets = 49.2000008, unarmouredvehicles = 82, default = 82, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

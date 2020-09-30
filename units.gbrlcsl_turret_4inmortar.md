@@ -19,7 +19,7 @@ suppresed and destroyed. Keep it away from enemy fire
 | ![Armour][106] Rear armour | 0 mm | ![Armour][106] Sides armour | 0 mm | ![Armour][106] Top armour | 0 mm |
 
 
-![Category][104] Targeted as: deployed, turret, minetrigger, ship, 
+![Category][104] Targeted as: turret, minetrigger, ship, 
 
 ![Armor][105] Damaged as: shipturrets
 
@@ -29,7 +29,7 @@ suppresed and destroyed. Keep it away from enemy fire
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 300 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 180 | ![AirLOS][5] Air detection | 600 | ![SeismicLOS][6] Noise detection | 0 |
 
 
 [1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
@@ -60,12 +60,12 @@ suppresed and destroyed. Keep it away from enemy fire
 
 | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|
-| ![Range][103] Range | 870.000061 m | ![Explosion][105] Effect radius | 15 m |
+| ![Range][103] Range | 739.200012 m | ![Explosion][105] Effect radius | 15 m |
 | ![Accuracy][104] Inaccuracy | 0.04364505 | ![Accuracy][104] Moving inaccuracy | 0.04364505 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
 | ![Reload][107] Fire rate | 0.08333334 bullets/s | ![AmmoCost][108] Ammo cost | 15 units/bullet | 
 
-![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
+![Targets][104] Targets: deployed, openveh, building, softveh, infantry, hardveh, 
 
 ![Damage][105] Damage: armouredplanes = 10, armouredvehicles = 10, bunkers = 10, guns = 10, hardships = 10, heavytanks = 10, infantry = 10, invincible = 10, lightbuildings = 10, lighttanks = 10, mediumtanks = 10, mines = 10, planes = 10, ships = 10, shipturrets = 10, unarmouredvehicles = 10, default = 10, 
 

@@ -31,7 +31,7 @@ to protect the spot against enemy infantry raids.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 840 |
+| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 840 |
 
 ## Motion
 
@@ -71,7 +71,7 @@ to protect the spot against enemy infantry raids.
 | ![Range][103] Range | 156 m | ![Explosion][105] Effect radius | 40 m |
 | ![Accuracy][104] Inaccuracy | 0 | ![Accuracy][104] Moving inaccuracy | 0 |
 | ![Penetration][106] Penetration (100m) | 0 mm | ![Penetration][106] Penetration (1000m) | 0 mm |
-| ![Reload][107] Fire rate | 1.25 bullets/s | ![AmmoCost][108] Ammo cost | 4 units/bullet | 
+| ![Reload][107] Fire rate | 1.25 bullets/s | ![AmmoCost][108] Ammo cost | 2 units/bullet | 
 
 ![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
 

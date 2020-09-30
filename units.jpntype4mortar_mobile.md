@@ -24,7 +24,7 @@ Watch out, mortars are ammo hungry! They can eventually drain your storages...
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![Cost][1] Cost | 1500 | ![Health][2] Health points | 188 | ![Flag][3] Flag capturing | 0 |
+| ![Cost][1] Cost | 2625 | ![Health][2] Health points | 188 | ![Flag][3] Flag capturing | 0 |
 
 ![Category][104] Targeted as: minetrigger, infantry, 
 
@@ -36,7 +36,7 @@ Watch out, mortars are ammo hungry! They can eventually drain your storages...
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 840 |
+| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 840 |
 
 ## Motion
 

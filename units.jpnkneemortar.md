@@ -36,7 +36,7 @@ Watch out, mortars are ammo hungry! They can eventually drain your storages...
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 840 |
+| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 840 |
 
 ## Motion
 
@@ -80,7 +80,7 @@ Watch out, mortars are ammo hungry! They can eventually drain your storages...
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 240, armouredvehicles = 200, bunkers = 150, guns = 180, hardships = 150, heavytanks = 150, infantry = 450, invincible = 0.0001, lightbuildings = 240, lighttanks = 150, mediumtanks = 150, mines = 300, planes = 300, ships = 337.5, shipturrets = 180, unarmouredvehicles = 300, default = 300, 
+![Damage][105] Damage: armouredplanes = 180, armouredvehicles = 150, bunkers = 150, guns = 180, hardships = 150, heavytanks = 100, infantry = 450, invincible = 0.0001, lightbuildings = 240, lighttanks = 100, mediumtanks = 100, mines = 300, planes = 300, ships = 642.857117, shipturrets = 180, unarmouredvehicles = 300, default = 300, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

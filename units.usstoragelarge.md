@@ -12,7 +12,7 @@ Of course, this units should be placed as far away as possible of enemy fire.
 
 | Parameter                  | Value       | Parameter                | Value           |
 |----------------------------|-------------|--------------------------|-----------------|
-| ![Cost][1] Cost            | 4500 | ![Time][2] Build time    | 4500     |
+| ![Cost][1] Cost            | 7000 | ![Time][2] Build time    | 7000     |
 | ![Health][3] Health points | 1800 | ![Ammo][4] Ammo capacity | 3120 |
 
 

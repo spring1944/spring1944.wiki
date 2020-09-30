@@ -33,7 +33,7 @@ them at the time of setting up your anti-tank defenses.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 900.000061 | ![SeismicLOS][6] Noise detection | 840 |
+| ![LOS][4] Sight range | 390.000031 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 840 |
 
 ## Motion
 
@@ -77,7 +77,7 @@ them at the time of setting up your anti-tank defenses.
 
 ![Targets][104] Targets: deployed, openveh, infantry, ship, building, softveh, largeship, hardveh, 
 
-![Damage][105] Damage: armouredplanes = 402, armouredvehicles = 562.799988, bunkers = 201, guns = 402, hardships = 536, heavytanks = 361.799988, infantry = 402, invincible = 0.0001, lightbuildings = 25.125, lighttanks = 361.799988, mediumtanks = 361.799988, mines = 0.0001, planes = 402, ships = 402, shipturrets = 402, unarmouredvehicles = 804, default = 402, 
+![Damage][105] Damage: armouredplanes = 402, armouredvehicles = 562.799988, bunkers = 201, guns = 402, hardships = 670, heavytanks = 361.799988, infantry = 402, invincible = 0.0001, lightbuildings = 25.125, lighttanks = 361.799988, mediumtanks = 361.799988, mines = 0.0001, planes = 402, ships = 402, shipturrets = 402, unarmouredvehicles = 804, default = 402, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png

@@ -29,7 +29,7 @@ suppressed.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |-----------|-------|-----------|-------|-----------|-------|
-| ![LOS][4] Sight range | 75 | ![AirLOS][5] Air detection | 600 | ![SeismicLOS][6] Noise detection | 0 |
+| ![LOS][4] Sight range | 75 | ![AirLOS][5] Air detection | 480.000031 | ![SeismicLOS][6] Noise detection | 0 |
 
 
 [1]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/hammer_icon.png
@@ -67,7 +67,7 @@ suppressed.
 
 ![Targets][104] Targets: largeship, openveh, turret, ship, softveh, hardveh, 
 
-![Damage][105] Damage: armouredplanes = 980, armouredvehicles = 980, bunkers = 980, guns = 980, hardships = 1225, heavytanks = 882, infantry = 980, invincible = 0.0001, lightbuildings = 98, lighttanks = 882, mediumtanks = 882, mines = 980, planes = 980, ships = 1960, shipturrets = 1960, unarmouredvehicles = 980, default = 980, 
+![Damage][105] Damage: armouredplanes = 980, armouredvehicles = 980, bunkers = 980, guns = 980, hardships = 1225, heavytanks = 882, infantry = 980, invincible = 0.0001, lightbuildings = 98, lighttanks = 882, mediumtanks = 882, mines = 980, planes = 980, ships = 490, shipturrets = 653.333374, unarmouredvehicles = 980, default = 980, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -95,7 +95,7 @@ suppressed.
 
 ![Targets][104] Targets: largeship, openveh, turret, ship, softveh, hardveh, 
 
-![Damage][105] Damage: armouredplanes = 1225, armouredvehicles = 1715, bunkers = 612.5, guns = 1225, hardships = 1633.33337, heavytanks = 1102.5, infantry = 1225, invincible = 0.0001, lightbuildings = 76.5625, lighttanks = 1102.5, mediumtanks = 1102.5, mines = 0.0001, planes = 1225, ships = 1225, shipturrets = 1225, unarmouredvehicles = 2450, default = 1225, 
+![Damage][105] Damage: armouredplanes = 1225, armouredvehicles = 1715, bunkers = 612.5, guns = 1225, hardships = 2041.66663, heavytanks = 1102.5, infantry = 1225, invincible = 0.0001, lightbuildings = 76.5625, lighttanks = 1102.5, mediumtanks = 1102.5, mines = 0.0001, planes = 1225, ships = 1225, shipturrets = 1225, unarmouredvehicles = 2450, default = 1225, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
@@ -123,7 +123,7 @@ suppressed.
 
 ![Targets][104] Targets: deployed, openveh, turret, ship, building, hardveh, largeship, softveh, infantry, 
 
-![Damage][105] Damage: armouredplanes = 216, armouredvehicles = 180, bunkers = 135, guns = 162, hardships = 135, heavytanks = 135, infantry = 405, invincible = 0.0001, lightbuildings = 216, lighttanks = 135, mediumtanks = 135, mines = 270, planes = 270, ships = 303.75, shipturrets = 162, unarmouredvehicles = 270, default = 270, 
+![Damage][105] Damage: armouredplanes = 162, armouredvehicles = 135, bunkers = 135, guns = 162, hardships = 135, heavytanks = 90, infantry = 405, invincible = 0.0001, lightbuildings = 216, lighttanks = 90, mediumtanks = 90, mines = 270, planes = 270, ships = 578.571411, shipturrets = 162, unarmouredvehicles = 270, default = 270, 
 
 [101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
 [102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
