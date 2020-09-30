@@ -27,6 +27,8 @@ maximize the accuracy.
 
 ### Base armour
 
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
 | ![Armour][106] Front armour | 15 mm | ![ArmourSlope][107] Front armour slope | 73 º |
 | ![Armour][106] Rear armour | 15 mm | ![ArmourSlope][107] Rear armour slope | -14 º |
 | ![Armour][106] Sides armour | 15 mm | ![ArmourSlope][107] Sides armour slope | 0 º |

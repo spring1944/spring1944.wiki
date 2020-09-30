@@ -24,6 +24,8 @@ This unit is unarmed until it is not deployed.
 <!--
 ### Base armour
 
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
 | ![Armour][106] Front armour | {frontArmour} mm | ![ArmourSlope][107] Front armour slope | {frontArmourSlope} º |
 | ![Armour][106] Rear armour | {rearArmour} mm | ![ArmourSlope][107] Rear armour slope | {rearArmourSlope} º |
 | ![Armour][106] Sides armour | {sideArmour} mm | ![ArmourSlope][107] Sides armour slope | {sideArmourSlope} º |

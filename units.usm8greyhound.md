@@ -27,6 +27,8 @@ are cheap enough to worth making a couple of them.
 
 ### Base armour
 
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
 | ![Armour][106] Front armour | 19 mm | ![ArmourSlope][107] Front armour slope | 44 º |
 | ![Armour][106] Rear armour | 5 mm | ![ArmourSlope][107] Rear armour slope | 0 º |
 | ![Armour][106] Sides armour | 10 mm | ![ArmourSlope][107] Sides armour slope | 19 º |

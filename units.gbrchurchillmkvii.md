@@ -24,6 +24,8 @@ tank that can be hardly penetrated by the biggest weapons of the game.
 
 ### Base armour
 
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
 | ![Armour][106] Front armour | 152 mm | ![ArmourSlope][107] Front armour slope | 1 º |
 | ![Armour][106] Rear armour | 51 mm | ![ArmourSlope][107] Rear armour slope | 1 º |
 | ![Armour][106] Sides armour | 95 mm | ![ArmourSlope][107] Sides armour slope | 0 º |

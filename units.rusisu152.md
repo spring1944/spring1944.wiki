@@ -26,6 +26,8 @@ may performs nice.
 
 ### Base armour
 
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
 | ![Armour][106] Front armour | 90 mm | ![ArmourSlope][107] Front armour slope | -31 º |
 | ![Armour][106] Rear armour | 60 mm | ![ArmourSlope][107] Rear armour slope | 50 º |
 | ![Armour][106] Sides armour | 90 mm | ![ArmourSlope][107] Sides armour slope | 0 º |

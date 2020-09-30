@@ -26,6 +26,8 @@ damage.
 
 ### Base armour
 
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
 | ![Armour][106] Front armour | 60 mm | ![ArmourSlope][107] Front armour slope | 42 º |
 | ![Armour][106] Rear armour | 50 mm | ![ArmourSlope][107] Rear armour slope | -1 º |
 | ![Armour][106] Sides armour | 55 mm | ![ArmourSlope][107] Sides armour slope | 0 º |

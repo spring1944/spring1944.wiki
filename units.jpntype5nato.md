@@ -25,6 +25,8 @@ weapon.
 
 ### Base armour
 
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
 | ![Armour][106] Front armour | 12 mm | ![ArmourSlope][107] Front armour slope | 25 º |
 | ![Armour][106] Rear armour | 4 mm | ![ArmourSlope][107] Rear armour slope | 1 º |
 | ![Armour][106] Sides armour | 12 mm | ![ArmourSlope][107] Sides armour slope | 0 º |

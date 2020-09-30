@@ -28,6 +28,8 @@ instead.
 
 ### Base armour
 
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
 | ![Armour][106] Front armour | 12 mm | ![ArmourSlope][107] Front armour slope | 60 º |
 | ![Armour][106] Rear armour | 12 mm | ![ArmourSlope][107] Rear armour slope | -33 º |
 | ![Armour][106] Sides armour | 13 mm | ![ArmourSlope][107] Sides armour slope | -15 º |

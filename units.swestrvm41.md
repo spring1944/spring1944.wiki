@@ -28,6 +28,8 @@ run strategy.
 
 ### Base armour
 
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
 | ![Armour][106] Front armour | 50 mm | ![ArmourSlope][107] Front armour slope | 19 º |
 | ![Armour][106] Rear armour | 15 mm | ![ArmourSlope][107] Rear armour slope | 15 º |
 | ![Armour][106] Sides armour | 20 mm | ![ArmourSlope][107] Sides armour slope | 0 º |

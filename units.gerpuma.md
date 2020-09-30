@@ -27,6 +27,8 @@ which make them an easy prey.
 
 ### Base armour
 
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
 | ![Armour][106] Front armour | 30 mm | ![ArmourSlope][107] Front armour slope | 55 º |
 | ![Armour][106] Rear armour | 10 mm | ![ArmourSlope][107] Rear armour slope | 21 º |
 | ![Armour][106] Sides armour | 8 mm | ![ArmourSlope][107] Sides armour slope | 35 º |
