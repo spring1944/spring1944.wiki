@@ -19,7 +19,7 @@ This unit is unarmed until it is not deployed.
 
 ![Armor][105] Damaged as: unarmouredvehicles
 
-![Ammo][11] Max ammo: 4
+![Ammo][11] Max ammo: 2
 
 <!--
 ### Base armour
@@ -71,6 +71,36 @@ This unit is unarmed until it is not deployed.
 [105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
 [106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
 [107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/armor_slope.png
+## Weapons
+
+### buzoganyveto44mheat
+
+
+
+| Parameter | Minimum | Maximum | Speed |
+|-----------|---------|---------|-------|
+| ![Heading][101] Heading | -210 º | -150 º | 35.2000008 º/s |
+| ![Pitch][102] Pitch | -15.963751 º | 44.0362396 º | 35.2000008 º/s |
+
+| Parameter | Value | Parameter | Value |
+|-----------|-------|-----------|-------|
+| ![Range][103] Range | 444.000031 m | ![Explosion][105] Effect radius | 16 m |
+| ![Accuracy][104] Inaccuracy | 0 | ![Accuracy][104] Moving inaccuracy | 0 |
+| ![Penetration][106] Penetration (100m) | 300 mm | ![Penetration][106] Penetration (1000m) | 300 mm |
+| ![Reload][107] Fire rate | 0.2 bullets/s | ![AmmoCost][108] Ammo cost | 50 units/bullet | 
+
+![Targets][104] Targets: largeship, openveh, ship, softveh, hardveh, 
+
+![Damage][105] Damage: armouredplanes = 8000, armouredvehicles = 8000, bunkers = 8000, guns = 8000, hardships = 10000, heavytanks = 7200, infantry = 8000, invincible = 0.0001, lightbuildings = 800, lighttanks = 7200, mediumtanks = 7200, mines = 8000, planes = 8000, ships = 4000, shipturrets = 5333.3335, unarmouredvehicles = 8000, default = 8000, 
+
+[101]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunheading_icon.png
+[102]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/gunpitch_icon.png
+[103]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/range_icon.png
+[104]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/accuracy_icon.png
+[105]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/explosion_icon.png
+[106]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/penetration.png
+[107]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/reload_icon.png
+[108]: https://raw.githubusercontent.com/wiki/spring1944/spring1944/images/wiki_widget/ammo_icon.png
 ## Transformations
 
 This unit can be converted in the following ones:
