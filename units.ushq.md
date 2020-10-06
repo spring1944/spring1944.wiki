@@ -1,4 +1,4 @@
-# ![ushq-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ushq.png) US Army HQ
+# [[/unitpics/ushq.png]] US Army HQ
 
 ## Introduction
 
@@ -33,11 +33,11 @@ forces.
 
 This unit can build the following items:
 
-![us_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usl4.png) [Recon Sortie](units.us_sortie_recon)
+[[/unitpics/usl4.png]] [Recon Sortie](units.us_sortie_recon)
 
-![ushqengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ushqengineer.png) [Field Engineer](units.ushqengineer)
+[[/unitpics/ushqengineer.png]] [Field Engineer](units.ushqengineer)
 
-![us_platoon_hq-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usrifle.png) [Rifle Squad](units.us_platoon_hq)
+[[/unitpics/usrifle.png]] [Rifle Squad](units.us_platoon_hq)
 
-![us_platoon_hq_pioneers-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uspioneer.png) [Pioneer Squad](units.us_platoon_hq_pioneers)
+[[/unitpics/uspioneer.png]] [Pioneer Squad](units.us_platoon_hq_pioneers)
 

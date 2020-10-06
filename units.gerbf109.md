@@ -1,4 +1,4 @@
-# ![gerbf109-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerbf109.png) BF 109K-4
+# [[/unitpics/gerbf109.png]] BF 109K-4
 
 ## Introduction
 

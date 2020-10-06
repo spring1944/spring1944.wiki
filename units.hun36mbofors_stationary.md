@@ -1,4 +1,4 @@
-# ![hun36mbofors_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun36mbofors_stationary.png) Deployed 36M Bofors
+# [[/unitpics/hun36mbofors_stationary.png]] Deployed 36M Bofors
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-![hun36mbofors_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun36mbofors_truck.png) [Towed 36M Bofors](units.hun36mbofors_truck)
+[[/unitpics/hun36mbofors_truck.png]] [Towed 36M Bofors](units.hun36mbofors_truck)
 

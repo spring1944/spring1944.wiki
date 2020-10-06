@@ -1,4 +1,4 @@
-# ![itagabbiano_turret_100mm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itagabbiano_turret_100mm.png) 100mm Turret
+# [[/unitpics/itagabbiano_turret_100mm.png]] 100mm Turret
 
 ## Introduction
 

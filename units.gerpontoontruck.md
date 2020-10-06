@@ -1,4 +1,4 @@
-# ![gerpontoontruck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpontoontruck.png) Opel Blitz Pontoon Carrier
+# [[/unitpics/gerpontoontruck.png]] Opel Blitz Pontoon Carrier
 
 ## Introduction
 
@@ -76,5 +76,5 @@ be engaged by almost every weapon of the game, becoming a very good target.
 
 This unit can be converted in the following ones:
 
-![gerboatyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerboatyard.png) [Boat Yard](units.gerboatyard)
+[[/unitpics/gerboatyard.png]] [Boat Yard](units.gerboatyard)
 

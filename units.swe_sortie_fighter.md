@@ -1,4 +1,4 @@
-# ![swe_sortie_fighter-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swej21a.png) Air Superiority Fighter Sortie
+# [[/unitpics/swej21a.png]] Air Superiority Fighter Sortie
 
 ![Cost][1] Cost: 4050
 

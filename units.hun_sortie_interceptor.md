@@ -1,4 +1,4 @@
-# ![hun_sortie_interceptor-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunbf109.png) Interceptor Sortie
+# [[/unitpics/hunbf109.png]] Interceptor Sortie
 
 ![Cost][1] Cost: 3940
 

@@ -1,4 +1,4 @@
-# ![gerpak40_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpak40_stationary.png) Deployed 7.5cm PaK 40
+# [[/unitpics/gerpak40_stationary.png]] Deployed 7.5cm PaK 40
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-![gerpak40_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpak40_truck.png) [Towed 7.5cm PaK 40](units.gerpak40_truck)
+[[/unitpics/gerpak40_truck.png]] [Towed 7.5cm PaK 40](units.gerpak40_truck)
 

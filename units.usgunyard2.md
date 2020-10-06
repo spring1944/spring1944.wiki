@@ -1,4 +1,4 @@
-# ![usgunyard2-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgunyard.png) Long Range Artillery Yard
+# [[/unitpics/usgunyard.png]] Long Range Artillery Yard
 
 ## Introduction
 
@@ -34,17 +34,17 @@ safe position. Watch out of your ammo storages, they will be quickly emptied.
 
 This unit can build the following items:
 
-![usgmcengvehicle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmcengvehicle.png) [CCKW-353 Engineer Vehicle](units.usgmcengvehicle)
+[[/unitpics/usgmcengvehicle.png]] [CCKW-353 Engineer Vehicle](units.usgmcengvehicle)
 
-![usgmctruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmctruck.png) [GMC 2.5t Truck](units.usgmctruck)
+[[/unitpics/usgmctruck.png]] [GMC 2.5t Truck](units.usgmctruck)
 
-![usm8gun-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm8gun.png) [75mm M8](units.usm8gun)
+[[/unitpics/usm8gun.png]] [75mm M8](units.usm8gun)
 
-![usm5gun_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm5gun_truck.png) [Towed 3-Inch M5](units.usm5gun_truck)
+[[/unitpics/usm5gun_truck.png]] [Towed 3-Inch M5](units.usm5gun_truck)
 
-![usm2gun_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm2gun_truck.png) [Towed 105mm M2](units.usm2gun_truck)
+[[/unitpics/usm2gun_truck.png]] [Towed 105mm M2](units.usm2gun_truck)
 
-![usm1_45ingun_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm1_45ingun_truck.png) [Towed 4.5 inch Gun M1](units.usm1_45ingun_truck)
+[[/unitpics/usm1_45ingun_truck.png]] [Towed 4.5 inch Gun M1](units.usm1_45ingun_truck)
 
-![usm1bofors_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm1bofors_truck.png) [Towed 40mm M1 Bofors](units.usm1bofors_truck)
+[[/unitpics/usm1bofors_truck.png]] [Towed 40mm M1 Bofors](units.usm1bofors_truck)
 

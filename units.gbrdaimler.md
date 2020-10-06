@@ -1,4 +1,4 @@
-# ![gbrdaimler-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrdaimler.png) Daimler Armoured Car Mk.II
+# [[/unitpics/gbrdaimler.png]] Daimler Armoured Car Mk.II
 
 ## Introduction
 

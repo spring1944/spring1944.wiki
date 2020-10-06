@@ -1,4 +1,4 @@
-# ![rus_platoon_atlight-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusptrd.png) Anti-Tank Rifle Squad
+# [[/unitpics/rusptrd.png]] Anti-Tank Rifle Squad
 
 ![Cost][1] Cost: 820
 

@@ -1,4 +1,4 @@
-# ![rus_sortie_tankbuster-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusil2ptab.png) Attack Sortie
+# [[/unitpics/rusil2ptab.png]] Attack Sortie
 
 ![Cost][1] Cost: 6750
 

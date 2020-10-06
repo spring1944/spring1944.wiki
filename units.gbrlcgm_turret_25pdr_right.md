@@ -1,4 +1,4 @@
-# ![gbrlcgm_turret_25pdr_right-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrlcgm_turret_25pdr_right.png) 25Pdr Turret
+# [[/unitpics/gbrlcgm_turret_25pdr_right.png]] 25Pdr Turret
 
 ## Introduction
 

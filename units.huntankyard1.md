@@ -1,4 +1,4 @@
-# ![huntankyard1-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/huntankyard.png) Advanced Tank Yard
+# [[/unitpics/huntankyard.png]] Advanced Tank Yard
 
 ## Introduction
 
@@ -36,13 +36,13 @@ back heavy tanks.
 
 This unit can build the following items:
 
-![hunbergehetzer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunbergehetzer.png) [Berge Hetzer](units.hunbergehetzer)
+[[/unitpics/hunbergehetzer.png]] [Berge Hetzer](units.hunbergehetzer)
 
-![huntoldiiia-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/huntoldiiia.png) [42.M Toldi IIA](units.huntoldiiia)
+[[/unitpics/huntoldiiia.png]] [42.M Toldi IIA](units.huntoldiiia)
 
-![hun40mturan-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun40mturan.png) [40.M Turan](units.hun40mturan)
+[[/unitpics/hun40mturan.png]] [40.M Turan](units.hun40mturan)
 
-![hun41mturanii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun41mturanii.png) [41.M Turan II](units.hun41mturanii)
+[[/unitpics/hun41mturanii.png]] [41.M Turan II](units.hun41mturanii)
 
-![hun43mturaniii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun43mturaniii.png) [43.M Turan III](units.hun43mturaniii)
+[[/unitpics/hun43mturaniii.png]] [43.M Turan III](units.hun43mturaniii)
 

@@ -1,4 +1,4 @@
-# ![ustankyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ustankyard.png) Tank Yard
+# [[/unitpics/ustankyard.png]] Tank Yard
 
 ## Introduction
 
@@ -35,19 +35,19 @@ forces.
 
 This unit can be converted in the following ones:
 
-![ustankyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ustankyard.png) [Advanced Tank Yard](units.ustankyard1)
+[[/unitpics/ustankyard.png]] [Advanced Tank Yard](units.ustankyard1)
 
-![ustankyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ustankyard.png) [Heavy Tank Yard](units.ustankyard2)
+[[/unitpics/ustankyard.png]] [Heavy Tank Yard](units.ustankyard2)
 
 ## Build options
 
 This unit can build the following items:
 
-![usgmcengvehicle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmcengvehicle.png) [CCKW-353 Engineer Vehicle](units.usgmcengvehicle)
+[[/unitpics/usgmcengvehicle.png]] [CCKW-353 Engineer Vehicle](units.usgmcengvehicle)
 
-![usm5stuart-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm5stuart.png) [M5A1 Stuart](units.usm5stuart)
+[[/unitpics/usm5stuart.png]] [M5A1 Stuart](units.usm5stuart)
 
-![usm4a4sherman-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm4a4sherman.png) [M4A3 Sherman](units.usm4a4sherman)
+[[/unitpics/usm4a4sherman.png]] [M4A3 Sherman](units.usm4a4sherman)
 
-![usm10wolverine-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm10wolverine.png) [M10 GMC Wolverine](units.usm10wolverine)
+[[/unitpics/usm10wolverine.png]] [M10 GMC Wolverine](units.usm10wolverine)
 

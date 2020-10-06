@@ -1,4 +1,4 @@
-# ![ger_sortie_fighter_bomber-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerfw190g.png) Fighter-Bomber Sortie
+# [[/unitpics/gerfw190g.png]] Fighter-Bomber Sortie
 
 ![Cost][1] Cost: 6750
 

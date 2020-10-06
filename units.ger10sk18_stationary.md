@@ -1,4 +1,4 @@
-# ![ger10sk18_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ger10sk18_stationary.png) Deployed 10cm sK 18
+# [[/unitpics/ger10sk18_stationary.png]] Deployed 10cm sK 18
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-![ger10sk18_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ger10sk18_truck.png) [Towed 10cm sK 18](units.ger10sk18_truck)
+[[/unitpics/ger10sk18_truck.png]] [Towed 10cm sK 18](units.ger10sk18_truck)
 

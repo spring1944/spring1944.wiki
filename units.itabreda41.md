@@ -1,4 +1,4 @@
-# ![itabreda41-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabreda41.png) Trattrice pesante coloniale Breda 41
+# [[/unitpics/itabreda41.png]] Trattrice pesante coloniale Breda 41
 
 ## Introduction
 
@@ -77,19 +77,19 @@ significantly expensive and vulnerable, keep it safe!
 
 This unit can build the following items:
 
-![itabarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabarracks.png) [Barracks](units.itabarracks)
+[[/unitpics/itabarracks.png]] [Barracks](units.itabarracks)
 
-![itagunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itagunyard.png) [Towed Gun Yard](units.itagunyard)
+[[/unitpics/itagunyard.png]] [Towed Gun Yard](units.itagunyard)
 
-![itavehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itavehicleyard.png) [Light Vehicle Yard](units.itavehicleyard)
+[[/unitpics/itavehicleyard.png]] [Light Vehicle Yard](units.itavehicleyard)
 
-![itatankyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itatankyard.png) [Tank Yard](units.itatankyard)
+[[/unitpics/itatankyard.png]] [Tank Yard](units.itatankyard)
 
-![itaradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaradar.png) [Freya Air Control Station](units.itaradar)
+[[/unitpics/itaradar.png]] [Freya Air Control Station](units.itaradar)
 
-![itasupplydepot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itasupplydepot.png) [Large Supply Depot](units.itasupplydepot)
+[[/unitpics/itasupplydepot.png]] [Large Supply Depot](units.itasupplydepot)
 
-![itastorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itastorage.png) [Storage Shed](units.itastorage)
+[[/unitpics/itastorage.png]] [Storage Shed](units.itastorage)
 
-![itatankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itatankobstacle.png) [Tank Obstacle](units.itatankobstacle)
+[[/unitpics/itatankobstacle.png]] [Tank Obstacle](units.itatankobstacle)
 

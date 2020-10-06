@@ -1,4 +1,4 @@
-# ![swe_platoon_sniper-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swesniper.png) Sniper Team
+# [[/unitpics/swesniper.png]] Sniper Team
 
 ![Cost][1] Cost: 1140
 

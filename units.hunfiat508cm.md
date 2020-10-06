@@ -1,4 +1,4 @@
-# ![hunfiat508cm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunfiat508cm.png) Fiat 508CM
+# [[/unitpics/hunfiat508cm.png]] Fiat 508CM
 
 ## Introduction
 

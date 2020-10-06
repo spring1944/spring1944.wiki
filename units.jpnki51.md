@@ -1,4 +1,4 @@
-# ![jpnki51-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnki51.png) Ki. 51 (Type 99) Assault Plane
+# [[/unitpics/jpnki51.png]] Ki. 51 (Type 99) Assault Plane
 
 ## Introduction
 

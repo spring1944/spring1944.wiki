@@ -1,4 +1,4 @@
-# ![jpnstorage-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnstorage.png) Storage Shed
+# [[/unitpics/jpnstorage.png]] Storage Shed
 
 ## Introduction
 
@@ -32,5 +32,5 @@ Of course, this units should be placed as far away as possible of enemy fire.
 
 This unit can be converted in the following ones:
 
-![jpnstoragetunnel-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnstoragetunnel.png) [Storage & Supply Tunnel](units.jpnstoragetunnel)
+[[/unitpics/jpnstoragetunnel.png]] [Storage & Supply Tunnel](units.jpnstoragetunnel)
 

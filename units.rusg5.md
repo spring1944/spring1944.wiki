@@ -1,4 +1,4 @@
-# ![rusg5-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusg5.png) G-5 torpedo boat with M-8 rocket launcher
+# [[/unitpics/rusg5.png]] G-5 torpedo boat with M-8 rocket launcher
 
 ## Introduction
 

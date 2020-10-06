@@ -1,4 +1,4 @@
-# ![itabarracks-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabarracks.png) Barracks
+# [[/unitpics/itabarracks.png]] Barracks
 
 ## Introduction
 
@@ -34,29 +34,29 @@ without infantry support.
 
 This unit can be converted in the following ones:
 
-![itaelitebarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabarracks.png) [Barracks](units.itaelitebarracks)
+[[/unitpics/itabarracks.png]] [Barracks](units.itaelitebarracks)
 
 ## Build options
 
 This unit can build the following items:
 
-![itahqengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itahqengineer.png) [Field Engineer](units.itahqengineer)
+[[/unitpics/itahqengineer.png]] [Field Engineer](units.itahqengineer)
 
-![ita_platoon_rifle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itarifle.png) [Carcano Rifle Platoon](units.ita_platoon_rifle)
+[[/unitpics/itarifle.png]] [Carcano Rifle Platoon](units.ita_platoon_rifle)
 
-![ita_platoon_assault-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itam38.png) [Assault Platoon](units.ita_platoon_assault)
+[[/unitpics/itam38.png]] [Assault Platoon](units.ita_platoon_assault)
 
-![ita_platoon_mg-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itam37.png) [Machinegun Squad](units.ita_platoon_mg)
+[[/unitpics/itam37.png]] [Machinegun Squad](units.ita_platoon_mg)
 
-![ita_platoon_at-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itapanzerfaust.png) [Anti-Tank Squad](units.ita_platoon_at)
+[[/unitpics/itapanzerfaust.png]] [Anti-Tank Squad](units.ita_platoon_at)
 
-![ita_platoon_sniper-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itasniper.png) [Sniper Team](units.ita_platoon_sniper)
+[[/unitpics/itasniper.png]] [Sniper Team](units.ita_platoon_sniper)
 
-![ita_platoon_mortar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamortar.png) [Mortar Team](units.ita_platoon_mortar)
+[[/unitpics/itamortar.png]] [Mortar Team](units.ita_platoon_mortar)
 
-![itafiat626-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itafiat626.png) [Fiat 626](units.itafiat626)
+[[/unitpics/itafiat626.png]] [Fiat 626](units.itafiat626)
 
-![ita_platoon_infgun-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itacannone65.png) [Infantry Gun Team](units.ita_platoon_infgun)
+[[/unitpics/itacannone65.png]] [Infantry Gun Team](units.ita_platoon_infgun)
 
-![itapontoontruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itapontoontruck.png) [Fiat 626 Pontoon Carrier](units.itapontoontruck)
+[[/unitpics/itapontoontruck.png]] [Fiat 626 Pontoon Carrier](units.itapontoontruck)
 

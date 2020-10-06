@@ -1,4 +1,4 @@
-# ![gbrhqengineer-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrhqengineer.png) Sapper
+# [[/unitpics/gbrhqengineer.png]] Sapper
 
 ## Introduction
 
@@ -57,23 +57,23 @@ from the first line.
 
 This unit can build the following items:
 
-![gbrbarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbarracks.png) [Barracks](units.gbrbarracks)
+[[/unitpics/gbrbarracks.png]] [Barracks](units.gbrbarracks)
 
-![gbrvehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrvehicleyard.png) [Light Vehicle Yard](units.gbrvehicleyard)
+[[/unitpics/gbrvehicleyard.png]] [Light Vehicle Yard](units.gbrvehicleyard)
 
-![gbrgunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrgunyard.png) [Towed Gun Yard](units.gbrgunyard)
+[[/unitpics/gbrgunyard.png]] [Towed Gun Yard](units.gbrgunyard)
 
-![gbrradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrradar.png) [AA No4 Mk3(P) Light Warning Set](units.gbrradar)
+[[/unitpics/gbrradar.png]] [AA No4 Mk3(P) Light Warning Set](units.gbrradar)
 
-![gbrstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrstorage.png) [Storage Shed](units.gbrstorage)
+[[/unitpics/gbrstorage.png]] [Storage Shed](units.gbrstorage)
 
-![gbratminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbratminesign.png) [AT Minefield](units.gbratminesign)
+[[/unitpics/gbratminesign.png]] [AT Minefield](units.gbratminesign)
 
-![gbrapminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrapminesign.png) [AP Minefield](units.gbrapminesign)
+[[/unitpics/gbrapminesign.png]] [AP Minefield](units.gbrapminesign)
 
-![gbrtankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrtankobstacle.png) [Tank Obstacle](units.gbrtankobstacle)
+[[/unitpics/gbrtankobstacle.png]] [Tank Obstacle](units.gbrtankobstacle)
 
-![gbrassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrassaultboat.png) [Rubber Dingy](units.gbrassaultboat)
+[[/unitpics/gbrassaultboat.png]] [Rubber Dingy](units.gbrassaultboat)
 
-![gbrpontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrpontoonraft.png) [Pontoon Raft](units.gbrpontoonraft)
+[[/unitpics/gbrpontoonraft.png]] [Pontoon Raft](units.gbrpontoonraft)
 

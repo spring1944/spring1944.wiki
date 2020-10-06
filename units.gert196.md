@@ -1,4 +1,4 @@
-# ![gert196-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gert196.png) T196
+# [[/unitpics/gert196.png]] T196
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![hunlabo41-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunlabo41.png) Ladungsboot 41
+# [[/unitpics/hunlabo41.png]] Ladungsboot 41
 
 ## Introduction
 

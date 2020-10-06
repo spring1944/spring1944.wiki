@@ -1,4 +1,4 @@
-# ![italiblim42base-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/italiblim42base.png) Littorino Blindato M42
+# [[/unitpics/italiblim42base.png]] Littorino Blindato M42
 
 ## Introduction
 

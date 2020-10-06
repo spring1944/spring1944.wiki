@@ -1,4 +1,4 @@
-# ![itaradar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaradar.png) Freya Air Control Station
+# [[/unitpics/itaradar.png]] Freya Air Control Station
 
 ## Introduction
 
@@ -34,15 +34,15 @@ ashes valuable structures.
 
 This unit can build the following items:
 
-![ita_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaro37.png) [Recon Sortie](units.ita_sortie_recon)
+[[/unitpics/itaro37.png]] [Recon Sortie](units.ita_sortie_recon)
 
-![ita_sortie_interceptor-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamc202.png) [Interceptor Sortie](units.ita_sortie_interceptor)
+[[/unitpics/itamc202.png]] [Interceptor Sortie](units.ita_sortie_interceptor)
 
-![ita_sortie_fighter-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itareggiane2005.png) [Air Superiority Fighter Sortie](units.ita_sortie_fighter)
+[[/unitpics/itareggiane2005.png]] [Air Superiority Fighter Sortie](units.ita_sortie_fighter)
 
-![ita_sortie_attack-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamc200.png) [Ground-Attack Sortie](units.ita_sortie_attack)
+[[/unitpics/itamc200.png]] [Ground-Attack Sortie](units.ita_sortie_attack)
 
-![ita_sortie_light_attack-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itafiatcr42.png) [Light Ground-Attack Sortie](units.ita_sortie_light_attack)
+[[/unitpics/itafiatcr42.png]] [Light Ground-Attack Sortie](units.ita_sortie_light_attack)
 
-![ita_sortie_fighter_bomber-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamc205.png) [Fighter-Bomber Sortie](units.ita_sortie_fighter_bomber)
+[[/unitpics/itamc205.png]] [Fighter-Bomber Sortie](units.ita_sortie_fighter_bomber)
 

@@ -1,4 +1,4 @@
-# ![gbrlcsl_turret_20mm_right-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrlcsl_turret_20mm_right.png) Oerlikon 20mm Turret
+# [[/unitpics/gbrlcsl_turret_20mm_right.png]] Oerlikon 20mm Turret
 
 ## Introduction
 

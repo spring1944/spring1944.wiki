@@ -1,4 +1,4 @@
-# ![itatankyard2-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itatankyard.png) Heavy Tank Yard
+# [[/unitpics/itatankyard.png]] Heavy Tank Yard
 
 ## Introduction
 
@@ -35,17 +35,17 @@ expensive units.
 
 This unit can build the following items:
 
-![itabreda41-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabreda41.png) [Trattrice pesante coloniale Breda 41](units.itabreda41)
+[[/unitpics/itabreda41.png]] [Trattrice pesante coloniale Breda 41](units.itabreda41)
 
-![ital6_40lf-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ital6_40lf.png) [L6/40 Lancia Flamme](units.ital6_40lf)
+[[/unitpics/ital6_40lf.png]] [L6/40 Lancia Flamme](units.ital6_40lf)
 
-![itam1542-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itam1542.png) [Carro Mediuo M15/42](units.itam1542)
+[[/unitpics/itam1542.png]] [Carro Mediuo M15/42](units.itam1542)
 
-![itasemovente75_18-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itasemovente75_18.png) [Semovente da 75/18](units.itasemovente75_18)
+[[/unitpics/itasemovente75_18.png]] [Semovente da 75/18](units.itasemovente75_18)
 
-![itasemovente75_46-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itasemovente75_46.png) [Semovente da 75/46](units.itasemovente75_46)
+[[/unitpics/itasemovente75_46.png]] [Semovente da 75/46](units.itasemovente75_46)
 
-![itasemovente105-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itasemovente105.png) [Semovente da 105/25](units.itasemovente105)
+[[/unitpics/itasemovente105.png]] [Semovente da 105/25](units.itasemovente105)
 
-![itasemovente90-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itasemovente90.png) [Semovente da 90/53](units.itasemovente90)
+[[/unitpics/itasemovente90.png]] [Semovente da 90/53](units.itasemovente90)
 

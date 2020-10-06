@@ -1,4 +1,4 @@
-# ![itamz_turret_76mm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamz_turret_76mm.png) Ansaldo 76mm Turret
+# [[/unitpics/itamz_turret_76mm.png]] Ansaldo 76mm Turret
 
 ## Introduction
 

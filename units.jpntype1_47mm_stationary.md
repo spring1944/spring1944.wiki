@@ -1,4 +1,4 @@
-# ![jpntype1_47mm_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype1_47mm_stationary.png) Deployed Type 1 47mm Gun
+# [[/unitpics/jpntype1_47mm_stationary.png]] Deployed Type 1 47mm Gun
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-![jpntype1_47mm_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype1_47mm_truck.png) [Towed Type 1 47mm Gun](units.jpntype1_47mm_truck)
+[[/unitpics/jpntype1_47mm_truck.png]] [Towed Type 1 47mm Gun](units.jpntype1_47mm_truck)
 

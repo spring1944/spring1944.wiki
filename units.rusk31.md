@@ -1,4 +1,4 @@
-# ![rusk31-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusk31.png) K-31 Crane
+# [[/unitpics/rusk31.png]] K-31 Crane
 
 ## Introduction
 
@@ -77,19 +77,19 @@ significantly expensive and vulnerable, keep it safe!
 
 This unit can build the following items:
 
-![rusbarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusbarracks.png) [Barracks](units.rusbarracks)
+[[/unitpics/rusbarracks.png]] [Barracks](units.rusbarracks)
 
-![rusgunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusgunyard.png) [Towed Gun Yard](units.rusgunyard)
+[[/unitpics/rusgunyard.png]] [Towed Gun Yard](units.rusgunyard)
 
-![rusvehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusvehicleyard.png) [Light Vehicle Yard](units.rusvehicleyard)
+[[/unitpics/rusvehicleyard.png]] [Light Vehicle Yard](units.rusvehicleyard)
 
-![rusradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusradar.png) [RUS-2 Air Control Station](units.rusradar)
+[[/unitpics/rusradar.png]] [RUS-2 Air Control Station](units.rusradar)
 
-![rustankyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rustankyard.png) [Tank Yard](units.rustankyard)
+[[/unitpics/rustankyard.png]] [Tank Yard](units.rustankyard)
 
-![russtorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russtorage.png) [Storage Shed](units.russtorage)
+[[/unitpics/russtorage.png]] [Storage Shed](units.russtorage)
 
-![russupplydepot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russupplydepot.png) [Large Supply Depot](units.russupplydepot)
+[[/unitpics/russupplydepot.png]] [Large Supply Depot](units.russupplydepot)
 
-![rustankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rustankobstacle.png) [Tank Obstacle](units.rustankobstacle)
+[[/unitpics/rustankobstacle.png]] [Tank Obstacle](units.rustankobstacle)
 

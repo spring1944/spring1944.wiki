@@ -1,4 +1,4 @@
-# ![swespyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swegunyard.png) Self-Propelled Gun Yard
+# [[/unitpics/swegunyard.png]] Self-Propelled Gun Yard
 
 ## Introduction
 
@@ -35,27 +35,27 @@ get closer to the enemy base to maximize the accuracy.
 
 This unit can be converted in the following ones:
 
-![swevolvotvc_swespyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevolvotvc.png) [Volvo TVC m/42](units.swevolvotvc_swespyard)
+[[/unitpics/swevolvotvc.png]] [Volvo TVC m/42](units.swevolvotvc_swespyard)
 
 ## Build options
 
 This unit can build the following items:
 
-![swevolvotvc-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevolvotvc.png) [Volvo TVC m/42](units.swevolvotvc)
+[[/unitpics/swevolvotvc.png]] [Volvo TVC m/42](units.swevolvotvc)
 
-![swescaniavabisf11_barracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swescaniavabisf11.png) [Scania Vabis F11 Truck](units.swescaniavabisf11_barracks)
+[[/unitpics/swescaniavabisf11.png]] [Scania Vabis F11 Truck](units.swescaniavabisf11_barracks)
 
-![swescaniavabisf11-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swescaniavabisf11.png) [Scania Vabis F11 Truck](units.swescaniavabisf11)
+[[/unitpics/swescaniavabisf11.png]] [Scania Vabis F11 Truck](units.swescaniavabisf11)
 
-![sweboforsm36_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweboforsm36_truck.png) [Towed 4cm LvAkan m/36](units.sweboforsm36_truck)
+[[/unitpics/sweboforsm36_truck.png]] [Towed 4cm LvAkan m/36](units.sweboforsm36_truck)
 
-![swepvkanm43_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepvkanm43_truck.png) [Towed 5.7cm PvKan m/43](units.swepvkanm43_truck)
+[[/unitpics/swepvkanm43_truck.png]] [Towed 5.7cm PvKan m/43](units.swepvkanm43_truck)
 
-![swekanonm02_33_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swekanonm02_33_truck.png) [Towed 7,5cm Kanon m/02-33](units.swekanonm02_33_truck)
+[[/unitpics/swekanonm02_33_truck.png]] [Towed 7,5cm Kanon m/02-33](units.swekanonm02_33_truck)
 
-![swehaubitsm39_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swehaubitsm39_truck.png) [Towed 10.5cm Haubits m/39](units.swehaubitsm39_truck)
+[[/unitpics/swehaubitsm39_truck.png]] [Towed 10.5cm Haubits m/39](units.swehaubitsm39_truck)
 
-![swehaubitsm06_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swehaubitsm06_truck.png) [Towed Haubits m/06](units.swehaubitsm06_truck)
+[[/unitpics/swehaubitsm06_truck.png]] [Towed Haubits m/06](units.swehaubitsm06_truck)
 
-![swepbilm31-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepbilm31.png) [PBil m/31 w/ 20mm Bofors m/40](units.swepbilm31)
+[[/unitpics/swepbilm31.png]] [PBil m/31 w/ 20mm Bofors m/40](units.swepbilm31)
 

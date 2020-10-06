@@ -1,4 +1,4 @@
-# ![itareggiane2005-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itareggiane2005.png) Reggiane Re.2005
+# [[/unitpics/itareggiane2005.png]] Reggiane Re.2005
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![ruspr165_turret_b24-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruspr165_turret_b24.png) B-24 100mm Gun Mount
+# [[/unitpics/ruspr165_turret_b24.png]] B-24 100mm Gun Mount
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![geropelblitz-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/geropelblitz.png) Opel Blitz
+# [[/unitpics/geropelblitz.png]] Opel Blitz
 
 ## Introduction
 
@@ -76,5 +76,5 @@ resupply ammo. To resupply units, this truck should be deployed.
 
 This unit can be converted in the following ones:
 
-![gertrucksupplies-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gertrucksupplies.png) [Unloaded Truck Supplies](units.gertrucksupplies)
+[[/unitpics/gertrucksupplies.png]] [Unloaded Truck Supplies](units.gertrucksupplies)
 

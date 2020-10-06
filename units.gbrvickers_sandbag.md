@@ -1,4 +1,4 @@
-# ![gbrvickers_sandbag-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrsandbagmg.png) Deployed Vickers Mk I Heavy Machinegun
+# [[/unitpics/gbrsandbagmg.png]] Deployed Vickers Mk I Heavy Machinegun
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-![gbrvickers-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrvickers.png) [Vickers Mk I Heavy Machinegun](units.gbrvickers)
+[[/unitpics/gbrvickers.png]] [Vickers Mk I Heavy Machinegun](units.gbrvickers)
 

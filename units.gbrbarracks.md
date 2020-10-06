@@ -1,4 +1,4 @@
-# ![gbrbarracks-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbarracks.png) Barracks
+# [[/unitpics/gbrbarracks.png]] Barracks
 
 ## Introduction
 
@@ -34,23 +34,23 @@ without infantry support.
 
 This unit can build the following items:
 
-![gbrhqengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrhqengineer.png) [Sapper](units.gbrhqengineer)
+[[/unitpics/gbrhqengineer.png]] [Sapper](units.gbrhqengineer)
 
-![gbr_platoon_rifle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrrifle.png) [Enfield Rifle Platoon](units.gbr_platoon_rifle)
+[[/unitpics/gbrrifle.png]] [Enfield Rifle Platoon](units.gbr_platoon_rifle)
 
-![gbr_platoon_assault-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrsten.png) [Assault Platoon](units.gbr_platoon_assault)
+[[/unitpics/gbrsten.png]] [Assault Platoon](units.gbr_platoon_assault)
 
-![gbr_platoon_mg-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbren.png) [Machinegun Squad](units.gbr_platoon_mg)
+[[/unitpics/gbrbren.png]] [Machinegun Squad](units.gbr_platoon_mg)
 
-![gbr_platoon_at-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrpiat.png) [PIAT Anti-Tank Squad](units.gbr_platoon_at)
+[[/unitpics/gbrpiat.png]] [PIAT Anti-Tank Squad](units.gbr_platoon_at)
 
-![gbr_platoon_sniper-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrsniper.png) [Sniper Team](units.gbr_platoon_sniper)
+[[/unitpics/gbrsniper.png]] [Sniper Team](units.gbr_platoon_sniper)
 
-![gbr_platoon_mortar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbr3inmortar.png) [3-inch Mortar Team](units.gbr_platoon_mortar)
+[[/unitpics/gbr3inmortar.png]] [3-inch Mortar Team](units.gbr_platoon_mortar)
 
-![gbr_platoon_commando-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrcommando.png) [Commando Pathfinder Squad](units.gbr_platoon_commando)
+[[/unitpics/gbrcommando.png]] [Commando Pathfinder Squad](units.gbr_platoon_commando)
 
-![gbrbedfordtruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbedfordtruck.png) [Bedford QL](units.gbrbedfordtruck)
+[[/unitpics/gbrbedfordtruck.png]] [Bedford QL](units.gbrbedfordtruck)
 
-![gbrpontoontruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrpontoontruck.png) [Bedford QL Pontoon Carrier](units.gbrpontoontruck)
+[[/unitpics/gbrpontoontruck.png]] [Bedford QL Pontoon Carrier](units.gbrpontoontruck)
 

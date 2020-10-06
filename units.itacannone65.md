@@ -1,4 +1,4 @@
-# ![itacannone65-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itacannone65.png) Cannone da 65/17
+# [[/unitpics/itacannone65.png]] Cannone da 65/17
 
 ## Introduction
 

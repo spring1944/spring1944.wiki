@@ -1,4 +1,4 @@
-# ![jpntankyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntankyard.png) Tank Yard
+# [[/unitpics/jpntankyard.png]] Tank Yard
 
 ## Introduction
 
@@ -35,21 +35,21 @@ forces.
 
 This unit can be converted in the following ones:
 
-![jpntankyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntankyard.png) [Advanced Tank Yard](units.jpntankyard1)
+[[/unitpics/jpntankyard.png]] [Advanced Tank Yard](units.jpntankyard1)
 
-![jpntankyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntankyard.png) [Support Tank Depot](units.jpntankyard2)
+[[/unitpics/jpntankyard.png]] [Support Tank Depot](units.jpntankyard2)
 
 ## Build options
 
 This unit can build the following items:
 
-![jpnriki-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnriki.png) [Type 95 Crane Vehicle Ri-Ki](units.jpnriki)
+[[/unitpics/jpnriki.png]] [Type 95 Crane Vehicle Ri-Ki](units.jpnriki)
 
-![jpnhago-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhago.png) [Type 95 Ha-Go](units.jpnhago)
+[[/unitpics/jpnhago.png]] [Type 95 Ha-Go](units.jpnhago)
 
-![jpnhoniiii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhoniiii.png) [Type 3 Ho-Ni III](units.jpnhoniiii)
+[[/unitpics/jpnhoniiii.png]] [Type 3 Ho-Ni III](units.jpnhoniiii)
 
-![jpnchiha-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnchiha.png) [Type 97 Chi-Ha](units.jpnchiha)
+[[/unitpics/jpnchiha.png]] [Type 97 Chi-Ha](units.jpnchiha)
 
-![jpnchihe-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnchihe.png) [Type 1 Chi-He](units.jpnchihe)
+[[/unitpics/jpnchihe.png]] [Type 1 Chi-He](units.jpnchihe)
 

@@ -1,4 +1,4 @@
-# ![jpnmortar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnmortar.png) Type 97 81mm Mortar
+# [[/unitpics/jpnmortar.png]] Type 97 81mm Mortar
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![rusbka1125_turret_76mm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusbka1125_turret_76mm.png) Pr.1125 76mm Turret
+# [[/unitpics/rusbka1125_turret_76mm.png]] Pr.1125 76mm Turret
 
 ## Introduction
 

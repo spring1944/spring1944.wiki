@@ -1,4 +1,4 @@
-# ![ger_platoon_hq-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerrifle.png) Rifle Squad
+# [[/unitpics/gerrifle.png]] Rifle Squad
 
 ![Cost][1] Cost: 610
 

@@ -1,4 +1,4 @@
-# ![jpntype92_10cm_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype92_10cm_stationary.png) Deployed Type 92 10cm Cannon
+# [[/unitpics/jpntype92_10cm_stationary.png]] Deployed Type 92 10cm Cannon
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-![jpntype92_10cm_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype92_10cm_truck.png) [Towed Type 92 10cm Cannon](units.jpntype92_10cm_truck)
+[[/unitpics/jpntype92_10cm_truck.png]] [Towed Type 92 10cm Cannon](units.jpntype92_10cm_truck)
 

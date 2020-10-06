@@ -1,4 +1,4 @@
-# ![rustender15t-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rustender15t.png) 15-ton Tender
+# [[/unitpics/rustender15t.png]] 15-ton Tender
 
 ## Introduction
 

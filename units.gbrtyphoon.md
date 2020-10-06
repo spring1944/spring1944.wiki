@@ -1,4 +1,4 @@
-# ![gbrtyphoon-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrtyphoon.png) Hawker Typhoon Mk.IB
+# [[/unitpics/gbrtyphoon.png]] Hawker Typhoon Mk.IB
 
 ## Introduction
 

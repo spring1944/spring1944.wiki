@@ -1,4 +1,4 @@
-# ![jpntype92hmg_dugin-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype92hmg.png) Deployed Type 92 Heavy Machinegun
+# [[/unitpics/jpntype92hmg.png]] Deployed Type 92 Heavy Machinegun
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-![jpntype92hmg-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype92hmg.png) [Type 92 Heavy Machinegun](units.jpntype92hmg)
+[[/unitpics/jpntype92hmg.png]] [Type 92 Heavy Machinegun](units.jpntype92hmg)
 

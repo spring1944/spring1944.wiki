@@ -1,4 +1,4 @@
-# ![jpntype91_105mm_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype91_105mm_truck.png) Towed Type 91 105mm Howitzer
+# [[/unitpics/jpntype91_105mm_truck.png]] Towed Type 91 105mm Howitzer
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-![jpntype91_105mm_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype91_105mm_stationary.png) [Deployed Type 91 105mm Howitzer](units.jpntype91_105mm_stationary)
+[[/unitpics/jpntype91_105mm_stationary.png]] [Deployed Type 91 105mm Howitzer](units.jpntype91_105mm_stationary)
 

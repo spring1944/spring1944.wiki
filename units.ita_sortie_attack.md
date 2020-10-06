@@ -1,4 +1,4 @@
-# ![ita_sortie_attack-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamc200.png) Ground-Attack Sortie
+# [[/unitpics/itamc200.png]] Ground-Attack Sortie
 
 ![Cost][1] Cost: 4500
 

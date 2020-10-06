@@ -1,4 +1,4 @@
-# ![gerradar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerradar.png) Freya Air Control Station
+# [[/unitpics/gerradar.png]] Freya Air Control Station
 
 ## Introduction
 
@@ -34,15 +34,15 @@ ashes valuable structures.
 
 This unit can build the following items:
 
-![ger_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerfi156.png) [Recon Sortie](units.ger_sortie_recon)
+[[/unitpics/gerfi156.png]] [Recon Sortie](units.ger_sortie_recon)
 
-![ger_sortie_interceptor-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerbf109.png) [Interceptor Sortie](units.ger_sortie_interceptor)
+[[/unitpics/gerbf109.png]] [Interceptor Sortie](units.ger_sortie_interceptor)
 
-![ger_sortie_fighter-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerfw190.png) [Air Superiority Fighter Sortie](units.ger_sortie_fighter)
+[[/unitpics/gerfw190.png]] [Air Superiority Fighter Sortie](units.ger_sortie_fighter)
 
-![ger_sortie_fighter_bomber-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerfw190g.png) [Fighter-Bomber Sortie](units.ger_sortie_fighter_bomber)
+[[/unitpics/gerfw190g.png]] [Fighter-Bomber Sortie](units.ger_sortie_fighter_bomber)
 
-![ger_sortie_attack-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerju87g.png) [Tankbuster Sortie](units.ger_sortie_attack)
+[[/unitpics/gerju87g.png]] [Tankbuster Sortie](units.ger_sortie_attack)
 
-![ger_sortie_flying_bomb-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerv1.png) [Flying Bomb Strike](units.ger_sortie_flying_bomb)
+[[/unitpics/gerv1.png]] [Flying Bomb Strike](units.ger_sortie_flying_bomb)
 

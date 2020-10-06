@@ -1,4 +1,4 @@
-# ![jpnhqaiengineer-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhqengineer.png) Field
+# [[/unitpics/jpnhqengineer.png]] Field
 
 ## Introduction
 
@@ -57,37 +57,37 @@ from the first line.
 
 This unit can build the following items:
 
-![jpnvehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnvehicleyard.png) [Light Vehicle Yard](units.jpnvehicleyard)
+[[/unitpics/jpnvehicleyard.png]] [Light Vehicle Yard](units.jpnvehicleyard)
 
-![jpnbarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnbarracks.png) [Barracks](units.jpnbarracks)
+[[/unitpics/jpnbarracks.png]] [Barracks](units.jpnbarracks)
 
-![jpntent-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntent.png) [Tent Barracks](units.jpntent)
+[[/unitpics/jpntent.png]] [Tent Barracks](units.jpntent)
 
-![jpngunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpngunyard.png) [Towed Gun Yard](units.jpngunyard)
+[[/unitpics/jpngunyard.png]] [Towed Gun Yard](units.jpngunyard)
 
-![jpnstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnstorage.png) [Storage Shed](units.jpnstorage)
+[[/unitpics/jpnstorage.png]] [Storage Shed](units.jpnstorage)
 
-![jpnradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnradar.png) [Type 1 Model 2 'Mobile Matress' Radar](units.jpnradar)
+[[/unitpics/jpnradar.png]] [Type 1 Model 2 'Mobile Matress' Radar](units.jpnradar)
 
-![jpnatminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnatminesign.png) [AT Minefield](units.jpnatminesign)
+[[/unitpics/jpnatminesign.png]] [AT Minefield](units.jpnatminesign)
 
-![jpnapminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnapminesign.png) [AP Minefield](units.jpnapminesign)
+[[/unitpics/jpnapminesign.png]] [AP Minefield](units.jpnapminesign)
 
-![jpntankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntankobstacle.png) [Tank Obstacle](units.jpntankobstacle)
+[[/unitpics/jpntankobstacle.png]] [Tank Obstacle](units.jpntankobstacle)
 
-![jpnassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnassaultboat.png) [Rubber Dingy](units.jpnassaultboat)
+[[/unitpics/jpnassaultboat.png]] [Rubber Dingy](units.jpnassaultboat)
 
-![jpnpontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnpontoonraft.png) [Pontoon Raft](units.jpnpontoonraft)
+[[/unitpics/jpnpontoonraft.png]] [Pontoon Raft](units.jpnpontoonraft)
 
-![jpnvehicleyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnvehicleyard.png) [Light Vehicle & Armour Yard](units.jpnvehicleyard1)
+[[/unitpics/jpnvehicleyard.png]] [Light Vehicle & Armour Yard](units.jpnvehicleyard1)
 
-![jpnvehicleyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnvehicleyard.png) [Light Vehicle & Amphibian Yard](units.jpnvehicleyard2)
+[[/unitpics/jpnvehicleyard.png]] [Light Vehicle & Amphibian Yard](units.jpnvehicleyard2)
 
-![jpnspyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpngunyard.png) [Self-Propelled Gun Yard](units.jpnspyard)
+[[/unitpics/jpngunyard.png]] [Self-Propelled Gun Yard](units.jpnspyard)
 
-![jpnspyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpngunyard.png) [Tank Destroyer Yard](units.jpnspyard1)
+[[/unitpics/jpngunyard.png]] [Tank Destroyer Yard](units.jpnspyard1)
 
-![jpntankyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntankyard.png) [Advanced Tank Yard](units.jpntankyard1)
+[[/unitpics/jpntankyard.png]] [Advanced Tank Yard](units.jpntankyard1)
 
-![jpntankyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntankyard.png) [Support Tank Depot](units.jpntankyard2)
+[[/unitpics/jpntankyard.png]] [Support Tank Depot](units.jpntankyard2)
 

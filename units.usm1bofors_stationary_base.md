@@ -1,4 +1,4 @@
-# ![usm1bofors_stationary_base-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm1bofors_stationary.png) Deployed 40mm M1 Bofors
+# [[/unitpics/usm1bofors_stationary.png]] Deployed 40mm M1 Bofors
 
 ## Weapons
 

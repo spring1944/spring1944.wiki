@@ -1,4 +1,4 @@
-# ![uslvta4-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uslvta4.png) LVT(A)-4
+# [[/unitpics/uslvta4.png]] LVT(A)-4
 
 ## Introduction
 

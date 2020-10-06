@@ -1,4 +1,4 @@
-# ![jpntype90_75mm_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype90_75mm_stationary.png) Towed Type 90 75mm Gun
+# [[/unitpics/jpntype90_75mm_stationary.png]] Towed Type 90 75mm Gun
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-![jpntype90_75mm_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype90_75mm_truck.png) [Towed Type 90 75mm Gun](units.jpntype90_75mm_truck)
+[[/unitpics/jpntype90_75mm_truck.png]] [Towed Type 90 75mm Gun](units.jpntype90_75mm_truck)
 

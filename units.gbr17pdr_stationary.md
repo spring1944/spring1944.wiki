@@ -1,4 +1,4 @@
-# ![gbr17pdr_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbr17pdr_stationary.png) Deployed Q.F. 17 Pounder
+# [[/unitpics/gbr17pdr_stationary.png]] Deployed Q.F. 17 Pounder
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-![gbr17pdr_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbr17pdr_truck.png) [Towed Q.F. 17 Pounder](units.gbr17pdr_truck)
+[[/unitpics/gbr17pdr_truck.png]] [Towed Q.F. 17 Pounder](units.gbr17pdr_truck)
 

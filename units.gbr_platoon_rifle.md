@@ -1,4 +1,4 @@
-# ![gbr_platoon_rifle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrrifle.png) Enfield Rifle Platoon
+# [[/unitpics/gbrrifle.png]] Enfield Rifle Platoon
 
 ![Cost][1] Cost: 1926
 

@@ -1,4 +1,4 @@
-# ![hunboatyardlarge-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunboatyard.png) Large Boat Yard
+# [[/unitpics/hunboatyard.png]] Large Boat Yard
 
 ## Introduction
 
@@ -33,19 +33,19 @@ producing larger ships, with an upgraded armour and weaponry.
 
 This unit can build the following items:
 
-![hunassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunassaultboat.png) [Rubber Dingy](units.hunassaultboat)
+[[/unitpics/hunassaultboat.png]] [Rubber Dingy](units.hunassaultboat)
 
-![hunpontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpontoonraft.png) [Pontoon Raft](units.hunpontoonraft)
+[[/unitpics/hunpontoonraft.png]] [Pontoon Raft](units.hunpontoonraft)
 
-![hunpam21-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpam21.png) [PAM-21](units.hunpam21)
+[[/unitpics/hunpam21.png]] [PAM-21](units.hunpam21)
 
-![hunpm-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpm.png) [PM1](units.hunpm)
+[[/unitpics/hunpm.png]] [PM1](units.hunpm)
 
-![hungunboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hungunboat.png) [Armored river gunboat](units.hungunboat)
+[[/unitpics/hungunboat.png]] [Armored river gunboat](units.hungunboat)
 
-![hunafp-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunafp.png) [Artilleriefahrprahm](units.hunafp)
+[[/unitpics/hunafp.png]] [Artilleriefahrprahm](units.hunafp)
 
-![hunschsturmboot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunschsturmboot.png) [Schwere Sturmboot 42](units.hunschsturmboot)
+[[/unitpics/hunschsturmboot.png]] [Schwere Sturmboot 42](units.hunschsturmboot)
 
-![hunlabo41-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunlabo41.png) [Ladungsboot 41](units.hunlabo41)
+[[/unitpics/hunlabo41.png]] [Ladungsboot 41](units.hunlabo41)
 

@@ -1,4 +1,4 @@
-# ![jpn_tankette_platoon_teke-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnteke.png) Tankette Platoon
+# [[/unitpics/jpnteke.png]] Tankette Platoon
 
 ![Cost][1] Cost: 900
 

@@ -1,4 +1,4 @@
-# ![swepvlvm40_aa_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepvlvm40_aa.png) Deployed PvLv m/40 AA Mount
+# [[/unitpics/swepvlvm40_aa.png]] Deployed PvLv m/40 AA Mount
 
 ## Weapons
 
@@ -62,7 +62,7 @@
 
 This unit can be converted in the following ones:
 
-![swepvlvm40-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepvlvm40_at.png) [20 mm maskinkanon M.40 S](units.swepvlvm40)
+[[/unitpics/swepvlvm40_at.png]] [20 mm maskinkanon M.40 S](units.swepvlvm40)
 
-![swepvlvm40_at_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepvlvm40_at.png) [Deployed PvLv m/40 AT Tripod](units.swepvlvm40_at_stationary)
+[[/unitpics/swepvlvm40_at.png]] [Deployed PvLv m/40 AT Tripod](units.swepvlvm40_at_stationary)
 

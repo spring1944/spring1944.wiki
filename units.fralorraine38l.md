@@ -1,4 +1,4 @@
-# ![fralorraine38l-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fralorraine38l.png) Voiture blindée de chasseurs portés 38L
+# [[/unitpics/fralorraine38l.png]] Voiture blindée de chasseurs portés 38L
 
 ## Introduction
 

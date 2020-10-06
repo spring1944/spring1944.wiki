@@ -1,4 +1,4 @@
-# ![gbrparam8gun-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrparam8gun.png) 75mm M8
+# [[/unitpics/gbrparam8gun.png]] 75mm M8
 
 ## Introduction
 

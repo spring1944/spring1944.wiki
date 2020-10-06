@@ -1,4 +1,4 @@
-# ![itaboatyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaboatyard.png) Boat Yard
+# [[/unitpics/itaboatyard.png]] Boat Yard
 
 ## Introduction
 
@@ -32,21 +32,21 @@ If you want to battle at sea, you need one of this shipyards.
 
 This unit can be converted in the following ones:
 
-![itaboatyardlarge-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaboatyard.png) [Large Boat Yard](units.itaboatyardlarge)
+[[/unitpics/itaboatyard.png]] [Large Boat Yard](units.itaboatyardlarge)
 
 ## Build options
 
 This unit can build the following items:
 
-![itaassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaassaultboat.png) [Rubber Dingy](units.itaassaultboat)
+[[/unitpics/itaassaultboat.png]] [Rubber Dingy](units.itaassaultboat)
 
-![itapontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itapontoonraft.png) [Pontoon Raft](units.itapontoonraft)
+[[/unitpics/itapontoonraft.png]] [Pontoon Raft](units.itapontoonraft)
 
-![itamas-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamas.png) [MAS 500 type](units.itamas)
+[[/unitpics/itamas.png]] [MAS 500 type](units.itamas)
 
-![itams-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itams.png) [MS type CRDA 60 t.](units.itams)
+[[/unitpics/itams.png]] [MS type CRDA 60 t.](units.itams)
 
-![itavedetta-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itavedetta.png) [Classe Vedetta](units.itavedetta)
+[[/unitpics/itavedetta.png]] [Classe Vedetta](units.itavedetta)
 
-![itaml-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaml.png) [Moto Lance](units.itaml)
+[[/unitpics/itaml.png]] [Moto Lance](units.itaml)
 

@@ -1,4 +1,4 @@
-# ![rusradar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusradar.png) RUS-2 Air Control Station
+# [[/unitpics/rusradar.png]] RUS-2 Air Control Station
 
 ## Introduction
 
@@ -34,13 +34,13 @@ ashes valuable structures.
 
 This unit can build the following items:
 
-![rus_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruspo2.png) [Recon Sortie](units.rus_sortie_recon)
+[[/unitpics/ruspo2.png]] [Recon Sortie](units.rus_sortie_recon)
 
-![rus_sortie_interceptor-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusyak3.png) [Interceptor Sortie](units.rus_sortie_interceptor)
+[[/unitpics/rusyak3.png]] [Interceptor Sortie](units.rus_sortie_interceptor)
 
-![rus_sortie_fighter-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusla5fn.png) [Air Superiority Fighter Sortie](units.rus_sortie_fighter)
+[[/unitpics/rusla5fn.png]] [Air Superiority Fighter Sortie](units.rus_sortie_fighter)
 
-![rus_sortie_attack-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusil2.png) [Attack Sortie](units.rus_sortie_attack)
+[[/unitpics/rusil2.png]] [Attack Sortie](units.rus_sortie_attack)
 
-![rus_sortie_tankbuster-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusil2ptab.png) [Attack Sortie](units.rus_sortie_tankbuster)
+[[/unitpics/rusil2ptab.png]] [Attack Sortie](units.rus_sortie_tankbuster)
 

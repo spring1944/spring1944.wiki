@@ -1,4 +1,4 @@
-# ![usspyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgunyard.png) Self-Propelled Gun Yard
+# [[/unitpics/usgunyard.png]] Self-Propelled Gun Yard
 
 ## Introduction
 
@@ -35,21 +35,21 @@ get closer to the enemy base to maximize the accuracy.
 
 This unit can build the following items:
 
-![usgmcengvehicle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmcengvehicle.png) [CCKW-353 Engineer Vehicle](units.usgmcengvehicle)
+[[/unitpics/usgmcengvehicle.png]] [CCKW-353 Engineer Vehicle](units.usgmcengvehicle)
 
-![usgmctruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmctruck.png) [GMC 2.5t Truck](units.usgmctruck)
+[[/unitpics/usgmctruck.png]] [GMC 2.5t Truck](units.usgmctruck)
 
-![usm8gun-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm8gun.png) [75mm M8](units.usm8gun)
+[[/unitpics/usm8gun.png]] [75mm M8](units.usm8gun)
 
-![usm5gun_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm5gun_truck.png) [Towed 3-Inch M5](units.usm5gun_truck)
+[[/unitpics/usm5gun_truck.png]] [Towed 3-Inch M5](units.usm5gun_truck)
 
-![usm2gun_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm2gun_truck.png) [Towed 105mm M2](units.usm2gun_truck)
+[[/unitpics/usm2gun_truck.png]] [Towed 105mm M2](units.usm2gun_truck)
 
-![usm1bofors_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm1bofors_truck.png) [Towed 40mm M1 Bofors](units.usm1bofors_truck)
+[[/unitpics/usm1bofors_truck.png]] [Towed 40mm M1 Bofors](units.usm1bofors_truck)
 
-![usm16mgmc-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm16mgmc.png) [M16 MGMC](units.usm16mgmc)
+[[/unitpics/usm16mgmc.png]] [M16 MGMC](units.usm16mgmc)
 
-![usm8scott-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm8scott.png) [M8 Scott GMC](units.usm8scott)
+[[/unitpics/usm8scott.png]] [M8 Scott GMC](units.usm8scott)
 
-![usm7priest-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm7priest.png) [M7 HMC Priest](units.usm7priest)
+[[/unitpics/usm7priest.png]] [M7 HMC Priest](units.usm7priest)
 

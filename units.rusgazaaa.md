@@ -1,4 +1,4 @@
-# ![rusgazaaa-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusgazaaa.png) M4 GAZ-AAA
+# [[/unitpics/rusgazaaa.png]] M4 GAZ-AAA
 
 ## Introduction
 

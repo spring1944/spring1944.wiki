@@ -1,4 +1,4 @@
-# ![hun_platoon_lct-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun_platoon_lct.png) 
+# [[/unitpics/hun_platoon_lct.png]] 
 
 ![Cost][1] Cost: nil
 

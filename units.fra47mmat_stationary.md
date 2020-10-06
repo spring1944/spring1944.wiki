@@ -1,4 +1,4 @@
-# ![fra47mmat_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fra47mmat_stationary.png) Deployed Canon antichar de 47 mm modèle 1937
+# [[/unitpics/fra47mmat_stationary.png]] Deployed Canon antichar de 47 mm modèle 1937
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-![fra47mmat_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fra47mmat_truck.png) [Towed Canon antichar de 47 mm modèle 1937](units.fra47mmat_truck)
+[[/unitpics/fra47mmat_truck.png]] [Towed Canon antichar de 47 mm modèle 1937](units.fra47mmat_truck)
 

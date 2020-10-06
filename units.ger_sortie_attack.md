@@ -1,4 +1,4 @@
-# ![ger_sortie_attack-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerju87g.png) Tankbuster Sortie
+# [[/unitpics/gerju87g.png]] Tankbuster Sortie
 
 ![Cost][1] Cost: 5400
 

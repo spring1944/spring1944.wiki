@@ -1,4 +1,4 @@
-# ![hunrifle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunrifle.png) FÉG 35M
+# [[/unitpics/hunrifle.png]] FÉG 35M
 
 ## Introduction
 

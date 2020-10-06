@@ -1,4 +1,4 @@
-# ![germfp_turret_20mm_right-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germfp_turret_20mm_right.png) 20mm Turret
+# [[/unitpics/germfp_turret_20mm_right.png]] 20mm Turret
 
 ## Introduction
 

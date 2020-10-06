@@ -1,4 +1,4 @@
-# ![germal_turret_quad20mm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germal_turret_quad20mm.png) Flakvierling 20mm Turret
+# [[/unitpics/germal_turret_quad20mm.png]] Flakvierling 20mm Turret
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![swebarracks-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swebarracks.png) Barracks
+# [[/unitpics/swebarracks.png]] Barracks
 
 ## Introduction
 
@@ -34,29 +34,29 @@ without infantry support.
 
 This unit can be converted in the following ones:
 
-![swescaniavabisf11_barracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swescaniavabisf11.png) [Scania Vabis F11 Truck](units.swescaniavabisf11_barracks)
+[[/unitpics/swescaniavabisf11.png]] [Scania Vabis F11 Truck](units.swescaniavabisf11_barracks)
 
 ## Build options
 
 This unit can build the following items:
 
-![sweengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweengineer.png) [Ingenjörer](units.sweengineer)
+[[/unitpics/sweengineer.png]] [Ingenjörer](units.sweengineer)
 
-![swe_platoon_rifle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swerifle.png) [Rifle Platoon](units.swe_platoon_rifle)
+[[/unitpics/swerifle.png]] [Rifle Platoon](units.swe_platoon_rifle)
 
-![swe_platoon_assault-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swekpistm3739.png) [Assault Platoon](units.swe_platoon_assault)
+[[/unitpics/swekpistm3739.png]] [Assault Platoon](units.swe_platoon_assault)
 
-![swe_platoon_mg-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swemg.png) [Machinegun Squad](units.swe_platoon_mg)
+[[/unitpics/swemg.png]] [Machinegun Squad](units.swe_platoon_mg)
 
-![swe_platoon_at-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepskottm45.png) [Anti-Tank Squad](units.swe_platoon_at)
+[[/unitpics/swepskottm45.png]] [Anti-Tank Squad](units.swe_platoon_at)
 
-![swe_platoon_sniper-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swesniper.png) [Sniper Team](units.swe_platoon_sniper)
+[[/unitpics/swesniper.png]] [Sniper Team](units.swe_platoon_sniper)
 
-![swe_platoon_mortar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swemortar.png) [Mortar Team](units.swe_platoon_mortar)
+[[/unitpics/swemortar.png]] [Mortar Team](units.swe_platoon_mortar)
 
-![swepvlvm40-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepvlvm40_at.png) [20 mm maskinkanon M.40 S](units.swepvlvm40)
+[[/unitpics/swepvlvm40_at.png]] [20 mm maskinkanon M.40 S](units.swepvlvm40)
 
-![swescaniavabisf11-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swescaniavabisf11.png) [Scania Vabis F11 Truck](units.swescaniavabisf11)
+[[/unitpics/swescaniavabisf11.png]] [Scania Vabis F11 Truck](units.swescaniavabisf11)
 
-![swepontoontruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepontoontruck.png) [Scania Vabis F11 Truck Pontoon Carrier](units.swepontoontruck)
+[[/unitpics/swepontoontruck.png]] [Scania Vabis F11 Truck Pontoon Carrier](units.swepontoontruck)
 

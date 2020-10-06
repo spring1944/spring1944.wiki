@@ -1,4 +1,4 @@
-# ![swepbilm31-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepbilm31.png) PBil m/31 w/ 20mm Bofors m/40
+# [[/unitpics/swepbilm31.png]] PBil m/31 w/ 20mm Bofors m/40
 
 ## Introduction
 

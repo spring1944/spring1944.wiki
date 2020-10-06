@@ -1,4 +1,4 @@
-# ![usparabar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usparabar.png) BAR M1918A2 Light Machinegun
+# [[/unitpics/usparabar.png]] BAR M1918A2 Light Machinegun
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![gbrlct-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrlct.png) LCT Mk. 4
+# [[/unitpics/gbrlct.png]] LCT Mk. 4
 
 ## Introduction
 

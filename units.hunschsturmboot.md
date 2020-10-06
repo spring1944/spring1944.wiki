@@ -1,4 +1,4 @@
-# ![hunschsturmboot-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunschsturmboot.png) Schwere Sturmboot 42
+# [[/unitpics/hunschsturmboot.png]] Schwere Sturmboot 42
 
 ## Introduction
 

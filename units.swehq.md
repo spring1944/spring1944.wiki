@@ -1,4 +1,4 @@
-# ![swehq-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swehq.png) Swedish Army HQ
+# [[/unitpics/swehq.png]] Swedish Army HQ
 
 ## Introduction
 
@@ -33,15 +33,15 @@ forces.
 
 This unit can be converted in the following ones:
 
-![swepbilm31f-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepbilm31f.png) [PBil m/31f Command Car](units.swepbilm31f)
+[[/unitpics/swepbilm31f.png]] [PBil m/31f Command Car](units.swepbilm31f)
 
 ## Build options
 
 This unit can build the following items:
 
-![swe_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swes14b.png) [Recon Sortie](units.swe_sortie_recon)
+[[/unitpics/swes14b.png]] [Recon Sortie](units.swe_sortie_recon)
 
-![sweengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweengineer.png) [Ingenjörer](units.sweengineer)
+[[/unitpics/sweengineer.png]] [Ingenjörer](units.sweengineer)
 
-![swe_platoon_hq-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swerifle.png) [HQ Platoon](units.swe_platoon_hq)
+[[/unitpics/swerifle.png]] [HQ Platoon](units.swe_platoon_hq)
 

@@ -1,4 +1,4 @@
-# ![jpnradar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnradar.png) Type 1 Model 2 'Mobile Matress' Radar
+# [[/unitpics/jpnradar.png]] Type 1 Model 2 'Mobile Matress' Radar
 
 ## Introduction
 
@@ -34,13 +34,13 @@ ashes valuable structures.
 
 This unit can build the following items:
 
-![jpn_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnki76.png) [Recon Sortie](units.jpn_sortie_recon)
+[[/unitpics/jpnki76.png]] [Recon Sortie](units.jpn_sortie_recon)
 
-![jpn_sortie_interceptor-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnki43.png) [Interceptor Sortie](units.jpn_sortie_interceptor)
+[[/unitpics/jpnki43.png]] [Interceptor Sortie](units.jpn_sortie_interceptor)
 
-![jpn_sortie_fighter-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnki84.png) [Air Superiority Fighter Sortie](units.jpn_sortie_fighter)
+[[/unitpics/jpnki84.png]] [Air Superiority Fighter Sortie](units.jpn_sortie_fighter)
 
-![jpn_sortie_divebomber-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnki51.png) [Dive Bomber Sortie](units.jpn_sortie_divebomber)
+[[/unitpics/jpnki51.png]] [Dive Bomber Sortie](units.jpn_sortie_divebomber)
 
-![jpn_sortie_at-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnki102.png) [Anti-Tank Sortie](units.jpn_sortie_at)
+[[/unitpics/jpnki102.png]] [Anti-Tank Sortie](units.jpn_sortie_at)
 

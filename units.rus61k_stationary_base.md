@@ -1,4 +1,4 @@
-# ![rus61k_stationary_base-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rus61k_stationary.png) Deployed 37mm 61-K
+# [[/unitpics/rus61k_stationary.png]] Deployed 37mm 61-K
 
 ## Weapons
 

@@ -1,4 +1,4 @@
-# ![rusvalentine-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusvalentine.png) Mk.III Valentine Infantry Tank
+# [[/unitpics/rusvalentine.png]] Mk.III Valentine Infantry Tank
 
 ## Introduction
 

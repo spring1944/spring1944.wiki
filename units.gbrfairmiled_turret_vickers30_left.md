@@ -1,4 +1,4 @@
-# ![gbrfairmiled_turret_vickers30_left-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrfairmiled_turret_vickers30_left.png) Vickers 30cal Turret
+# [[/unitpics/gbrfairmiled_turret_vickers30_left.png]] Vickers 30cal Turret
 
 ## Introduction
 

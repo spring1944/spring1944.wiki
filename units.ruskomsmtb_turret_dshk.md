@@ -1,4 +1,4 @@
-# ![ruskomsmtb_turret_dshk-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruskomsmtb_turret_dshk.png) Twin DShK Turret
+# [[/unitpics/ruskomsmtb_turret_dshk.png]] Twin DShK Turret
 
 ## Introduction
 

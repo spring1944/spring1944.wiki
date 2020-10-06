@@ -1,4 +1,4 @@
-# ![jpnvehicleyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnvehicleyard.png) Light Vehicle Yard
+# [[/unitpics/jpnvehicleyard.png]] Light Vehicle Yard
 
 ## Introduction
 
@@ -36,25 +36,25 @@ infantry scort.
 
 This unit can be converted in the following ones:
 
-![jpnvehicleyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnvehicleyard.png) [Light Vehicle & Armour Yard](units.jpnvehicleyard1)
+[[/unitpics/jpnvehicleyard.png]] [Light Vehicle & Armour Yard](units.jpnvehicleyard1)
 
-![jpnvehicleyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnvehicleyard.png) [Light Vehicle & Amphibian Yard](units.jpnvehicleyard2)
+[[/unitpics/jpnvehicleyard.png]] [Light Vehicle & Amphibian Yard](units.jpnvehicleyard2)
 
 ## Build options
 
 This unit can build the following items:
 
-![jpnriki-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnriki.png) [Type 95 Crane Vehicle Ri-Ki](units.jpnriki)
+[[/unitpics/jpnriki.png]] [Type 95 Crane Vehicle Ri-Ki](units.jpnriki)
 
-![jpnisuzutx40-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnisuzutx40.png) [Type 97 Isuzu TX 40](units.jpnisuzutx40)
+[[/unitpics/jpnisuzutx40.png]] [Type 97 Isuzu TX 40](units.jpnisuzutx40)
 
-![jpnhoha-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhoha.png) [Type 1 Ho-Ha](units.jpnhoha)
+[[/unitpics/jpnhoha.png]] [Type 1 Ho-Ha](units.jpnhoha)
 
-![jpnisuzutype94_aa-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnisuzutype94_aa.png) [Type 94 Isuzu w/ Type 98 20mm AA](units.jpnisuzutype94_aa)
+[[/unitpics/jpnisuzutype94_aa.png]] [Type 94 Isuzu w/ Type 98 20mm AA](units.jpnisuzutype94_aa)
 
-![jpn_tankette_platoon_teke-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnteke.png) [Tankette Platoon](units.jpn_tankette_platoon_teke)
+[[/unitpics/jpnteke.png]] [Tankette Platoon](units.jpn_tankette_platoon_teke)
 
-![jpnhago-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhago.png) [Type 95 Ha-Go](units.jpnhago)
+[[/unitpics/jpnhago.png]] [Type 95 Ha-Go](units.jpnhago)
 
-![jpnkurogane-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnkurogane.png) [Type 95 Kurogane](units.jpnkurogane)
+[[/unitpics/jpnkurogane.png]] [Type 95 Kurogane](units.jpnkurogane)
 

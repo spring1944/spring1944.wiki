@@ -1,4 +1,4 @@
-# ![usp51dmustangga-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usp51dmustangga.png) P-51D-25 Mustang
+# [[/unitpics/usp51dmustangga.png]] P-51D-25 Mustang
 
 ## Introduction
 

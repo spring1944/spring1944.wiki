@@ -1,4 +1,4 @@
-# ![usm16mgmc-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm16mgmc.png) M16 MGMC
+# [[/unitpics/usm16mgmc.png]] M16 MGMC
 
 ## Introduction
 

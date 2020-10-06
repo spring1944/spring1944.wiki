@@ -1,4 +1,4 @@
-# ![usm4a376sherman-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm4a376sherman.png) M4A3(76) HVSS Sherman
+# [[/unitpics/usm4a376sherman.png]] M4A3(76) HVSS Sherman
 
 ## Introduction
 

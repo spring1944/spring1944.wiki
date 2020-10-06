@@ -1,4 +1,4 @@
-# ![uspontoontruck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uspontoontruck.png) GMC 2.5t Truck Pontoon Carrier
+# [[/unitpics/uspontoontruck.png]] GMC 2.5t Truck Pontoon Carrier
 
 ## Introduction
 
@@ -76,5 +76,5 @@ be engaged by almost every weapon of the game, becoming a very good target.
 
 This unit can be converted in the following ones:
 
-![usboatyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usboatyard.png) [Boat Yard](units.usboatyard)
+[[/unitpics/usboatyard.png]] [Boat Yard](units.usboatyard)
 

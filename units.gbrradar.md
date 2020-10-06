@@ -1,4 +1,4 @@
-# ![gbrradar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrradar.png) AA No4 Mk3(P) Light Warning Set
+# [[/unitpics/gbrradar.png]] AA No4 Mk3(P) Light Warning Set
 
 ## Introduction
 
@@ -34,13 +34,13 @@ ashes valuable structures.
 
 This unit can build the following items:
 
-![gbr_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrauster.png) [Recon Sortie](units.gbr_sortie_recon)
+[[/unitpics/gbrauster.png]] [Recon Sortie](units.gbr_sortie_recon)
 
-![gbr_sortie_interceptor-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrspitfiremkxiv.png) [Interceptor Sortie](units.gbr_sortie_interceptor)
+[[/unitpics/gbrspitfiremkxiv.png]] [Interceptor Sortie](units.gbr_sortie_interceptor)
 
-![gbr_sortie_fighter_bomber-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrspitfiremkix.png) [Fighter-Bomber Sortie](units.gbr_sortie_fighter_bomber)
+[[/unitpics/gbrspitfiremkix.png]] [Fighter-Bomber Sortie](units.gbr_sortie_fighter_bomber)
 
-![gbr_sortie_attack-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrtyphoon.png) [Attack Sortie](units.gbr_sortie_attack)
+[[/unitpics/gbrtyphoon.png]] [Attack Sortie](units.gbr_sortie_attack)
 
-![gbr_sortie_glider_horsa-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrhorsa.png) [Glider-Borne Infantry Sortie](units.gbr_sortie_glider_horsa)
+[[/unitpics/gbrhorsa.png]] [Glider-Borne Infantry Sortie](units.gbr_sortie_glider_horsa)
 

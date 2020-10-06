@@ -1,4 +1,4 @@
-# ![gbrrifle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrrifle.png) SMLE No.4 Mk I Rifle
+# [[/unitpics/gbrrifle.png]] SMLE No.4 Mk I Rifle
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![jpntype92hmg-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype92hmg.png) Type 92 Heavy Machinegun
+# [[/unitpics/jpntype92hmg.png]] Type 92 Heavy Machinegun
 
 ## Introduction
 
@@ -59,5 +59,5 @@ On the other hand, this unit is not able to damage structures or vehicles
 
 This unit can be converted in the following ones:
 
-![jpntype92hmg_dugin-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype92hmg.png) [Deployed Type 92 Heavy Machinegun](units.jpntype92hmg_dugin)
+[[/unitpics/jpntype92hmg.png]] [Deployed Type 92 Heavy Machinegun](units.jpntype92hmg_dugin)
 

@@ -1,4 +1,4 @@
-# ![ussupplydepot-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ussupplydepot.png) Large Supply Depot
+# [[/unitpics/ussupplydepot.png]] Large Supply Depot
 
 ## Introduction
 
@@ -35,7 +35,7 @@ safely resupply your first combat line.
 
 This unit can build the following items:
 
-![usgmctruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmctruck.png) [GMC 2.5t Truck](units.usgmctruck)
+[[/unitpics/usgmctruck.png]] [GMC 2.5t Truck](units.usgmctruck)
 
-![usm3halftrack-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm3halftrack.png) [M3A1 Halftrack](units.usm3halftrack)
+[[/unitpics/usm3halftrack.png]] [M3A1 Halftrack](units.usm3halftrack)
 

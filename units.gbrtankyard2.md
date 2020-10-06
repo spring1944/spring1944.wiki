@@ -1,4 +1,4 @@
-# ![gbrtankyard2-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrtankyard.png) Heavy Tank Yard
+# [[/unitpics/gbrtankyard.png]] Heavy Tank Yard
 
 ## Introduction
 
@@ -35,15 +35,15 @@ expensive units.
 
 This unit can build the following items:
 
-![gbrmatadorengvehicle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrmatadorengvehicle.png) [AEC Matador w/Coles Crane](units.gbrmatadorengvehicle)
+[[/unitpics/gbrmatadorengvehicle.png]] [AEC Matador w/Coles Crane](units.gbrmatadorengvehicle)
 
-![gbrkangaroo-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrkangaroo.png) [Ram Kangaroo](units.gbrkangaroo)
+[[/unitpics/gbrkangaroo.png]] [Ram Kangaroo](units.gbrkangaroo)
 
-![gbraecmkii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbraecmkii.png) [AEC Armoured Car Mk.II](units.gbraecmkii)
+[[/unitpics/gbraecmkii.png]] [AEC Armoured Car Mk.II](units.gbraecmkii)
 
-![gbrcromwell-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrcromwell.png) [A27M Cromwell Mk. IV](units.gbrcromwell)
+[[/unitpics/gbrcromwell.png]] [A27M Cromwell Mk. IV](units.gbrcromwell)
 
-![gbrcromwellmkvi-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrcromwellmkvi.png) [A27M Cromwell Mk. VI](units.gbrcromwellmkvi)
+[[/unitpics/gbrcromwellmkvi.png]] [A27M Cromwell Mk. VI](units.gbrcromwellmkvi)
 
-![gbrchurchillmkvii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrchurchillmkvii.png) [A22F Churchill Mk. VII](units.gbrchurchillmkvii)
+[[/unitpics/gbrchurchillmkvii.png]] [A22F Churchill Mk. VII](units.gbrchurchillmkvii)
 

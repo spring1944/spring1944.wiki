@@ -1,4 +1,4 @@
-# ![jpnki102-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnki102.png) Ki-102b (Type 4) Assault Plane
+# [[/unitpics/jpnki102.png]] Ki-102b (Type 4) Assault Plane
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![gbrm5halftrack-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrm5halftrack.png) M5A1 Halftrack
+# [[/unitpics/gbrm5halftrack.png]] M5A1 Halftrack
 
 ## Introduction
 

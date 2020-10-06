@@ -1,4 +1,4 @@
-# ![jpnabtei-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnabtei.png) Armored Boat Ab-Tei
+# [[/unitpics/jpnabtei.png]] Armored Boat Ab-Tei
 
 ## Introduction
 

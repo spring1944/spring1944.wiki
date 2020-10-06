@@ -1,4 +1,4 @@
-# ![swepbilm40-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepbilm40.png) PBil m/40 Lynx
+# [[/unitpics/swepbilm40.png]] PBil m/40 Lynx
 
 ## Introduction
 

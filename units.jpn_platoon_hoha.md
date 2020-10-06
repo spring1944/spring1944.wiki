@@ -1,4 +1,4 @@
-# ![jpn_platoon_hoha-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpn_platoon_hoha.png) 
+# [[/unitpics/jpn_platoon_hoha.png]] 
 
 ![Cost][1] Cost: nil
 

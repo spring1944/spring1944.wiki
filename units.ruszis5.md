@@ -1,4 +1,4 @@
-# ![ruszis5-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis5.png) ZiS-5
+# [[/unitpics/ruszis5.png]] ZiS-5
 
 ## Introduction
 
@@ -76,5 +76,5 @@ resupply ammo. To resupply units, this truck should be deployed.
 
 This unit can be converted in the following ones:
 
-![rustrucksupplies-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rustrucksupplies.png) [Unloaded Truck Supplies](units.rustrucksupplies)
+[[/unitpics/rustrucksupplies.png]] [Unloaded Truck Supplies](units.rustrucksupplies)
 

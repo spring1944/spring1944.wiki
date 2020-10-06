@@ -1,4 +1,4 @@
-# ![jpntankyard1-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntankyard.png) Advanced Tank Yard
+# [[/unitpics/jpntankyard.png]] Advanced Tank Yard
 
 ## Introduction
 
@@ -36,17 +36,17 @@ back heavy tanks.
 
 This unit can build the following items:
 
-![jpnriki-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnriki.png) [Type 95 Crane Vehicle Ri-Ki](units.jpnriki)
+[[/unitpics/jpnriki.png]] [Type 95 Crane Vehicle Ri-Ki](units.jpnriki)
 
-![jpnhago-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhago.png) [Type 95 Ha-Go](units.jpnhago)
+[[/unitpics/jpnhago.png]] [Type 95 Ha-Go](units.jpnhago)
 
-![jpnhoniiii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhoniiii.png) [Type 3 Ho-Ni III](units.jpnhoniiii)
+[[/unitpics/jpnhoniiii.png]] [Type 3 Ho-Ni III](units.jpnhoniiii)
 
-![jpnchiha-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnchiha.png) [Type 97 Chi-Ha](units.jpnchiha)
+[[/unitpics/jpnchiha.png]] [Type 97 Chi-Ha](units.jpnchiha)
 
-![jpnchihe-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnchihe.png) [Type 1 Chi-He](units.jpnchihe)
+[[/unitpics/jpnchihe.png]] [Type 1 Chi-He](units.jpnchihe)
 
-![jpnchinu-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnchinu.png) [Type 3 Chi-Nu](units.jpnchinu)
+[[/unitpics/jpnchinu.png]] [Type 3 Chi-Nu](units.jpnchinu)
 
-![jpnchiha120mm-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnchiha120mm.png) [Type 97 Chi-Ha](units.jpnchiha120mm)
+[[/unitpics/jpnchiha120mm.png]] [Type 97 Chi-Ha](units.jpnchiha120mm)
 

@@ -1,4 +1,4 @@
-# ![gerfw190-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerfw190.png) Fw 190A-8
+# [[/unitpics/gerfw190.png]] Fw 190A-8
 
 ## Introduction
 

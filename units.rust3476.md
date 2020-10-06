@@ -1,4 +1,4 @@
-# ![rust3476-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust3476.png) T-34 Model 1943
+# [[/unitpics/rust3476.png]] T-34 Model 1943
 
 ## Introduction
 

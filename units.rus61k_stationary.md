@@ -1,4 +1,4 @@
-# ![rus61k_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rus61k_stationary.png) Deployed 37mm 61-K
+# [[/unitpics/rus61k_stationary.png]] Deployed 37mm 61-K
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-![rus61k_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rus61k_truck.png) [Towed 37mm 61-K](units.rus61k_truck)
+[[/unitpics/rus61k_truck.png]] [Towed 37mm 61-K](units.rus61k_truck)
 

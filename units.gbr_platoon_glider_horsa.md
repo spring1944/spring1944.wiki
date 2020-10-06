@@ -1,4 +1,4 @@
-# ![gbr_platoon_glider_horsa-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrsten.png) Glider Platoon
+# [[/unitpics/gbrsten.png]] Glider Platoon
 
 ![Cost][1] Cost: 4000
 

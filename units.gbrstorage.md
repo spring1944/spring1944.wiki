@@ -1,4 +1,4 @@
-# ![gbrstorage-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrstorage.png) Storage Shed
+# [[/unitpics/gbrstorage.png]] Storage Shed
 
 ## Introduction
 
@@ -32,5 +32,5 @@ Of course, this units should be placed as far away as possible of enemy fire.
 
 This unit can be converted in the following ones:
 
-![gbrstoragecamo-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrstoragecamo.png) [Hidden Storage Shed](units.gbrstoragecamo)
+[[/unitpics/gbrstoragecamo.png]] [Hidden Storage Shed](units.gbrstoragecamo)
 

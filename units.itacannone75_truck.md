@@ -1,4 +1,4 @@
-# ![itacannone75_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itacannone75_truck.png) Towed Cannone da 75/32
+# [[/unitpics/itacannone75_truck.png]] Towed Cannone da 75/32
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-![itacannone75_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itacannone75_stationary.png) [Towed Cannone da 75/32](units.itacannone75_stationary)
+[[/unitpics/itacannone75_stationary.png]] [Towed Cannone da 75/32](units.itacannone75_stationary)
 

@@ -1,4 +1,4 @@
-# ![gbrbofors_stationary_base-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbofors_stationary.png) Deployed Q.F. 40mm Bofors
+# [[/unitpics/gbrbofors_stationary.png]] Deployed Q.F. 40mm Bofors
 
 ## Weapons
 

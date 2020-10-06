@@ -1,4 +1,4 @@
-# ![gbrsupplydepot-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrsupplydepot.png) Large Supply Depot
+# [[/unitpics/gbrsupplydepot.png]] Large Supply Depot
 
 ## Introduction
 
@@ -35,7 +35,7 @@ safely resupply your first combat line.
 
 This unit can build the following items:
 
-![gbrbedfordtruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbedfordtruck.png) [Bedford QL](units.gbrbedfordtruck)
+[[/unitpics/gbrbedfordtruck.png]] [Bedford QL](units.gbrbedfordtruck)
 
-![gbrm5halftrack-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrm5halftrack.png) [M5A1 Halftrack](units.gbrm5halftrack)
+[[/unitpics/gbrm5halftrack.png]] [M5A1 Halftrack](units.gbrm5halftrack)
 

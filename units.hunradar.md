@@ -1,4 +1,4 @@
-# ![hunradar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunradar.png) SAS Air Control Station
+# [[/unitpics/hunradar.png]] SAS Air Control Station
 
 ## Introduction
 
@@ -34,13 +34,13 @@ ashes valuable structures.
 
 This unit can build the following items:
 
-![hun_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunwm21.png) [Recon Sortie](units.hun_sortie_recon)
+[[/unitpics/hunwm21.png]] [Recon Sortie](units.hun_sortie_recon)
 
-![hun_sortie_interceptor-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunbf109.png) [Interceptor Sortie](units.hun_sortie_interceptor)
+[[/unitpics/hunbf109.png]] [Interceptor Sortie](units.hun_sortie_interceptor)
 
-![hun_sortie_fighter-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunme210.png) [Air Superiority Fighter Sortie](units.hun_sortie_fighter)
+[[/unitpics/hunme210.png]] [Air Superiority Fighter Sortie](units.hun_sortie_fighter)
 
-![hun_sortie_bomber-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunme210_bomber.png) [Bomber Sortie](units.hun_sortie_bomber)
+[[/unitpics/hunme210_bomber.png]] [Bomber Sortie](units.hun_sortie_bomber)
 
-![hun_sortie_attack-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunme210_bomber.png) [Attack sortie](units.hun_sortie_attack)
+[[/unitpics/hunme210_bomber.png]] [Attack sortie](units.hun_sortie_attack)
 

@@ -1,4 +1,4 @@
-# ![usm8greyhound-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm8greyhound.png) M8 Greyhound
+# [[/unitpics/usm8greyhound.png]] M8 Greyhound
 
 ## Introduction
 

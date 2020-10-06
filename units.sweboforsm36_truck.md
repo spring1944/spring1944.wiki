@@ -1,4 +1,4 @@
-# ![sweboforsm36_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweboforsm36_truck.png) Towed 4cm LvAkan m/36
+# [[/unitpics/sweboforsm36_truck.png]] Towed 4cm LvAkan m/36
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-![sweboforsm36_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweboforsm36_stationary.png) [Deployed 4cm LvAkan m/36](units.sweboforsm36_stationary)
+[[/unitpics/sweboforsm36_stationary.png]] [Deployed 4cm LvAkan m/36](units.sweboforsm36_stationary)
 

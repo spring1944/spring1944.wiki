@@ -1,4 +1,4 @@
-# ![rustankyard2-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rustankyard.png) Heavy Tank Yard
+# [[/unitpics/rustankyard.png]] Heavy Tank Yard
 
 ## Introduction
 
@@ -35,13 +35,13 @@ expensive units.
 
 This unit can build the following items:
 
-![rusk31-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusk31.png) [K-31 Crane](units.rusk31)
+[[/unitpics/rusk31.png]] [K-31 Crane](units.rusk31)
 
-![rust70-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust70.png) [T-70/M42](units.rust70)
+[[/unitpics/rust70.png]] [T-70/M42](units.rust70)
 
-![rust3476-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust3476.png) [T-34 Model 1943](units.rust3476)
+[[/unitpics/rust3476.png]] [T-34 Model 1943](units.rust3476)
 
-![rusisu152-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusisu152.png) [ISU-152](units.rusisu152)
+[[/unitpics/rusisu152.png]] [ISU-152](units.rusisu152)
 
-![rusis2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusis2.png) [IS-2 M1944](units.rusis2)
+[[/unitpics/rusis2.png]] [IS-2 M1944](units.rusis2)
 

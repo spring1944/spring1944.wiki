@@ -1,4 +1,4 @@
-# ![gbrmatadorengvehicle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrmatadorengvehicle.png) AEC Matador w/Coles Crane
+# [[/unitpics/gbrmatadorengvehicle.png]] AEC Matador w/Coles Crane
 
 ## Introduction
 
@@ -77,19 +77,19 @@ significantly expensive and vulnerable, keep it safe!
 
 This unit can build the following items:
 
-![gbrbarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbarracks.png) [Barracks](units.gbrbarracks)
+[[/unitpics/gbrbarracks.png]] [Barracks](units.gbrbarracks)
 
-![gbrgunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrgunyard.png) [Towed Gun Yard](units.gbrgunyard)
+[[/unitpics/gbrgunyard.png]] [Towed Gun Yard](units.gbrgunyard)
 
-![gbrvehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrvehicleyard.png) [Light Vehicle Yard](units.gbrvehicleyard)
+[[/unitpics/gbrvehicleyard.png]] [Light Vehicle Yard](units.gbrvehicleyard)
 
-![gbrradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrradar.png) [AA No4 Mk3(P) Light Warning Set](units.gbrradar)
+[[/unitpics/gbrradar.png]] [AA No4 Mk3(P) Light Warning Set](units.gbrradar)
 
-![gbrtankyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrtankyard.png) [Tank Yard](units.gbrtankyard)
+[[/unitpics/gbrtankyard.png]] [Tank Yard](units.gbrtankyard)
 
-![gbrstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrstorage.png) [Storage Shed](units.gbrstorage)
+[[/unitpics/gbrstorage.png]] [Storage Shed](units.gbrstorage)
 
-![gbrsupplydepot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrsupplydepot.png) [Large Supply Depot](units.gbrsupplydepot)
+[[/unitpics/gbrsupplydepot.png]] [Large Supply Depot](units.gbrsupplydepot)
 
-![gbrtankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrtankobstacle.png) [Tank Obstacle](units.gbrtankobstacle)
+[[/unitpics/gbrtankobstacle.png]] [Tank Obstacle](units.gbrtankobstacle)
 

@@ -1,4 +1,4 @@
-# ![gertankyard2-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gertankyard.png) Heavy Tank Yard
+# [[/unitpics/gertankyard.png]] Heavy Tank Yard
 
 ## Introduction
 
@@ -35,15 +35,15 @@ expensive units.
 
 This unit can build the following items:
 
-![gersdkfz9-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersdkfz9.png) [Sd.Kfz. 9](units.gersdkfz9)
+[[/unitpics/gersdkfz9.png]] [Sd.Kfz. 9](units.gersdkfz9)
 
-![gerpanzeriii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpanzeriii.png) [PzKpfw III Ausf L](units.gerpanzeriii)
+[[/unitpics/gerpanzeriii.png]] [PzKpfw III Ausf L](units.gerpanzeriii)
 
-![gerstugiii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerstugiii.png) [SdKfz 142/1 StuG III Ausf. G](units.gerstugiii)
+[[/unitpics/gerstugiii.png]] [SdKfz 142/1 StuG III Ausf. G](units.gerstugiii)
 
-![gerpanzeriv-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpanzeriv.png) [PzKpfw IV Ausf H](units.gerpanzeriv)
+[[/unitpics/gerpanzeriv.png]] [PzKpfw IV Ausf H](units.gerpanzeriv)
 
-![gertiger-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gertiger.png) [PzKpfw VI Tiger Ausf E](units.gertiger)
+[[/unitpics/gertiger.png]] [PzKpfw VI Tiger Ausf E](units.gertiger)
 
-![gertigerii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gertigerii.png) [PzKpfw VII Koenigstiger Ausf B](units.gertigerii)
+[[/unitpics/gertigerii.png]] [PzKpfw VII Koenigstiger Ausf B](units.gertigerii)
 

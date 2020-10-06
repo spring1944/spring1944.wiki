@@ -1,4 +1,4 @@
-# ![ita_platoon_hq-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itarifle.png) Rifle Squad
+# [[/unitpics/itarifle.png]] Rifle Squad
 
 ![Cost][1] Cost: 522
 

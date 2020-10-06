@@ -1,4 +1,4 @@
-# ![itaalpiniobserv-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaalpiniobserv.png) Scout
+# [[/unitpics/itaalpiniobserv.png]] Scout
 
 ## Introduction
 

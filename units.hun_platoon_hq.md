@@ -1,4 +1,4 @@
-# ![hun_platoon_hq-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunrifle.png) Rifle Squad
+# [[/unitpics/hunrifle.png]] Rifle Squad
 
 ![Cost][1] Cost: 577
 

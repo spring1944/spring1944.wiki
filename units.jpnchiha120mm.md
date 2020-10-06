@@ -1,4 +1,4 @@
-# ![jpnchiha120mm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnchiha120mm.png) Type 97 Chi-Ha
+# [[/unitpics/jpnchiha120mm.png]] Type 97 Chi-Ha
 
 ## Introduction
 

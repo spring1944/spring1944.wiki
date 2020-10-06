@@ -1,4 +1,4 @@
-# ![jpngunyard2-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpngunyard.png) Long Range Artillery Yard
+# [[/unitpics/jpngunyard.png]] Long Range Artillery Yard
 
 ## Introduction
 
@@ -34,17 +34,17 @@ safe position. Watch out of your ammo storages, they will be quickly emptied.
 
 This unit can build the following items:
 
-![jpnriki-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnriki.png) [Type 95 Crane Vehicle Ri-Ki](units.jpnriki)
+[[/unitpics/jpnriki.png]] [Type 95 Crane Vehicle Ri-Ki](units.jpnriki)
 
-![jpnisuzutx40-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnisuzutx40.png) [Type 97 Isuzu TX 40](units.jpnisuzutx40)
+[[/unitpics/jpnisuzutx40.png]] [Type 97 Isuzu TX 40](units.jpnisuzutx40)
 
-![jpntype98_20mm_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype98_20mm_truck.png) [Towed Type 98 20mm Gun](units.jpntype98_20mm_truck)
+[[/unitpics/jpntype98_20mm_truck.png]] [Towed Type 98 20mm Gun](units.jpntype98_20mm_truck)
 
-![jpntype1_47mm_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype1_47mm_truck.png) [Towed Type 1 47mm Gun](units.jpntype1_47mm_truck)
+[[/unitpics/jpntype1_47mm_truck.png]] [Towed Type 1 47mm Gun](units.jpntype1_47mm_truck)
 
-![jpntype90_75mm_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype90_75mm_truck.png) [Towed Type 90 75mm Gun](units.jpntype90_75mm_truck)
+[[/unitpics/jpntype90_75mm_truck.png]] [Towed Type 90 75mm Gun](units.jpntype90_75mm_truck)
 
-![jpntype91_105mm_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype91_105mm_truck.png) [Towed Type 91 105mm Howitzer](units.jpntype91_105mm_truck)
+[[/unitpics/jpntype91_105mm_truck.png]] [Towed Type 91 105mm Howitzer](units.jpntype91_105mm_truck)
 
-![jpntype92_10cm_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype92_10cm_truck.png) [Towed Type 92 10cm Cannon](units.jpntype92_10cm_truck)
+[[/unitpics/jpntype92_10cm_truck.png]] [Towed Type 92 10cm Cannon](units.jpntype92_10cm_truck)
 

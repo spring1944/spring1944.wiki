@@ -1,4 +1,4 @@
-# ![swebbvm42-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swebbvm42.png) Bärgningsbandvagn m/42
+# [[/unitpics/swebbvm42.png]] Bärgningsbandvagn m/42
 
 ## Introduction
 

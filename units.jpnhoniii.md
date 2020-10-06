@@ -1,4 +1,4 @@
-# ![jpnhoniii-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhoniii.png) Type 2 Ho-Ni II
+# [[/unitpics/jpnhoniii.png]] Type 2 Ho-Ni II
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![swevedettbat_turret_57mm_front-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevedettbat_turret_57mm_front.png) 57mm Turret
+# [[/unitpics/swevedettbat_turret_57mm_front.png]] 57mm Turret
 
 ## Introduction
 

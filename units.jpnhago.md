@@ -1,4 +1,4 @@
-# ![jpnhago-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhago.png) Type 95 Ha-Go
+# [[/unitpics/jpnhago.png]] Type 95 Ha-Go
 
 ## Introduction
 

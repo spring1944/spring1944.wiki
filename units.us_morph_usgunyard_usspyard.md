@@ -1,2 +1,2 @@
-# ![us_morph_usgunyard_usspyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgunyard.png) 
+# [[/unitpics/usgunyard.png]] 
 

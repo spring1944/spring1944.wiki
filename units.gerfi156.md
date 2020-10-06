@@ -1,4 +1,4 @@
-# ![gerfi156-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerfi156.png) Fi 156 Storch
+# [[/unitpics/gerfi156.png]] Fi 156 Storch
 
 ## Introduction
 

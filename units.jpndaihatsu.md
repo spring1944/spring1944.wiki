@@ -1,4 +1,4 @@
-# ![jpndaihatsu-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpndaihatsu.png) Daihatsu Landing Craft
+# [[/unitpics/jpndaihatsu.png]] Daihatsu Landing Craft
 
 ## Introduction
 

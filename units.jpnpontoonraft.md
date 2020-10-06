@@ -1,4 +1,4 @@
-# ![jpnpontoonraft-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnpontoonraft.png) Pontoon Raft
+# [[/unitpics/jpnpontoonraft.png]] Pontoon Raft
 
 ## Introduction
 

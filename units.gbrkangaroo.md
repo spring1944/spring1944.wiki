@@ -1,4 +1,4 @@
-# ![gbrkangaroo-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrkangaroo.png) Ram Kangaroo
+# [[/unitpics/gbrkangaroo.png]] Ram Kangaroo
 
 ## Introduction
 

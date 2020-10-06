@@ -1,4 +1,4 @@
-# ![gbrsniper-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrsniper.png) SMLE No.4 Mk I (T) Sniper
+# [[/unitpics/gbrsniper.png]] SMLE No.4 Mk I (T) Sniper
 
 ## Introduction
 

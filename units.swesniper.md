@@ -1,4 +1,4 @@
-# ![swesniper-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swesniper.png) 6,5 mm Gevär m/41 Sniper
+# [[/unitpics/swesniper.png]] 6,5 mm Gevär m/41 Sniper
 
 ## Introduction
 

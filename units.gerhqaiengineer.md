@@ -1,4 +1,4 @@
-# ![gerhqaiengineer-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerhqengineer.png) Feldpionier
+# [[/unitpics/gerhqengineer.png]] Feldpionier
 
 ## Introduction
 
@@ -57,29 +57,29 @@ from the first line.
 
 This unit can build the following items:
 
-![gervehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gervehicleyard.png) [Light Vehicle Yard](units.gervehicleyard)
+[[/unitpics/gervehicleyard.png]] [Light Vehicle Yard](units.gervehicleyard)
 
-![gerbarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerbarracks.png) [Barracks](units.gerbarracks)
+[[/unitpics/gerbarracks.png]] [Barracks](units.gerbarracks)
 
-![gergunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gergunyard.png) [Towed Gun Yard](units.gergunyard)
+[[/unitpics/gergunyard.png]] [Towed Gun Yard](units.gergunyard)
 
-![gerradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerradar.png) [Freya Air Control Station](units.gerradar)
+[[/unitpics/gerradar.png]] [Freya Air Control Station](units.gerradar)
 
-![gerstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerstorage.png) [Storage Shed](units.gerstorage)
+[[/unitpics/gerstorage.png]] [Storage Shed](units.gerstorage)
 
-![geratminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/geratminesign.png) [AT Minefield](units.geratminesign)
+[[/unitpics/geratminesign.png]] [AT Minefield](units.geratminesign)
 
-![gerapminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerapminesign.png) [AP Minefield](units.gerapminesign)
+[[/unitpics/gerapminesign.png]] [AP Minefield](units.gerapminesign)
 
-![gertankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gertankobstacle.png) [Tank Obstacle](units.gertankobstacle)
+[[/unitpics/gertankobstacle.png]] [Tank Obstacle](units.gertankobstacle)
 
-![gerspyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gergunyard.png) [Self-Propelled Gun Yard](units.gerspyard)
+[[/unitpics/gergunyard.png]] [Self-Propelled Gun Yard](units.gerspyard)
 
-![gerspyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gergunyard.png) [Tank Destroyer Yard](units.gerspyard1)
+[[/unitpics/gergunyard.png]] [Tank Destroyer Yard](units.gerspyard1)
 
-![gertankyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gertankyard.png) [Advanced Tank Yard](units.gertankyard1)
+[[/unitpics/gertankyard.png]] [Advanced Tank Yard](units.gertankyard1)
 
-![gertankyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gertankyard.png) [Heavy Tank Yard](units.gertankyard2)
+[[/unitpics/gertankyard.png]] [Heavy Tank Yard](units.gertankyard2)
 
-![gerpontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpontoonraft.png) [Pontoon Raft](units.gerpontoonraft)
+[[/unitpics/gerpontoonraft.png]] [Pontoon Raft](units.gerpontoonraft)
 

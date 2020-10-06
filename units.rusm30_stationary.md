@@ -1,4 +1,4 @@
-# ![rusm30_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusm30_stationary.png) Deployed 122mm M-30
+# [[/unitpics/rusm30_stationary.png]] Deployed 122mm M-30
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-![rusm30_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusm30_truck.png) [Towed 122mm M-30](units.rusm30_truck)
+[[/unitpics/rusm30_truck.png]] [Towed 122mm M-30](units.rusm30_truck)
 

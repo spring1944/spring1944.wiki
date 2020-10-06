@@ -1,4 +1,4 @@
-# ![fracharb1bis-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fracharb1bis.png) Char B1bis
+# [[/unitpics/fracharb1bis.png]] Char B1bis
 
 ## Introduction
 

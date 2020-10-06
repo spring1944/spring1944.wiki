@@ -1,4 +1,4 @@
-# ![hunstorage-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunstorage.png) Storage Shed
+# [[/unitpics/hunstorage.png]] Storage Shed
 
 ## Introduction
 
@@ -32,5 +32,5 @@ Of course, this units should be placed as far away as possible of enemy fire.
 
 This unit can be converted in the following ones:
 
-![hunfortifiedstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunfortifiedstorage.png) [Fortified Storage Shed](units.hunfortifiedstorage)
+[[/unitpics/hunfortifiedstorage.png]] [Fortified Storage Shed](units.hunfortifiedstorage)
 

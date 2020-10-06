@@ -1,4 +1,4 @@
-# ![usl4-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usl4.png) L-4 Grasshopper
+# [[/unitpics/usl4.png]] L-4 Grasshopper
 
 ## Introduction
 

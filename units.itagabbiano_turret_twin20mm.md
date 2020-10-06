@@ -1,4 +1,4 @@
-# ![itagabbiano_turret_twin20mm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itagabbiano_turret_twin20mm.png) Twin 20mm Turret
+# [[/unitpics/itagabbiano_turret_twin20mm.png]] Twin 20mm Turret
 
 ## Introduction
 

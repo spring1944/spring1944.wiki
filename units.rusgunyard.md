@@ -1,4 +1,4 @@
-# ![rusgunyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusgunyard.png) Towed Gun Yard
+# [[/unitpics/rusgunyard.png]] Towed Gun Yard
 
 ## Introduction
 
@@ -34,21 +34,21 @@ great option to setup a defense line.
 
 This unit can be converted in the following ones:
 
-![russpyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusgunyard.png) [Self-Propelled Gun Yard](units.russpyard)
+[[/unitpics/rusgunyard.png]] [Self-Propelled Gun Yard](units.russpyard)
 
-![russpyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusgunyard.png) [Tank Destroyer Yard](units.russpyard1)
+[[/unitpics/rusgunyard.png]] [Tank Destroyer Yard](units.russpyard1)
 
-![rusgunyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusgunyard.png) [Long Range Artillery Yard](units.rusgunyard2)
+[[/unitpics/rusgunyard.png]] [Long Range Artillery Yard](units.rusgunyard2)
 
 ## Build options
 
 This unit can build the following items:
 
-![ruszis5-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis5.png) [ZiS-5](units.ruszis5)
+[[/unitpics/ruszis5.png]] [ZiS-5](units.ruszis5)
 
-![ruszis2_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis2_truck.png) [Towed 57mm ZiS-2](units.ruszis2_truck)
+[[/unitpics/ruszis2_truck.png]] [Towed 57mm ZiS-2](units.ruszis2_truck)
 
-![ruszis3_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis3_truck.png) [Towed 76mm ZiS-3](units.ruszis3_truck)
+[[/unitpics/ruszis3_truck.png]] [Towed 76mm ZiS-3](units.ruszis3_truck)
 
-![rus61k_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rus61k_truck.png) [Towed 37mm 61-K](units.rus61k_truck)
+[[/unitpics/rus61k_truck.png]] [Towed 37mm 61-K](units.rus61k_truck)
 

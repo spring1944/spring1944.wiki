@@ -1,4 +1,4 @@
-# ![swelcvp-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swelcvp.png) Landing Craft, Vehicle, Personnel
+# [[/unitpics/swelcvp.png]] Landing Craft, Vehicle, Personnel
 
 ## Introduction
 

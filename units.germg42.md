@@ -1,4 +1,4 @@
-# ![germg42-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germg42.png) MG42 Machinegun
+# [[/unitpics/germg42.png]] MG42 Machinegun
 
 ## Introduction
 
@@ -89,5 +89,5 @@ On the other hand, this unit is not able to damage structures or vehicles
 
 This unit can be converted in the following ones:
 
-![germg42_sandbag-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersandbagmg.png) [Deployed MG42 Heavy Machinegun](units.germg42_sandbag)
+[[/unitpics/gersandbagmg.png]] [Deployed MG42 Heavy Machinegun](units.germg42_sandbag)
 

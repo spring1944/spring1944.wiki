@@ -1,4 +1,4 @@
-# ![uspt103_turret_20mm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uspt103_turret_20mm.png) Oerlikon 20mm Turret
+# [[/unitpics/uspt103_turret_20mm.png]] Oerlikon 20mm Turret
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![ussc_turret_76mm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ussc_turret_76mm.png) 3in Mk 50 Turret
+# [[/unitpics/ussc_turret_76mm.png]] 3in Mk 50 Turret
 
 ## Introduction
 

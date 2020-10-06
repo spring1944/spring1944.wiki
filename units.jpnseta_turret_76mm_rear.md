@@ -1,4 +1,4 @@
-# ![jpnseta_turret_76mm_rear-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnseta_turret_76mm_rear.png) Seta 76mm Turret
+# [[/unitpics/jpnseta_turret_76mm_rear.png]] Seta 76mm Turret
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![rust3485-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust3485.png) T-34-85
+# [[/unitpics/rust3485.png]] T-34-85
 
 ## Introduction
 

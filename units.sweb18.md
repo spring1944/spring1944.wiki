@@ -1,4 +1,4 @@
-# ![sweb18-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweb18.png) SAAB T 18
+# [[/unitpics/sweb18.png]] SAAB T 18
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![ita_sortie_interceptor-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamc202.png) Interceptor Sortie
+# [[/unitpics/itamc202.png]] Interceptor Sortie
 
 ![Cost][1] Cost: 3800
 

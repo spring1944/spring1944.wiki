@@ -1,4 +1,4 @@
-# ![rus_platoon_landing-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rus_platoon_landing.png) 
+# [[/unitpics/rus_platoon_landing.png]] 
 
 ![Cost][1] Cost: 2100
 

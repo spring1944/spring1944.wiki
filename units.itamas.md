@@ -1,4 +1,4 @@
-# ![itamas-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamas.png) MAS 500 type
+# [[/unitpics/itamas.png]] MAS 500 type
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![itatrucksupplies-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itatrucksupplies.png) Unloaded Truck Supplies
+# [[/unitpics/itatrucksupplies.png]] Unloaded Truck Supplies
 
 ## Introduction
 
@@ -31,5 +31,5 @@ Supply spots are always very frafile, so althought they are cheap units, try to 
 
 This unit can be converted in the following ones:
 
-![itafiat626-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itafiat626.png) [Fiat 626](units.itafiat626)
+[[/unitpics/itafiat626.png]] [Fiat 626](units.itafiat626)
 

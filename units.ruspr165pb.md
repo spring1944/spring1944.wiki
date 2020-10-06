@@ -1,4 +1,4 @@
-# ![ruspr165pb-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruspr165pb.png) Pr.165 PB Floating Battery
+# [[/unitpics/ruspr165pb.png]] Pr.165 PB Floating Battery
 
 ## Introduction
 

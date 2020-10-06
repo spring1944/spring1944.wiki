@@ -1,4 +1,4 @@
-# ![hunhetzer-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunhetzer.png) Sd.Kfz. 138/2 JagdPanzer 38 Hetzer
+# [[/unitpics/hunhetzer.png]] Sd.Kfz. 138/2 JagdPanzer 38 Hetzer
 
 ## Introduction
 

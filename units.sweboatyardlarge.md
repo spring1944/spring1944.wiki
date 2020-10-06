@@ -1,4 +1,4 @@
-# ![sweboatyardlarge-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweboatyard.png) Large Boat Yard
+# [[/unitpics/sweboatyard.png]] Large Boat Yard
 
 ## Introduction
 
@@ -33,15 +33,15 @@ producing larger ships, with an upgraded armour and weaponry.
 
 This unit can build the following items:
 
-![sweassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweassaultboat.png) [Rubber Dingy](units.sweassaultboat)
+[[/unitpics/sweassaultboat.png]] [Rubber Dingy](units.sweassaultboat)
 
-![swepontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepontoonraft.png) [Pontoon Raft](units.swepontoonraft)
+[[/unitpics/swepontoonraft.png]] [Pontoon Raft](units.swepontoonraft)
 
-![swelcvp-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swelcvp.png) [Landing Craft, Vehicle, Personnel](units.swelcvp)
+[[/unitpics/swelcvp.png]] [Landing Craft, Vehicle, Personnel](units.swelcvp)
 
-![swet21-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swet21.png) [T-21 torpedo boat](units.swet21)
+[[/unitpics/swet21.png]] [T-21 torpedo boat](units.swet21)
 
-![swevedettbat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevedettbat.png) [Vedettbat](units.swevedettbat)
+[[/unitpics/swevedettbat.png]] [Vedettbat](units.swevedettbat)
 
-![swearholma-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swearholma.png) [Arholma class](units.swearholma)
+[[/unitpics/swearholma.png]] [Arholma class](units.swearholma)
 

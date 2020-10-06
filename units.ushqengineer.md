@@ -1,4 +1,4 @@
-# ![ushqengineer-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ushqengineer.png) Field Engineer
+# [[/unitpics/ushqengineer.png]] Field Engineer
 
 ## Introduction
 
@@ -57,23 +57,23 @@ from the first line.
 
 This unit can build the following items:
 
-![usbarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usbarracks.png) [Barracks](units.usbarracks)
+[[/unitpics/usbarracks.png]] [Barracks](units.usbarracks)
 
-![usvehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usvehicleyard.png) [Light Vehicle Yard](units.usvehicleyard)
+[[/unitpics/usvehicleyard.png]] [Light Vehicle Yard](units.usvehicleyard)
 
-![usgunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgunyard.png) [Towed Gun Yard](units.usgunyard)
+[[/unitpics/usgunyard.png]] [Towed Gun Yard](units.usgunyard)
 
-![usradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usradar.png) [AN/TPS-3 (SCR-602-T8) Light Aircraft Detector](units.usradar)
+[[/unitpics/usradar.png]] [AN/TPS-3 (SCR-602-T8) Light Aircraft Detector](units.usradar)
 
-![usstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usstorage.png) [Storage Shed](units.usstorage)
+[[/unitpics/usstorage.png]] [Storage Shed](units.usstorage)
 
-![usatminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usatminesign.png) [AT Minefield](units.usatminesign)
+[[/unitpics/usatminesign.png]] [AT Minefield](units.usatminesign)
 
-![usapminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usapminesign.png) [AP Minefield](units.usapminesign)
+[[/unitpics/usapminesign.png]] [AP Minefield](units.usapminesign)
 
-![ustankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ustankobstacle.png) [Tank Obstacle](units.ustankobstacle)
+[[/unitpics/ustankobstacle.png]] [Tank Obstacle](units.ustankobstacle)
 
-![usassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usassaultboat.png) [Rubber Dingy](units.usassaultboat)
+[[/unitpics/usassaultboat.png]] [Rubber Dingy](units.usassaultboat)
 
-![uspontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uspontoonraft.png) [Pontoon Raft](units.uspontoonraft)
+[[/unitpics/uspontoonraft.png]] [Pontoon Raft](units.uspontoonraft)
 

@@ -1,4 +1,4 @@
-# ![russupplydepot-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russupplydepot.png) Large Supply Depot
+# [[/unitpics/russupplydepot.png]] Large Supply Depot
 
 ## Introduction
 
@@ -35,7 +35,7 @@ safely resupply your first combat line.
 
 This unit can build the following items:
 
-![ruszis5-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis5.png) [ZiS-5](units.ruszis5)
+[[/unitpics/ruszis5.png]] [ZiS-5](units.ruszis5)
 
-![rusm5halftrack-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusm5halftrack.png) [M5A1 Halftrack](units.rusm5halftrack)
+[[/unitpics/rusm5halftrack.png]] [M5A1 Halftrack](units.rusm5halftrack)
 

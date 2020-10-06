@@ -1,4 +1,4 @@
-# ![gbrhq-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrhq.png) British Army HQ
+# [[/unitpics/gbrhq.png]] British Army HQ
 
 ## Introduction
 
@@ -33,9 +33,9 @@ forces.
 
 This unit can build the following items:
 
-![gbr_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrauster.png) [Recon Sortie](units.gbr_sortie_recon)
+[[/unitpics/gbrauster.png]] [Recon Sortie](units.gbr_sortie_recon)
 
-![gbrhqengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrhqengineer.png) [Sapper](units.gbrhqengineer)
+[[/unitpics/gbrhqengineer.png]] [Sapper](units.gbrhqengineer)
 
-![gbr_platoon_hq-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrrifle.png) [HQ Combat Squad](units.gbr_platoon_hq)
+[[/unitpics/gbrrifle.png]] [HQ Combat Squad](units.gbr_platoon_hq)
 

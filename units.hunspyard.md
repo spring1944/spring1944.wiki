@@ -1,4 +1,4 @@
-# ![hunspyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hungunyard.png) Self-Propelled Gun Yard
+# [[/unitpics/hungunyard.png]] Self-Propelled Gun Yard
 
 ## Introduction
 
@@ -35,19 +35,19 @@ get closer to the enemy base to maximize the accuracy.
 
 This unit can build the following items:
 
-![hunbergehetzer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunbergehetzer.png) [Berge Hetzer](units.hunbergehetzer)
+[[/unitpics/hunbergehetzer.png]] [Berge Hetzer](units.hunbergehetzer)
 
-![hun38mbotond-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun38mbotond.png) [38M Botond](units.hun38mbotond)
+[[/unitpics/hun38mbotond.png]] [38M Botond](units.hun38mbotond)
 
-![hunpak40_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpak40_truck.png) [Towed 7.5cm PaK 40](units.hunpak40_truck)
+[[/unitpics/hunpak40_truck.png]] [Towed 7.5cm PaK 40](units.hunpak40_truck)
 
-![hunlefh18_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunlefh18_truck.png) [Towed 10.5cm LeFH 18M](units.hunlefh18_truck)
+[[/unitpics/hunlefh18_truck.png]] [Towed 10.5cm LeFH 18M](units.hunlefh18_truck)
 
-![hun36mbofors_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun36mbofors_truck.png) [Towed 36M Bofors](units.hun36mbofors_truck)
+[[/unitpics/hun36mbofors_truck.png]] [Towed 36M Bofors](units.hun36mbofors_truck)
 
-![hun44mbuzoganyveto_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun44mbuzoganyveto_truck.png) [Kfz.69 with 44M Buzogányvető](units.hun44mbuzoganyveto_truck)
+[[/unitpics/hun44mbuzoganyveto_truck.png]] [Kfz.69 with 44M Buzogányvető](units.hun44mbuzoganyveto_truck)
 
-![hun40mnimrod-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun40mnimrod.png) [40.M Nimrod](units.hun40mnimrod)
+[[/unitpics/hun40mnimrod.png]] [40.M Nimrod](units.hun40mnimrod)
 
-![hun43mzrynyiii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun43mzrynyiii.png) [43.M Zrynyi II](units.hun43mzrynyiii)
+[[/unitpics/hun43mzrynyiii.png]] [43.M Zrynyi II](units.hun43mzrynyiii)
 

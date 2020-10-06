@@ -1,4 +1,4 @@
-# ![jpn_platoon_mortar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnmortar.png) Mortar Team
+# [[/unitpics/jpnmortar.png]] Mortar Team
 
 ![Cost][1] Cost: 2080
 

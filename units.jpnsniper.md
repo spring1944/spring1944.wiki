@@ -1,4 +1,4 @@
-# ![jpnsniper-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnsniper.png) Arisaka 99 Sniper
+# [[/unitpics/jpnsniper.png]] Arisaka 99 Sniper
 
 ## Introduction
 

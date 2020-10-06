@@ -1,4 +1,4 @@
-# ![gbrpontoontruck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrpontoontruck.png) Bedford QL Pontoon Carrier
+# [[/unitpics/gbrpontoontruck.png]] Bedford QL Pontoon Carrier
 
 ## Introduction
 
@@ -76,5 +76,5 @@ be engaged by almost every weapon of the game, becoming a very good target.
 
 This unit can be converted in the following ones:
 
-![gbrboatyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrboatyard.png) [Boat Yard](units.gbrboatyard)
+[[/unitpics/gbrboatyard.png]] [Boat Yard](units.gbrboatyard)
 

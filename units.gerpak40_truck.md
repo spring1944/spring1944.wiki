@@ -1,4 +1,4 @@
-# ![gerpak40_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpak40_truck.png) Towed 7.5cm PaK 40
+# [[/unitpics/gerpak40_truck.png]] Towed 7.5cm PaK 40
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-![gerpak40_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpak40_stationary.png) [Deployed 7.5cm PaK 40](units.gerpak40_stationary)
+[[/unitpics/gerpak40_stationary.png]] [Deployed 7.5cm PaK 40](units.gerpak40_stationary)
 

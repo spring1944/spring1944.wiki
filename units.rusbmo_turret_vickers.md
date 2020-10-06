@@ -1,4 +1,4 @@
-# ![rusbmo_turret_vickers-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusbmo_turret_vickers.png) BMO Vickers .50cal Turret
+# [[/unitpics/rusbmo_turret_vickers.png]] BMO Vickers .50cal Turret
 
 ## Introduction
 

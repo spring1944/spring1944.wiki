@@ -1,4 +1,4 @@
-# ![swekpistm3739-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swekpistm3739.png) 9mm Kulsprutepistol m/37-39
+# [[/unitpics/swekpistm3739.png]] 9mm Kulsprutepistol m/37-39
 
 ## Introduction
 

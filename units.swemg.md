@@ -1,4 +1,4 @@
-# ![swemg-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swemg.png) Kulsprutegevär m/36 Heavy Machinegun
+# [[/unitpics/swemg.png]] Kulsprutegevär m/36 Heavy Machinegun
 
 ## Introduction
 
@@ -59,5 +59,5 @@ On the other hand, this unit is not able to damage structures or vehicles
 
 This unit can be converted in the following ones:
 
-![swemg_sandbag-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swesandbagmg.png) [Deployed Kulsprutegevär m/36 Heavy Machinegun](units.swemg_sandbag)
+[[/unitpics/swesandbagmg.png]] [Deployed Kulsprutegevär m/36 Heavy Machinegun](units.swemg_sandbag)
 

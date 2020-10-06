@@ -1,4 +1,4 @@
-# ![rustrucksupplies-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rustrucksupplies.png) Unloaded Truck Supplies
+# [[/unitpics/rustrucksupplies.png]] Unloaded Truck Supplies
 
 ## Introduction
 
@@ -31,5 +31,5 @@ Supply spots are always very frafile, so althought they are cheap units, try to 
 
 This unit can be converted in the following ones:
 
-![ruszis5-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis5.png) [ZiS-5](units.ruszis5)
+[[/unitpics/ruszis5.png]] [ZiS-5](units.ruszis5)
 

@@ -1,4 +1,4 @@
-# ![uslcvp-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uslcvp.png) Landing Craft, Vehicle, Personnel
+# [[/unitpics/uslcvp.png]] Landing Craft, Vehicle, Personnel
 
 ## Introduction
 

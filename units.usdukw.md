@@ -1,4 +1,4 @@
-# ![usdukw-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usdukw.png) DUKW
+# [[/unitpics/usdukw.png]] DUKW
 
 ## Introduction
 
@@ -76,5 +76,5 @@ resupply ammo. To resupply units, this truck should be deployed.
 
 This unit can be converted in the following ones:
 
-![usdukwsupplies-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usdukwsupplies.png) [Unloaded Truck Supplies](units.usdukwsupplies)
+[[/unitpics/usdukwsupplies.png]] [Unloaded Truck Supplies](units.usdukwsupplies)
 

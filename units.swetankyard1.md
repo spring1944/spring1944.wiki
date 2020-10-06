@@ -1,4 +1,4 @@
-# ![swetankyard1-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swetankyard.png) Advanced Tank Yard
+# [[/unitpics/swetankyard.png]] Advanced Tank Yard
 
 ## Introduction
 
@@ -36,15 +36,15 @@ back heavy tanks.
 
 This unit can be converted in the following ones:
 
-![swevolvotvc_swetankyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevolvotvc.png) [Volvo TVC m/42](units.swevolvotvc_swetankyard1)
+[[/unitpics/swevolvotvc.png]] [Volvo TVC m/42](units.swevolvotvc_swetankyard1)
 
 ## Build options
 
 This unit can build the following items:
 
-![swevolvotvc-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevolvotvc.png) [Volvo TVC m/42](units.swevolvotvc)
+[[/unitpics/swevolvotvc.png]] [Volvo TVC m/42](units.swevolvotvc)
 
-![swestrvm40sii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swestrvm40sii.png) [Stridsvagn m/40K](units.swestrvm40sii)
+[[/unitpics/swestrvm40sii.png]] [Stridsvagn m/40K](units.swestrvm40sii)
 
-![swestrvm42-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swestrvm42.png) [Stridsvagn m/42](units.swestrvm42)
+[[/unitpics/swestrvm42.png]] [Stridsvagn m/42](units.swestrvm42)
 

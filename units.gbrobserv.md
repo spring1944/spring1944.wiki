@@ -1,4 +1,4 @@
-# ![gbrobserv-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrobserv.png) Scout
+# [[/unitpics/gbrobserv.png]] Scout
 
 ## Introduction
 

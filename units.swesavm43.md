@@ -1,4 +1,4 @@
-# ![swesavm43-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swesavm43.png) SAV m/43
+# [[/unitpics/swesavm43.png]] SAV m/43
 
 ## Introduction
 

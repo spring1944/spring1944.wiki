@@ -1,4 +1,4 @@
-# ![hun_platoon_mortar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunmortar.png) 8 cm 36/39M aknavető Mortar team
+# [[/unitpics/hunmortar.png]] 8 cm 36/39M aknavető Mortar team
 
 ![Cost][1] Cost: 2110
 

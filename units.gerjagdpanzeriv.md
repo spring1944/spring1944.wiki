@@ -1,4 +1,4 @@
-# ![gerjagdpanzeriv-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerjagdpanzeriv.png) SdKfz 162 JagdPanzer IV/70(V)
+# [[/unitpics/gerjagdpanzeriv.png]] SdKfz 162 JagdPanzer IV/70(V)
 
 ## Introduction
 

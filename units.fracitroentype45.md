@@ -1,4 +1,4 @@
-# ![fracitroentype45-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fracitroentype45.png) Citroen Type 45
+# [[/unitpics/fracitroentype45.png]] Citroen Type 45
 
 ## Introduction
 
@@ -74,5 +74,5 @@ Vehicles are in general faster and stronger than infantry, becoming by themselve
 
 This unit can be converted in the following ones:
 
-![fratrucksupplies-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fratrucksupplies.png) [Unloaded Truck Supplies](units.fratrucksupplies)
+[[/unitpics/fratrucksupplies.png]] [Unloaded Truck Supplies](units.fratrucksupplies)
 

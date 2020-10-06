@@ -1,4 +1,4 @@
-# ![ita_platoon_bersaglieri-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabersaglieri.png) Bersaglieri Combat Platoon
+# [[/unitpics/itabersaglieri.png]] Bersaglieri Combat Platoon
 
 ![Cost][1] Cost: 1900
 

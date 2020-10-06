@@ -1,4 +1,4 @@
-# ![jpntype98_20mm_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype98_20mm_truck.png) Towed Type 98 20mm Gun
+# [[/unitpics/jpntype98_20mm_truck.png]] Towed Type 98 20mm Gun
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-![jpntype98_20mm_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype98_20mm_stationary.png) [Deployed Type 98 20mm Gun](units.jpntype98_20mm_stationary)
+[[/unitpics/jpntype98_20mm_stationary.png]] [Deployed Type 98 20mm Gun](units.jpntype98_20mm_stationary)
 

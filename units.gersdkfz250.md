@@ -1,4 +1,4 @@
-# ![gersdkfz250-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersdkfz250.png) Sd.Kfz. 250/9
+# [[/unitpics/gersdkfz250.png]] Sd.Kfz. 250/9
 
 ## Introduction
 

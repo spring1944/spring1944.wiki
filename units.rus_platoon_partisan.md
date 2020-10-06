@@ -1,4 +1,4 @@
-# ![rus_platoon_partisan-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusrifle.png) Partisan Contingent
+# [[/unitpics/rusrifle.png]] Partisan Contingent
 
 ![Cost][1] Cost: 1050
 

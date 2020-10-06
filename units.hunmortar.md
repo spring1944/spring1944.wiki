@@ -1,4 +1,4 @@
-# ![hunmortar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunmortar.png) 8 cm 36/39M aknavető
+# [[/unitpics/hunmortar.png]] 8 cm 36/39M aknavető
 
 ## Introduction
 

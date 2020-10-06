@@ -1,4 +1,4 @@
-# ![jpnkurogane-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnkurogane.png) Type 95 Kurogane
+# [[/unitpics/jpnkurogane.png]] Type 95 Kurogane
 
 ## Introduction
 

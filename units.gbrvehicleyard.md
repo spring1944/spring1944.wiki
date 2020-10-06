@@ -1,4 +1,4 @@
-# ![gbrvehicleyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrvehicleyard.png) Light Vehicle Yard
+# [[/unitpics/gbrvehicleyard.png]] Light Vehicle Yard
 
 ## Introduction
 
@@ -36,25 +36,25 @@ infantry scort.
 
 This unit can be converted in the following ones:
 
-![gbrvehicleyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrvehicleyard.png) [Light Vehicle & Armour Yard](units.gbrvehicleyard1)
+[[/unitpics/gbrvehicleyard.png]] [Light Vehicle & Armour Yard](units.gbrvehicleyard1)
 
 ## Build options
 
 This unit can build the following items:
 
-![gbrmatadorengvehicle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrmatadorengvehicle.png) [AEC Matador w/Coles Crane](units.gbrmatadorengvehicle)
+[[/unitpics/gbrmatadorengvehicle.png]] [AEC Matador w/Coles Crane](units.gbrmatadorengvehicle)
 
-![gbrbedfordtruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbedfordtruck.png) [Bedford QL](units.gbrbedfordtruck)
+[[/unitpics/gbrbedfordtruck.png]] [Bedford QL](units.gbrbedfordtruck)
 
-![gbrm5halftrack-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrm5halftrack.png) [M5A1 Halftrack](units.gbrm5halftrack)
+[[/unitpics/gbrm5halftrack.png]] [M5A1 Halftrack](units.gbrm5halftrack)
 
-![gbrstaghound-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrstaghound.png) [T17E2 Staghound AA](units.gbrstaghound)
+[[/unitpics/gbrstaghound.png]] [T17E2 Staghound AA](units.gbrstaghound)
 
-![gbrdaimler-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrdaimler.png) [Daimler Armoured Car Mk.II](units.gbrdaimler)
+[[/unitpics/gbrdaimler.png]] [Daimler Armoured Car Mk.II](units.gbrdaimler)
 
-![gbrkangaroo-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrkangaroo.png) [Ram Kangaroo](units.gbrkangaroo)
+[[/unitpics/gbrkangaroo.png]] [Ram Kangaroo](units.gbrkangaroo)
 
-![gbrwasp-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrwasp.png) [Wasp Mk.II](units.gbrwasp)
+[[/unitpics/gbrwasp.png]] [Wasp Mk.II](units.gbrwasp)
 
-![gbrjeep-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrjeep.png) [Jeep](units.gbrjeep)
+[[/unitpics/gbrjeep.png]] [Jeep](units.gbrjeep)
 

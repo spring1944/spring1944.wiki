@@ -1,4 +1,4 @@
-# ![usm1bofors_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm1bofors_truck.png) Towed 40mm M1 Bofors
+# [[/unitpics/usm1bofors_truck.png]] Towed 40mm M1 Bofors
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-![usm1bofors_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm1bofors_stationary.png) [Deployed 40mm M1 Bofors](units.usm1bofors_stationary)
+[[/unitpics/usm1bofors_stationary.png]] [Deployed 40mm M1 Bofors](units.usm1bofors_stationary)
 

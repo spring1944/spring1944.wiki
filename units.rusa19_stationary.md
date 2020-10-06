@@ -1,4 +1,4 @@
-# ![rusa19_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusa19_stationary.png) Deployed 122mm A-19
+# [[/unitpics/rusa19_stationary.png]] Deployed 122mm A-19
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-![rusa19_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusa19_truck.png) [Towed 122mm A-19](units.rusa19_truck)
+[[/unitpics/rusa19_truck.png]] [Towed 122mm A-19](units.rusa19_truck)
 

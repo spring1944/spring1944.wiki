@@ -1,4 +1,4 @@
-# ![usm8gun-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm8gun.png) 75mm M8
+# [[/unitpics/usm8gun.png]] 75mm M8
 
 ## Introduction
 

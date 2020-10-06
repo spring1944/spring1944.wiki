@@ -1,4 +1,4 @@
-# ![usp47thunderbolt-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usp47thunderbolt.png) P47D Thunderbolt
+# [[/unitpics/usp47thunderbolt.png]] P47D Thunderbolt
 
 ## Introduction
 

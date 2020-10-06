@@ -1,4 +1,4 @@
-# ![ruspshack-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruspshack.png) Barracks
+# [[/unitpics/ruspshack.png]] Barracks
 
 ## Introduction
 
@@ -34,5 +34,5 @@ without infantry support.
 
 This unit can build the following items:
 
-![rus_platoon_partisan-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusrifle.png) [Partisan Contingent](units.rus_platoon_partisan)
+[[/unitpics/rusrifle.png]] [Partisan Contingent](units.rus_platoon_partisan)
 

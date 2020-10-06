@@ -1,4 +1,4 @@
-# ![swetgbilm42-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swetgbilm42.png) Terrängbil m/42 KP
+# [[/unitpics/swetgbilm42.png]] Terrängbil m/42 KP
 
 ## Introduction
 

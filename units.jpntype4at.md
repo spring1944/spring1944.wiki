@@ -1,4 +1,4 @@
-# ![jpntype4at-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype4at.png) Type 4 AT Rocket Launcher
+# [[/unitpics/jpntype4at.png]] Type 4 AT Rocket Launcher
 
 ## Introduction
 

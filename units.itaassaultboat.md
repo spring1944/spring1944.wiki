@@ -1,4 +1,4 @@
-# ![itaassaultboat-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaassaultboat.png) Rubber Dingy
+# [[/unitpics/itaassaultboat.png]] Rubber Dingy
 
 ## Introduction
 

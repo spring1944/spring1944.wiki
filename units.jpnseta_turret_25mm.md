@@ -1,4 +1,4 @@
-# ![jpnseta_turret_25mm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnseta_turret_25mm.png) Seta 25mm Turret
+# [[/unitpics/jpnseta_turret_25mm.png]] Seta 25mm Turret
 
 ## Introduction
 

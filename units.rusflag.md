@@ -1,2 +1,2 @@
-# ![rusflag-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusflag.png) rusFlag
+# [[/unitpics/rusflag.png]] rusFlag
 

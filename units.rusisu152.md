@@ -1,4 +1,4 @@
-# ![rusisu152-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusisu152.png) ISU-152
+# [[/unitpics/rusisu152.png]] ISU-152
 
 ## Introduction
 

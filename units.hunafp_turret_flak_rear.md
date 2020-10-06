@@ -1,4 +1,4 @@
-# ![hunafp_turret_flak_rear-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunafp_turret_flak_rear.png) Flakvierling 20mm Turret
+# [[/unitpics/hunafp_turret_flak_rear.png]] Flakvierling 20mm Turret
 
 ## Introduction
 

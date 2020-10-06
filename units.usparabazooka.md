@@ -1,4 +1,4 @@
-# ![usparabazooka-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usparabazooka.png) M9A1 Bazooka
+# [[/unitpics/usparabazooka.png]] M9A1 Bazooka
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![rusis2-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusis2.png) IS-2 M1944
+# [[/unitpics/rusis2.png]] IS-2 M1944
 
 ## Introduction
 

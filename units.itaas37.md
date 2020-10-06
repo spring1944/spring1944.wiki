@@ -1,4 +1,4 @@
-# ![itaas37-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaas37.png) Carro Protetto A.S. 37
+# [[/unitpics/itaas37.png]] Carro Protetto A.S. 37
 
 ## Introduction
 

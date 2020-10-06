@@ -1,4 +1,4 @@
-# ![swe_sortie_recon-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swes14b.png) Recon Sortie
+# [[/unitpics/swes14b.png]] Recon Sortie
 
 ![Cost][1] Cost: 1000
 

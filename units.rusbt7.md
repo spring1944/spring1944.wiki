@@ -1,4 +1,4 @@
-# ![rusbt7-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusbt7.png) BT-7
+# [[/unitpics/rusbt7.png]] BT-7
 
 ## Introduction
 
@@ -165,5 +165,5 @@ run strategy.
 
 This unit can be converted in the following ones:
 
-![rusbt7_wheeled-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusbt7_wheeled.png) [BT-7 (on wheels)](units.rusbt7_wheeled)
+[[/unitpics/rusbt7_wheeled.png]] [BT-7 (on wheels)](units.rusbt7_wheeled)
 

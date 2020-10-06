@@ -1,4 +1,4 @@
-# ![rusa19_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusa19_truck.png) Towed 122mm A-19
+# [[/unitpics/rusa19_truck.png]] Towed 122mm A-19
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-![rusa19_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusa19_stationary.png) [Deployed 122mm A-19](units.rusa19_stationary)
+[[/unitpics/rusa19_stationary.png]] [Deployed 122mm A-19](units.rusa19_stationary)
 

@@ -1,4 +1,4 @@
-# ![swej21a-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swej21a.png) SAAB J 21A
+# [[/unitpics/swej21a.png]] SAAB J 21A
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![gbrlca-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrlca.png) Landing Craft, Assault
+# [[/unitpics/gbrlca.png]] Landing Craft, Assault
 
 ## Introduction
 

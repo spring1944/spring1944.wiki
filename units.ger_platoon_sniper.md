@@ -1,4 +1,4 @@
-# ![ger_platoon_sniper-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersniper.png) Sniper Team
+# [[/unitpics/gersniper.png]] Sniper Team
 
 ![Cost][1] Cost: 1110
 

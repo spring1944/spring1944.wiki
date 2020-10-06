@@ -1,4 +1,4 @@
-# ![itaautocannone75-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaautocannone75.png) Autocannone da 75/27
+# [[/unitpics/itaautocannone75.png]] Autocannone da 75/27
 
 ## Introduction
 

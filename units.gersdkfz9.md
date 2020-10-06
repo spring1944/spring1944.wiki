@@ -1,4 +1,4 @@
-# ![gersdkfz9-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersdkfz9.png) Sd.Kfz. 9
+# [[/unitpics/gersdkfz9.png]] Sd.Kfz. 9
 
 ## Introduction
 
@@ -77,23 +77,23 @@ significantly expensive and vulnerable, keep it safe!
 
 This unit can build the following items:
 
-![gerbarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerbarracks.png) [Barracks](units.gerbarracks)
+[[/unitpics/gerbarracks.png]] [Barracks](units.gerbarracks)
 
-![gergunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gergunyard.png) [Towed Gun Yard](units.gergunyard)
+[[/unitpics/gergunyard.png]] [Towed Gun Yard](units.gergunyard)
 
-![gervehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gervehicleyard.png) [Light Vehicle Yard](units.gervehicleyard)
+[[/unitpics/gervehicleyard.png]] [Light Vehicle Yard](units.gervehicleyard)
 
-![gerradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerradar.png) [Freya Air Control Station](units.gerradar)
+[[/unitpics/gerradar.png]] [Freya Air Control Station](units.gerradar)
 
-![gertankyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gertankyard.png) [Tank Yard](units.gertankyard)
+[[/unitpics/gertankyard.png]] [Tank Yard](units.gertankyard)
 
-![gerstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerstorage.png) [Storage Shed](units.gerstorage)
+[[/unitpics/gerstorage.png]] [Storage Shed](units.gerstorage)
 
-![gersupplydepot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersupplydepot.png) [Large Supply Depot](units.gersupplydepot)
+[[/unitpics/gersupplydepot.png]] [Large Supply Depot](units.gersupplydepot)
 
-![gerbarracksbunker-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerbarracksbunker.png) [Barracks](units.gerbarracksbunker)
+[[/unitpics/gerbarracksbunker.png]] [Barracks](units.gerbarracksbunker)
 
-![gerstoragebunker-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerstoragebunker.png) [Hardened Storage Shed](units.gerstoragebunker)
+[[/unitpics/gerstoragebunker.png]] [Hardened Storage Shed](units.gerstoragebunker)
 
-![gertankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gertankobstacle.png) [Tank Obstacle](units.gertankobstacle)
+[[/unitpics/gertankobstacle.png]] [Tank Obstacle](units.gertankobstacle)
 

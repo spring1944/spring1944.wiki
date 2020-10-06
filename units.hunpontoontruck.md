@@ -1,4 +1,4 @@
-# ![hunpontoontruck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpontoontruck.png) 38M Botond Pontoon Carrier
+# [[/unitpics/hunpontoontruck.png]] 38M Botond Pontoon Carrier
 
 ## Introduction
 
@@ -76,5 +76,5 @@ be engaged by almost every weapon of the game, becoming a very good target.
 
 This unit can be converted in the following ones:
 
-![hunboatyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunboatyard.png) [Boat Yard](units.hunboatyard)
+[[/unitpics/hunboatyard.png]] [Boat Yard](units.hunboatyard)
 

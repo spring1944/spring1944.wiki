@@ -1,4 +1,4 @@
-# ![itaml-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaml.png) Moto Lance
+# [[/unitpics/itaml.png]] Moto Lance
 
 ## Introduction
 

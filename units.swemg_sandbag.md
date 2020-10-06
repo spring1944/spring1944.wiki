@@ -1,4 +1,4 @@
-# ![swemg_sandbag-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swesandbagmg.png) Deployed Kulsprutegevär m/36 Heavy Machinegun
+# [[/unitpics/swesandbagmg.png]] Deployed Kulsprutegevär m/36 Heavy Machinegun
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-![swemg-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swemg.png) [Kulsprutegevär m/36 Heavy Machinegun](units.swemg)
+[[/unitpics/swemg.png]] [Kulsprutegevär m/36 Heavy Machinegun](units.swemg)
 

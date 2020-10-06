@@ -1,4 +1,4 @@
-# ![gbrvehicleyard1-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrvehicleyard.png) Light Vehicle & Armour Yard
+# [[/unitpics/gbrvehicleyard.png]] Light Vehicle & Armour Yard
 
 ## Introduction
 
@@ -35,21 +35,21 @@ light anti-tank bullet impacts.
 
 This unit can build the following items:
 
-![gbrmatadorengvehicle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrmatadorengvehicle.png) [AEC Matador w/Coles Crane](units.gbrmatadorengvehicle)
+[[/unitpics/gbrmatadorengvehicle.png]] [AEC Matador w/Coles Crane](units.gbrmatadorengvehicle)
 
-![gbrbedfordtruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbedfordtruck.png) [Bedford QL](units.gbrbedfordtruck)
+[[/unitpics/gbrbedfordtruck.png]] [Bedford QL](units.gbrbedfordtruck)
 
-![gbrm5halftrack-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrm5halftrack.png) [M5A1 Halftrack](units.gbrm5halftrack)
+[[/unitpics/gbrm5halftrack.png]] [M5A1 Halftrack](units.gbrm5halftrack)
 
-![gbrstaghound-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrstaghound.png) [T17E2 Staghound AA](units.gbrstaghound)
+[[/unitpics/gbrstaghound.png]] [T17E2 Staghound AA](units.gbrstaghound)
 
-![gbrdaimler-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrdaimler.png) [Daimler Armoured Car Mk.II](units.gbrdaimler)
+[[/unitpics/gbrdaimler.png]] [Daimler Armoured Car Mk.II](units.gbrdaimler)
 
-![gbrkangaroo-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrkangaroo.png) [Ram Kangaroo](units.gbrkangaroo)
+[[/unitpics/gbrkangaroo.png]] [Ram Kangaroo](units.gbrkangaroo)
 
-![gbrwasp-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrwasp.png) [Wasp Mk.II](units.gbrwasp)
+[[/unitpics/gbrwasp.png]] [Wasp Mk.II](units.gbrwasp)
 
-![gbraecmkii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbraecmkii.png) [AEC Armoured Car Mk.II](units.gbraecmkii)
+[[/unitpics/gbraecmkii.png]] [AEC Armoured Car Mk.II](units.gbraecmkii)
 
-![gbrjeep-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrjeep.png) [Jeep](units.gbrjeep)
+[[/unitpics/gbrjeep.png]] [Jeep](units.gbrjeep)
 

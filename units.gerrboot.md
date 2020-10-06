@@ -1,4 +1,4 @@
-# ![gerrboot-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerrboot.png) Raumboot
+# [[/unitpics/gerrboot.png]] Raumboot
 
 ## Introduction
 

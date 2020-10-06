@@ -1,4 +1,4 @@
-# ![rus61k_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rus61k_truck.png) Towed 37mm 61-K
+# [[/unitpics/rus61k_truck.png]] Towed 37mm 61-K
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-![rus61k_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rus61k_stationary.png) [Deployed 37mm 61-K](units.rus61k_stationary)
+[[/unitpics/rus61k_stationary.png]] [Deployed 37mm 61-K](units.rus61k_stationary)
 

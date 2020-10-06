@@ -1,4 +1,4 @@
-# ![jpntype3at-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype3at.png) Type 3 AT Grenade
+# [[/unitpics/jpntype3at.png]] Type 3 AT Grenade
 
 ## Introduction
 

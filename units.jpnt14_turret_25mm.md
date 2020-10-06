@@ -1,4 +1,4 @@
-# ![jpnt14_turret_25mm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnt14_turret_25mm.png) 25mm Turret
+# [[/unitpics/jpnt14_turret_25mm.png]] 25mm Turret
 
 ## Introduction
 

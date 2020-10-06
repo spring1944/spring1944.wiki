@@ -1,4 +1,4 @@
-# ![gerwespe-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerwespe.png) SdKfz 124 Wespe
+# [[/unitpics/gerwespe.png]] SdKfz 124 Wespe
 
 ## Introduction
 

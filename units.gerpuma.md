@@ -1,4 +1,4 @@
-# ![gerpuma-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpuma.png) Sd.Kfz. 234/2 Puma
+# [[/unitpics/gerpuma.png]] Sd.Kfz. 234/2 Puma
 
 ## Introduction
 

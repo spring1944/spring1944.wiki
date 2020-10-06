@@ -1,4 +1,4 @@
-# ![jpnhq-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhq.png) Imperial Japanese Army HQ
+# [[/unitpics/jpnhq.png]] Imperial Japanese Army HQ
 
 ## Introduction
 
@@ -33,9 +33,9 @@ forces.
 
 This unit can build the following items:
 
-![jpn_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnki76.png) [Recon Sortie](units.jpn_sortie_recon)
+[[/unitpics/jpnki76.png]] [Recon Sortie](units.jpn_sortie_recon)
 
-![jpnhqengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhqengineer.png) [Field](units.jpnhqengineer)
+[[/unitpics/jpnhqengineer.png]] [Field](units.jpnhqengineer)
 
-![jpn_platoon_hq-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnrifle.png) [Rifle Squad](units.jpn_platoon_hq)
+[[/unitpics/jpnrifle.png]] [Rifle Squad](units.jpn_platoon_hq)
 

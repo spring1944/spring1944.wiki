@@ -1,4 +1,4 @@
-# ![ruspontoontruck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruspontoontruck.png) ZiS-5 Pontoon Carrier
+# [[/unitpics/ruspontoontruck.png]] ZiS-5 Pontoon Carrier
 
 ## Introduction
 
@@ -76,5 +76,5 @@ be engaged by almost every weapon of the game, becoming a very good target.
 
 This unit can be converted in the following ones:
 
-![rusboatyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusboatyard.png) [Boat Yard](units.rusboatyard)
+[[/unitpics/rusboatyard.png]] [Boat Yard](units.rusboatyard)
 

@@ -1,4 +1,4 @@
-# ![hun44mbuzoganyveto_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun44mbuzoganyveto_stationary.png) Deployed 44M Buzogányvető
+# [[/unitpics/hun44mbuzoganyveto_stationary.png]] Deployed 44M Buzogányvető
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-![hun44mbuzoganyveto_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun44mbuzoganyveto_truck.png) [Kfz.69 with 44M Buzogányvető](units.hun44mbuzoganyveto_truck)
+[[/unitpics/hun44mbuzoganyveto_truck.png]] [Kfz.69 with 44M Buzogányvető](units.hun44mbuzoganyveto_truck)
 

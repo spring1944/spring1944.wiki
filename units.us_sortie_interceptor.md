@@ -1,4 +1,4 @@
-# ![us_sortie_interceptor-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usp51dmustang.png) Interceptor Sortie
+# [[/unitpics/usp51dmustang.png]] Interceptor Sortie
 
 ![Cost][1] Cost: 4325
 

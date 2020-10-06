@@ -1,4 +1,4 @@
-# ![rusvehicleyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusvehicleyard.png) Light Vehicle Yard
+# [[/unitpics/rusvehicleyard.png]] Light Vehicle Yard
 
 ## Introduction
 
@@ -36,25 +36,25 @@ infantry scort.
 
 This unit can be converted in the following ones:
 
-![rusvehicleyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusvehicleyard.png) [Light Vehicle & Armour Yard](units.rusvehicleyard1)
+[[/unitpics/rusvehicleyard.png]] [Light Vehicle & Armour Yard](units.rusvehicleyard1)
 
 ## Build options
 
 This unit can build the following items:
 
-![rusk31-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusk31.png) [K-31 Crane](units.rusk31)
+[[/unitpics/rusk31.png]] [K-31 Crane](units.rusk31)
 
-![ruszis5-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis5.png) [ZiS-5](units.ruszis5)
+[[/unitpics/ruszis5.png]] [ZiS-5](units.ruszis5)
 
-![rusba64-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusba64.png) [BA-64](units.rusba64)
+[[/unitpics/rusba64.png]] [BA-64](units.rusba64)
 
-![rusm5halftrack-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusm5halftrack.png) [M5A1 Halftrack](units.rusm5halftrack)
+[[/unitpics/rusm5halftrack.png]] [M5A1 Halftrack](units.rusm5halftrack)
 
-![rusgazaaa-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusgazaaa.png) [M4 GAZ-AAA](units.rusgazaaa)
+[[/unitpics/rusgazaaa.png]] [M4 GAZ-AAA](units.rusgazaaa)
 
-![rust60-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust60.png) [T-60/M41](units.rust60)
+[[/unitpics/rust60.png]] [T-60/M41](units.rust60)
 
-![russu76-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russu76.png) [SU-76](units.russu76)
+[[/unitpics/russu76.png]] [SU-76](units.russu76)
 
-![rusgaz67-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusgaz67.png) [GAZ-67](units.rusgaz67)
+[[/unitpics/rusgaz67.png]] [GAZ-67](units.rusgaz67)
 

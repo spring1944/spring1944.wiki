@@ -1,4 +1,4 @@
-# ![gbrtankyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrtankyard.png) Tank Yard
+# [[/unitpics/gbrtankyard.png]] Tank Yard
 
 ## Introduction
 
@@ -35,21 +35,21 @@ forces.
 
 This unit can be converted in the following ones:
 
-![gbrtankyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrtankyard.png) [Advanced Tank Yard](units.gbrtankyard1)
+[[/unitpics/gbrtankyard.png]] [Advanced Tank Yard](units.gbrtankyard1)
 
-![gbrtankyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrtankyard.png) [Heavy Tank Yard](units.gbrtankyard2)
+[[/unitpics/gbrtankyard.png]] [Heavy Tank Yard](units.gbrtankyard2)
 
 ## Build options
 
 This unit can build the following items:
 
-![gbrmatadorengvehicle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrmatadorengvehicle.png) [AEC Matador w/Coles Crane](units.gbrmatadorengvehicle)
+[[/unitpics/gbrmatadorengvehicle.png]] [AEC Matador w/Coles Crane](units.gbrmatadorengvehicle)
 
-![gbrkangaroo-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrkangaroo.png) [Ram Kangaroo](units.gbrkangaroo)
+[[/unitpics/gbrkangaroo.png]] [Ram Kangaroo](units.gbrkangaroo)
 
-![gbraecmkii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbraecmkii.png) [AEC Armoured Car Mk.II](units.gbraecmkii)
+[[/unitpics/gbraecmkii.png]] [AEC Armoured Car Mk.II](units.gbraecmkii)
 
-![gbrcromwell-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrcromwell.png) [A27M Cromwell Mk. IV](units.gbrcromwell)
+[[/unitpics/gbrcromwell.png]] [A27M Cromwell Mk. IV](units.gbrcromwell)
 
-![gbrcromwellmkvi-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrcromwellmkvi.png) [A27M Cromwell Mk. VI](units.gbrcromwellmkvi)
+[[/unitpics/gbrcromwellmkvi.png]] [A27M Cromwell Mk. VI](units.gbrcromwellmkvi)
 

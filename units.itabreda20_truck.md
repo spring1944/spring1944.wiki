@@ -1,4 +1,4 @@
-# ![itabreda20_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabreda20_truck.png) Towed Breda 20/65
+# [[/unitpics/itabreda20_truck.png]] Towed Breda 20/65
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-![itabreda20_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabreda20_stationary.png) [Deployed Breda 20/65](units.itabreda20_stationary)
+[[/unitpics/itabreda20_stationary.png]] [Deployed Breda 20/65](units.itabreda20_stationary)
 

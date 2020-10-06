@@ -1,4 +1,4 @@
-# ![gbrauster-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrauster.png) TC Auster AOP Mk V
+# [[/unitpics/gbrauster.png]] TC Auster AOP Mk V
 
 ## Introduction
 

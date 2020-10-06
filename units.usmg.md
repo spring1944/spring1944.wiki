@@ -1,4 +1,4 @@
-# ![usmg-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usmg.png) Browning M1919A4 Machinegun
+# [[/unitpics/usmg.png]] Browning M1919A4 Machinegun
 
 ## Introduction
 
@@ -89,5 +89,5 @@ On the other hand, this unit is not able to damage structures or vehicles
 
 This unit can be converted in the following ones:
 
-![usmg_sandbag-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ussandbagmg.png) [Browning M1919A4 Machinegun](units.usmg_sandbag)
+[[/unitpics/ussandbagmg.png]] [Browning M1919A4 Machinegun](units.usmg_sandbag)
 

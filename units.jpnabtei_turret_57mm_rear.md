@@ -1,4 +1,4 @@
-# ![jpnabtei_turret_57mm_rear-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnabtei_turret_57mm_rear.png) Ab-Tei 57mm Turret
+# [[/unitpics/jpnabtei_turret_57mm_rear.png]] Ab-Tei 57mm Turret
 
 ## Introduction
 

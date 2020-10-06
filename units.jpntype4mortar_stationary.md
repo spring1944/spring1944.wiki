@@ -1,4 +1,4 @@
-# ![jpntype4mortar_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype4mortar_stationary.png) Type 4 200mm Mortar
+# [[/unitpics/jpntype4mortar_stationary.png]] Type 4 200mm Mortar
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-![jpntype4mortar_mobile-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype4mortar_mobile.png) [Type 4 200mm Mortar](units.jpntype4mortar_mobile)
+[[/unitpics/jpntype4mortar_mobile.png]] [Type 4 200mm Mortar](units.jpntype4mortar_mobile)
 

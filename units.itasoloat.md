@@ -1,4 +1,4 @@
-# ![itasoloat-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itasoloat.png) Solothurn S-18/100
+# [[/unitpics/itasoloat.png]] Solothurn S-18/100
 
 ## Introduction
 

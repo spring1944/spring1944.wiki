@@ -1,4 +1,4 @@
-# ![jpnobserv-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnobserv.png) Scout
+# [[/unitpics/jpnobserv.png]] Scout
 
 ## Introduction
 

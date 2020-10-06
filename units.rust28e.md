@@ -1,4 +1,4 @@
-# ![rust28e-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust28e.png) T-28e
+# [[/unitpics/rust28e.png]] T-28e
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![swehaubitsm06_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swehaubitsm06_stationary.png) Deployed Haubits m/06
+# [[/unitpics/swehaubitsm06_stationary.png]] Deployed Haubits m/06
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-![swehaubitsm06_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swehaubitsm06_truck.png) [Towed Haubits m/06](units.swehaubitsm06_truck)
+[[/unitpics/swehaubitsm06_truck.png]] [Towed Haubits m/06](units.swehaubitsm06_truck)
 

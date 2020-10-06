@@ -1,4 +1,4 @@
-# ![gbrbofors_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbofors_stationary.png) Deployed Q.F. 40mm Bofors
+# [[/unitpics/gbrbofors_stationary.png]] Deployed Q.F. 40mm Bofors
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-![gbrbofors_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbofors_truck.png) [Towed Q.F. 40mm Bofors](units.gbrbofors_truck)
+[[/unitpics/gbrbofors_truck.png]] [Towed Q.F. 40mm Bofors](units.gbrbofors_truck)
 

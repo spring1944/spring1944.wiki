@@ -1,4 +1,4 @@
-# ![jpnki76-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnki76.png) Ki-76 Stella
+# [[/unitpics/jpnki76.png]] Ki-76 Stella
 
 ## Introduction
 

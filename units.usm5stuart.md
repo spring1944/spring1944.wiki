@@ -1,4 +1,4 @@
-# ![usm5stuart-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm5stuart.png) M5A1 Stuart
+# [[/unitpics/usm5stuart.png]] M5A1 Stuart
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![swepskottm45-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepskottm45.png) Pansarskott m/45
+# [[/unitpics/swepskottm45.png]] Pansarskott m/45
 
 ## Introduction
 

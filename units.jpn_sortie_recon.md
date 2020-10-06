@@ -1,4 +1,4 @@
-# ![jpn_sortie_recon-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnki76.png) Recon Sortie
+# [[/unitpics/jpnki76.png]] Recon Sortie
 
 ![Cost][1] Cost: 1000
 

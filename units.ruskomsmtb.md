@@ -1,4 +1,4 @@
-# ![ruskomsmtb-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruskomsmtb.png) Komsomolets (Pr. 123) Class
+# [[/unitpics/ruskomsmtb.png]] Komsomolets (Pr. 123) Class
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![itaspadovunque-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaspadovunque.png) Autocannone Breda da 20 mm A/A su Fiat-SPA Dovunque 35
+# [[/unitpics/itaspadovunque.png]] Autocannone Breda da 20 mm A/A su Fiat-SPA Dovunque 35
 
 ## Introduction
 

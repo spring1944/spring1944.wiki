@@ -1,4 +1,4 @@
-# ![gbr_platoon_commando_lz-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrcommando.png) Commando Squad
+# [[/unitpics/gbrcommando.png]] Commando Squad
 
 ![Cost][1] Cost: 1800
 

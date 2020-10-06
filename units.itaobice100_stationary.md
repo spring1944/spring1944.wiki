@@ -1,4 +1,4 @@
-# ![itaobice100_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaobice100_stationary.png) Deployed Obice da 100/22
+# [[/unitpics/itaobice100_stationary.png]] Deployed Obice da 100/22
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-![itaobice100_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaobice100_truck.png) [Towed Obice da 100/22](units.itaobice100_truck)
+[[/unitpics/itaobice100_truck.png]] [Towed Obice da 100/22](units.itaobice100_truck)
 

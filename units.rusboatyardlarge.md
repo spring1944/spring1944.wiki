@@ -1,4 +1,4 @@
-# ![rusboatyardlarge-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusboatyard.png) Large Boat Yard
+# [[/unitpics/rusboatyard.png]] Large Boat Yard
 
 ## Introduction
 
@@ -33,21 +33,21 @@ producing larger ships, with an upgraded armour and weaponry.
 
 This unit can build the following items:
 
-![rusassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusassaultboat.png) [PG-117](units.rusassaultboat)
+[[/unitpics/rusassaultboat.png]] [PG-117](units.rusassaultboat)
 
-![ruspontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruspontoonraft.png) [Pontoon Raft](units.ruspontoonraft)
+[[/unitpics/ruspontoonraft.png]] [Pontoon Raft](units.ruspontoonraft)
 
-![rustender15t-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rustender15t.png) [15-ton Tender](units.rustender15t)
+[[/unitpics/rustender15t.png]] [15-ton Tender](units.rustender15t)
 
-![ruslct-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruslct.png) [LCT Mk. 6](units.ruslct)
+[[/unitpics/ruslct.png]] [LCT Mk. 6](units.ruslct)
 
-![ruskomsmtb-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruskomsmtb.png) [Komsomolets (Pr. 123) Class](units.ruskomsmtb)
+[[/unitpics/ruskomsmtb.png]] [Komsomolets (Pr. 123) Class](units.ruskomsmtb)
 
-![rusbmo-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusbmo.png) [BMO Class Subchaser](units.rusbmo)
+[[/unitpics/rusbmo.png]] [BMO Class Subchaser](units.rusbmo)
 
-![rusbka1125-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusbka1125.png) [Pr.1125 Armored Boat](units.rusbka1125)
+[[/unitpics/rusbka1125.png]] [Pr.1125 Armored Boat](units.rusbka1125)
 
-![ruspr161-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruspr161.png) [Pr.161 Armoured Boat](units.ruspr161)
+[[/unitpics/ruspr161.png]] [Pr.161 Armoured Boat](units.ruspr161)
 
-![rusg5-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusg5.png) [G-5 torpedo boat with M-8 rocket launcher](units.rusg5)
+[[/unitpics/rusg5.png]] [G-5 torpedo boat with M-8 rocket launcher](units.rusg5)
 

@@ -1,4 +1,4 @@
-# ![gerstorage-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerstorage.png) Storage Shed
+# [[/unitpics/gerstorage.png]] Storage Shed
 
 ## Introduction
 
@@ -32,5 +32,5 @@ Of course, this units should be placed as far away as possible of enemy fire.
 
 This unit can be converted in the following ones:
 
-![gerstoragebunker-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerstoragebunker.png) [Hardened Storage Shed](units.gerstoragebunker)
+[[/unitpics/gerstoragebunker.png]] [Hardened Storage Shed](units.gerstoragebunker)
 

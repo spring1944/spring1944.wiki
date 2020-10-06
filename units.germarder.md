@@ -1,4 +1,4 @@
-# ![germarder-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germarder.png) SdKfz 138 Panzerjäger Marder III Ausf. M
+# [[/unitpics/germarder.png]] SdKfz 138 Panzerjäger Marder III Ausf. M
 
 ## Introduction
 

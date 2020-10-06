@@ -1,4 +1,4 @@
-# ![rusptrd-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusptrd.png) PTRD
+# [[/unitpics/rusptrd.png]] PTRD
 
 ## Introduction
 

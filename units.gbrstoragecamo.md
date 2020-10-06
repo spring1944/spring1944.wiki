@@ -1,4 +1,4 @@
-# ![gbrstoragecamo-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrstoragecamo.png) Hidden Storage Shed
+# [[/unitpics/gbrstoragecamo.png]] Hidden Storage Shed
 
 ## Introduction
 

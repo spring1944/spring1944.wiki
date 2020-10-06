@@ -1,4 +1,4 @@
-# ![hunpak40_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpak40_stationary.png) Deployed 7.5cm PaK 40
+# [[/unitpics/hunpak40_stationary.png]] Deployed 7.5cm PaK 40
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-![hunpak40_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpak40_truck.png) [Towed 7.5cm PaK 40](units.hunpak40_truck)
+[[/unitpics/hunpak40_truck.png]] [Towed 7.5cm PaK 40](units.hunpak40_truck)
 

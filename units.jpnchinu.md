@@ -1,4 +1,4 @@
-# ![jpnchinu-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnchinu.png) Type 3 Chi-Nu
+# [[/unitpics/jpnchinu.png]] Type 3 Chi-Nu
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# ![gerhqbunker-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerhqbunker.png) Wehrmacht HQ Bunker
+# [[/unitpics/gerhqbunker.png]] Wehrmacht HQ Bunker
 
 ## Introduction
 
@@ -63,9 +63,9 @@ forces.
 
 This unit can build the following items:
 
-![ger_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerfi156.png) [Recon Sortie](units.ger_sortie_recon)
+[[/unitpics/gerfi156.png]] [Recon Sortie](units.ger_sortie_recon)
 
-![gerhqengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerhqengineer.png) [Feldpionier](units.gerhqengineer)
+[[/unitpics/gerhqengineer.png]] [Feldpionier](units.gerhqengineer)
 
-![ger_platoon_hq-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerrifle.png) [Rifle Squad](units.ger_platoon_hq)
+[[/unitpics/gerrifle.png]] [Rifle Squad](units.ger_platoon_hq)
 

@@ -1,4 +1,4 @@
-# ![ita_81mmmortar_turret-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ita_81mmmortar_turret.png) 81/14 Mortar
+# [[/unitpics/ita_81mmmortar_turret.png]] 81/14 Mortar
 
 ## Introduction
 

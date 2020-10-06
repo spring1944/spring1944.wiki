@@ -1,4 +1,4 @@
-# ![ustankyard1-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ustankyard.png) Advanced Tank Yard
+# [[/unitpics/ustankyard.png]] Advanced Tank Yard
 
 ## Introduction
 
@@ -36,15 +36,15 @@ back heavy tanks.
 
 This unit can build the following items:
 
-![usgmcengvehicle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmcengvehicle.png) [CCKW-353 Engineer Vehicle](units.usgmcengvehicle)
+[[/unitpics/usgmcengvehicle.png]] [CCKW-353 Engineer Vehicle](units.usgmcengvehicle)
 
-![usm5stuart-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm5stuart.png) [M5A1 Stuart](units.usm5stuart)
+[[/unitpics/usm5stuart.png]] [M5A1 Stuart](units.usm5stuart)
 
-![usm4a4sherman-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm4a4sherman.png) [M4A3 Sherman](units.usm4a4sherman)
+[[/unitpics/usm4a4sherman.png]] [M4A3 Sherman](units.usm4a4sherman)
 
-![usm10wolverine-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm10wolverine.png) [M10 GMC Wolverine](units.usm10wolverine)
+[[/unitpics/usm10wolverine.png]] [M10 GMC Wolverine](units.usm10wolverine)
 
-![usm4a3105sherman-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm4a3105sherman.png) [M4A3(105) Sherman](units.usm4a3105sherman)
+[[/unitpics/usm4a3105sherman.png]] [M4A3(105) Sherman](units.usm4a3105sherman)
 
-![usm4a376sherman-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm4a376sherman.png) [M4A3(76) HVSS Sherman](units.usm4a376sherman)
+[[/unitpics/usm4a376sherman.png]] [M4A3(76) HVSS Sherman](units.usm4a376sherman)
 

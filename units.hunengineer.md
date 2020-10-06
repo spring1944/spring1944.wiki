@@ -1,4 +1,4 @@
-# ![hunengineer-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunengineer.png) Engineer
+# [[/unitpics/hunengineer.png]] Engineer
 
 ## Introduction
 
@@ -57,23 +57,23 @@ from the first line.
 
 This unit can build the following items:
 
-![hunvehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunvehicleyard.png) [Light Vehicle Yard](units.hunvehicleyard)
+[[/unitpics/hunvehicleyard.png]] [Light Vehicle Yard](units.hunvehicleyard)
 
-![hunbarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunbarracks.png) [Barracks](units.hunbarracks)
+[[/unitpics/hunbarracks.png]] [Barracks](units.hunbarracks)
 
-![hungunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hungunyard.png) [Towed Gun Yard](units.hungunyard)
+[[/unitpics/hungunyard.png]] [Towed Gun Yard](units.hungunyard)
 
-![hunradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunradar.png) [SAS Air Control Station](units.hunradar)
+[[/unitpics/hunradar.png]] [SAS Air Control Station](units.hunradar)
 
-![hunstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunstorage.png) [Storage Shed](units.hunstorage)
+[[/unitpics/hunstorage.png]] [Storage Shed](units.hunstorage)
 
-![hunatminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunatminesign.png) [AT Minefield](units.hunatminesign)
+[[/unitpics/hunatminesign.png]] [AT Minefield](units.hunatminesign)
 
-![hunapminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunapminesign.png) [AP Minefield](units.hunapminesign)
+[[/unitpics/hunapminesign.png]] [AP Minefield](units.hunapminesign)
 
-![huntankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/huntankobstacle.png) [Tank Obstacle](units.huntankobstacle)
+[[/unitpics/huntankobstacle.png]] [Tank Obstacle](units.huntankobstacle)
 
-![hunassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunassaultboat.png) [Rubber Dingy](units.hunassaultboat)
+[[/unitpics/hunassaultboat.png]] [Rubber Dingy](units.hunassaultboat)
 
-![hunpontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpontoonraft.png) [Pontoon Raft](units.hunpontoonraft)
+[[/unitpics/hunpontoonraft.png]] [Pontoon Raft](units.hunpontoonraft)
 

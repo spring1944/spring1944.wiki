@@ -1,4 +1,4 @@
-# ![gerspyard1-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gergunyard.png) Tank Destroyer Yard
+# [[/unitpics/gergunyard.png]] Tank Destroyer Yard
 
 ## Introduction
 
@@ -35,21 +35,21 @@ quite efficient way to drive out enemy armoured forces from your territory.
 
 This unit can build the following items:
 
-![gersdkfz9-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersdkfz9.png) [Sd.Kfz. 9](units.gersdkfz9)
+[[/unitpics/gersdkfz9.png]] [Sd.Kfz. 9](units.gersdkfz9)
 
-![geropelblitz-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/geropelblitz.png) [Opel Blitz](units.geropelblitz)
+[[/unitpics/geropelblitz.png]] [Opel Blitz](units.geropelblitz)
 
-![gerleig18-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerleig18.png) [7.5cm LeIG 18](units.gerleig18)
+[[/unitpics/gerleig18.png]] [7.5cm LeIG 18](units.gerleig18)
 
-![gerpak40_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpak40_truck.png) [Towed 7.5cm PaK 40](units.gerpak40_truck)
+[[/unitpics/gerpak40_truck.png]] [Towed 7.5cm PaK 40](units.gerpak40_truck)
 
-![gerlefh18_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerlefh18_truck.png) [Towed 10.5cm LeFH 18M](units.gerlefh18_truck)
+[[/unitpics/gerlefh18_truck.png]] [Towed 10.5cm LeFH 18M](units.gerlefh18_truck)
 
-![gerflak38_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerflak38_truck.png) [Towed 2cm FlaK 38](units.gerflak38_truck)
+[[/unitpics/gerflak38_truck.png]] [Towed 2cm FlaK 38](units.gerflak38_truck)
 
-![germarder-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germarder.png) [SdKfz 138 Panzerjäger Marder III Ausf. M](units.germarder)
+[[/unitpics/germarder.png]] [SdKfz 138 Panzerjäger Marder III Ausf. M](units.germarder)
 
-![gerjagdpanzeriv-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerjagdpanzeriv.png) [SdKfz 162 JagdPanzer IV/70(V)](units.gerjagdpanzeriv)
+[[/unitpics/gerjagdpanzeriv.png]] [SdKfz 162 JagdPanzer IV/70(V)](units.gerjagdpanzeriv)
 
-![gerjagdpanther-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerjagdpanther.png) [SdKfz 173 JagdPanther](units.gerjagdpanther)
+[[/unitpics/gerjagdpanther.png]] [SdKfz 173 JagdPanther](units.gerjagdpanther)
 

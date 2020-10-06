@@ -1,4 +1,4 @@
-# ![swekanon105_42_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swekanon105_42_stationary.png) Deployed 10.5 cm kanon m/34
+# [[/unitpics/swekanon105_42_stationary.png]] Deployed 10.5 cm kanon m/34
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-![swekanon105_42_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swekanon105_42_truck.png) [Towed 10.5 cm kanon m/34](units.swekanon105_42_truck)
+[[/unitpics/swekanon105_42_truck.png]] [Towed 10.5 cm kanon m/34](units.swekanon105_42_truck)
 

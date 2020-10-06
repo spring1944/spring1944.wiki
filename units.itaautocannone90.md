@@ -1,4 +1,4 @@
-# ![itaautocannone90-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaautocannone90.png) Autocannone 90/53 su Lancia 3Ro
+# [[/unitpics/itaautocannone90.png]] Autocannone 90/53 su Lancia 3Ro
 
 ## Introduction
 

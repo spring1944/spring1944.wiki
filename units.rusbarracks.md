@@ -1,4 +1,4 @@
-# ![rusbarracks-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusbarracks.png) Barracks
+# [[/unitpics/rusbarracks.png]] Barracks
 
 ## Introduction
 
@@ -34,27 +34,27 @@ without infantry support.
 
 This unit can build the following items:
 
-![rus_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruspo2.png) [Recon Sortie](units.rus_sortie_recon)
+[[/unitpics/ruspo2.png]] [Recon Sortie](units.rus_sortie_recon)
 
-![rus_platoon_commissar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruscommissar.png) [Political Commissar Group](units.rus_platoon_commissar)
+[[/unitpics/ruscommissar.png]] [Political Commissar Group](units.rus_platoon_commissar)
 
-![rusengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusengineer.png) [Engineer](units.rusengineer)
+[[/unitpics/rusengineer.png]] [Engineer](units.rusengineer)
 
-![rus_platoon_rifle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusrifle.png) [Rifle Platoon](units.rus_platoon_rifle)
+[[/unitpics/rusrifle.png]] [Rifle Platoon](units.rus_platoon_rifle)
 
-![rus_platoon_assault-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusppsh.png) [Assault Platoon](units.rus_platoon_assault)
+[[/unitpics/rusppsh.png]] [Assault Platoon](units.rus_platoon_assault)
 
-![rus_platoon_mg-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusdp.png) [Machinegun Squad](units.rus_platoon_mg)
+[[/unitpics/rusdp.png]] [Machinegun Squad](units.rus_platoon_mg)
 
-![rus_platoon_atheavy-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusrpg43.png) [Anti-Tank Assault Squad](units.rus_platoon_atheavy)
+[[/unitpics/rusrpg43.png]] [Anti-Tank Assault Squad](units.rus_platoon_atheavy)
 
-![rus_platoon_sniper-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russniper.png) [Sniper Team](units.rus_platoon_sniper)
+[[/unitpics/russniper.png]] [Sniper Team](units.rus_platoon_sniper)
 
-![rus_platoon_mortar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusmortar.png) [Mortar Team](units.rus_platoon_mortar)
+[[/unitpics/rusmortar.png]] [Mortar Team](units.rus_platoon_mortar)
 
-![rus_platoon_partisan-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusrifle.png) [Partisan Contingent](units.rus_platoon_partisan)
+[[/unitpics/rusrifle.png]] [Partisan Contingent](units.rus_platoon_partisan)
 
-![ruszis5-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis5.png) [ZiS-5](units.ruszis5)
+[[/unitpics/ruszis5.png]] [ZiS-5](units.ruszis5)
 
-![ruspontoontruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruspontoontruck.png) [ZiS-5 Pontoon Carrier](units.ruspontoontruck)
+[[/unitpics/ruspontoontruck.png]] [ZiS-5 Pontoon Carrier](units.ruspontoontruck)
 

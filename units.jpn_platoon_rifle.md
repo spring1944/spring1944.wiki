@@ -1,4 +1,4 @@
-# ![jpn_platoon_rifle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnrifle.png) Arisaka Rifle Platoon
+# [[/unitpics/jpnrifle.png]] Arisaka Rifle Platoon
 
 ![Cost][1] Cost: 1500
 

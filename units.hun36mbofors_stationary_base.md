@@ -1,4 +1,4 @@
-# ![hun36mbofors_stationary_base-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun36mbofors_stationary.png) Deployed 36M Bofors
+# [[/unitpics/hun36mbofors_stationary.png]] Deployed 36M Bofors
 
 ## Weapons
 

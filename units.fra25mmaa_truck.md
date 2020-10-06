@@ -1,4 +1,4 @@
-# ![fra25mmaa_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fra25mmaa_truck.png) Towed Canon de 25 mm Hotchkiss
+# [[/unitpics/fra25mmaa_truck.png]] Towed Canon de 25 mm Hotchkiss
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-![fra25mmaa_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fra25mmaa_stationary.png) [Deployed Canon de 25 mm Hotchkiss](units.fra25mmaa_stationary)
+[[/unitpics/fra25mmaa_stationary.png]] [Deployed Canon de 25 mm Hotchkiss](units.fra25mmaa_stationary)
 

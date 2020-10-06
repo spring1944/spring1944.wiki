@@ -1,4 +1,4 @@
-# ![ital6_40lf-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ital6_40lf.png) L6/40 Lancia Flamme
+# [[/unitpics/ital6_40lf.png]] L6/40 Lancia Flamme
 
 ## Introduction
 

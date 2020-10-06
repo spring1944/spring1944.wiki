@@ -1,4 +1,4 @@
-# ![itaro37-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaro37.png) Ro.37Bis Lince
+# [[/unitpics/itaro37.png]] Ro.37Bis Lince
 
 ## Introduction
 

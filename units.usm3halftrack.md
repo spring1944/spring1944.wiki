@@ -1,4 +1,4 @@
-# ![usm3halftrack-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm3halftrack.png) M3A1 Halftrack
+# [[/unitpics/usm3halftrack.png]] M3A1 Halftrack
 
 ## Introduction
 

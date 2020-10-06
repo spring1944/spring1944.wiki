@@ -1,4 +1,4 @@
-# ![gbrboatyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrboatyard.png) Boat Yard
+# [[/unitpics/gbrboatyard.png]] Boat Yard
 
 ## Introduction
 
@@ -32,19 +32,19 @@ If you want to battle at sea, you need one of this shipyards.
 
 This unit can be converted in the following ones:
 
-![gbrboatyardlarge-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrboatyard.png) [Large Boat Yard](units.gbrboatyardlarge)
+[[/unitpics/gbrboatyard.png]] [Large Boat Yard](units.gbrboatyardlarge)
 
 ## Build options
 
 This unit can build the following items:
 
-![gbrassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrassaultboat.png) [Rubber Dingy](units.gbrassaultboat)
+[[/unitpics/gbrassaultboat.png]] [Rubber Dingy](units.gbrassaultboat)
 
-![gbrpontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrpontoonraft.png) [Pontoon Raft](units.gbrpontoonraft)
+[[/unitpics/gbrpontoonraft.png]] [Pontoon Raft](units.gbrpontoonraft)
 
-![gbrlca-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrlca.png) [Landing Craft, Assault](units.gbrlca)
+[[/unitpics/gbrlca.png]] [Landing Craft, Assault](units.gbrlca)
 
-![gbrfairmiled-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrfairmiled.png) [Fairmile D](units.gbrfairmiled)
+[[/unitpics/gbrfairmiled.png]] [Fairmile D](units.gbrfairmiled)
 
-![gbrlcsl-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrlcsl.png) [LCS(L) Mk. 2](units.gbrlcsl)
+[[/unitpics/gbrlcsl.png]] [LCS(L) Mk. 2](units.gbrlcsl)
 

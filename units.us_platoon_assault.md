@@ -1,4 +1,4 @@
-# ![us_platoon_assault-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usthompson.png) Assault Platoon
+# [[/unitpics/usthompson.png]] Assault Platoon
 
 ![Cost][1] Cost: 1540
 

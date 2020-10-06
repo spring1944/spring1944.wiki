@@ -1,4 +1,4 @@
-# ![itaspyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itagunyard.png) Self-Propelled Gun Yard
+# [[/unitpics/itagunyard.png]] Self-Propelled Gun Yard
 
 ## Introduction
 
@@ -35,27 +35,27 @@ get closer to the enemy base to maximize the accuracy.
 
 This unit can build the following items:
 
-![itabreda41-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabreda41.png) [Trattrice pesante coloniale Breda 41](units.itabreda41)
+[[/unitpics/itabreda41.png]] [Trattrice pesante coloniale Breda 41](units.itabreda41)
 
-![itafiat626-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itafiat626.png) [Fiat 626](units.itafiat626)
+[[/unitpics/itafiat626.png]] [Fiat 626](units.itafiat626)
 
-![itaautocannone75-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaautocannone75.png) [Autocannone da 75/27](units.itaautocannone75)
+[[/unitpics/itaautocannone75.png]] [Autocannone da 75/27](units.itaautocannone75)
 
-![itaautocannone90-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaautocannone90.png) [Autocannone 90/53 su Lancia 3Ro](units.itaautocannone90)
+[[/unitpics/itaautocannone90.png]] [Autocannone 90/53 su Lancia 3Ro](units.itaautocannone90)
 
-![itaautocannone100-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaautocannone100.png) [Autocannone da 100/17](units.itaautocannone100)
+[[/unitpics/itaautocannone100.png]] [Autocannone da 100/17](units.itaautocannone100)
 
-![itaspadovunque-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaspadovunque.png) [Autocannone Breda da 20 mm A/A su Fiat-SPA Dovunque 35](units.itaspadovunque)
+[[/unitpics/itaspadovunque.png]] [Autocannone Breda da 20 mm A/A su Fiat-SPA Dovunque 35](units.itaspadovunque)
 
-![itasemovente47-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itasemovente47.png) [Semovente da 47/32](units.itasemovente47)
+[[/unitpics/itasemovente47.png]] [Semovente da 47/32](units.itasemovente47)
 
-![itabreda20_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabreda20_truck.png) [Towed Breda 20/65](units.itabreda20_truck)
+[[/unitpics/itabreda20_truck.png]] [Towed Breda 20/65](units.itabreda20_truck)
 
-![itacannone47_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itacannone47_truck.png) [Towed Cannone da 47/32](units.itacannone47_truck)
+[[/unitpics/itacannone47_truck.png]] [Towed Cannone da 47/32](units.itacannone47_truck)
 
-![itacannone75_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itacannone75_truck.png) [Towed Cannone da 75/32](units.itacannone75_truck)
+[[/unitpics/itacannone75_truck.png]] [Towed Cannone da 75/32](units.itacannone75_truck)
 
-![itaobice100_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaobice100_truck.png) [Towed Obice da 100/22](units.itaobice100_truck)
+[[/unitpics/itaobice100_truck.png]] [Towed Obice da 100/22](units.itaobice100_truck)
 
-![itacannone65-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itacannone65.png) [Cannone da 65/17](units.itacannone65)
+[[/unitpics/itacannone65.png]] [Cannone da 65/17](units.itacannone65)
 

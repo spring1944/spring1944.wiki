@@ -1,4 +1,4 @@
-# ![gbr_sortie_fighter_bomber-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrspitfiremkix.png) Fighter-Bomber Sortie
+# [[/unitpics/gbrspitfiremkix.png]] Fighter-Bomber Sortie
 
 ![Cost][1] Cost: 6750
 

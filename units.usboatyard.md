@@ -1,4 +1,4 @@
-# ![usboatyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usboatyard.png) Boat Yard
+# [[/unitpics/usboatyard.png]] Boat Yard
 
 ## Introduction
 
@@ -32,23 +32,23 @@ If you want to battle at sea, you need one of this shipyards.
 
 This unit can be converted in the following ones:
 
-![usboatyardlarge-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usboatyard.png) [Large Boat Yard](units.usboatyardlarge)
+[[/unitpics/usboatyard.png]] [Large Boat Yard](units.usboatyardlarge)
 
 ## Build options
 
 This unit can build the following items:
 
-![usassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usassaultboat.png) [Rubber Dingy](units.usassaultboat)
+[[/unitpics/usassaultboat.png]] [Rubber Dingy](units.usassaultboat)
 
-![uspontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uspontoonraft.png) [Pontoon Raft](units.uspontoonraft)
+[[/unitpics/uspontoonraft.png]] [Pontoon Raft](units.uspontoonraft)
 
-![usdukw-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usdukw.png) [DUKW](units.usdukw)
+[[/unitpics/usdukw.png]] [DUKW](units.usdukw)
 
-![uslcvp-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uslcvp.png) [Landing Craft, Vehicle, Personnel](units.uslcvp)
+[[/unitpics/uslcvp.png]] [Landing Craft, Vehicle, Personnel](units.uslcvp)
 
-![uspt103-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uspt103.png) [PT-103 Type](units.uspt103)
+[[/unitpics/uspt103.png]] [PT-103 Type](units.uspt103)
 
-![ussc-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ussc.png) [SC-497 Submarine Chaser](units.ussc)
+[[/unitpics/ussc.png]] [SC-497 Submarine Chaser](units.ussc)
 
-![uslvta4-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uslvta4.png) [LVT(A)-4](units.uslvta4)
+[[/unitpics/uslvta4.png]] [LVT(A)-4](units.uslvta4)
 

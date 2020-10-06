@@ -1,4 +1,4 @@
-# ![swestrvm40sii-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swestrvm40sii.png) Stridsvagn m/40K
+# [[/unitpics/swestrvm40sii.png]] Stridsvagn m/40K
 
 ## Introduction
 

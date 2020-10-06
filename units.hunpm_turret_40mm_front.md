@@ -1,4 +1,4 @@
-# ![hunpm_turret_40mm_front-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpm_turret_40mm_front.png) PM1 40mm Turret
+# [[/unitpics/hunpm_turret_40mm_front.png]] PM1 40mm Turret
 
 ## Introduction
 

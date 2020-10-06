@@ -1,4 +1,4 @@
-# ![jpnpontoontruck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnpontoontruck.png) Type 97 Isuzu TX 40 Pontoon Carrier
+# [[/unitpics/jpnpontoontruck.png]] Type 97 Isuzu TX 40 Pontoon Carrier
 
 ## Introduction
 
@@ -76,5 +76,5 @@ be engaged by almost every weapon of the game, becoming a very good target.
 
 This unit can be converted in the following ones:
 
-![jpnboatyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnboatyard.png) [Boat Yard](units.jpnboatyard)
+[[/unitpics/jpnboatyard.png]] [Boat Yard](units.jpnboatyard)
 

@@ -1,4 +1,4 @@
-# ![hunhmg_sandbags-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunsandbagmg.png) Deployed Schwarzlose 07/31M heavy machinegun
+# [[/unitpics/hunsandbagmg.png]] Deployed Schwarzlose 07/31M heavy machinegun
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-![hunhmg-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunhmg.png) [Schwarzlose 07/31M heavy machinegun](units.hunhmg)
+[[/unitpics/hunhmg.png]] [Schwarzlose 07/31M heavy machinegun](units.hunhmg)
 

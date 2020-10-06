@@ -1,4 +1,4 @@
-# ![jpnteke_hmg-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnteke_hmg.png) Type 97 Te-Ke
+# [[/unitpics/jpnteke_hmg.png]] Type 97 Te-Ke
 
 ## Introduction
 

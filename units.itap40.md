@@ -1,4 +1,4 @@
-# ![itap40-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itap40.png) Carro Pesante P26/40
+# [[/unitpics/itap40.png]] Carro Pesante P26/40
 
 ## Introduction
 

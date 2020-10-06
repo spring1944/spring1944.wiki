@@ -1,4 +1,4 @@
-# ![jpn_platoon_assault-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype100smg.png) Assault Platoon
+# [[/unitpics/jpntype100smg.png]] Assault Platoon
 
 ![Cost][1] Cost: 1400
 

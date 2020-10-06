@@ -1,4 +1,4 @@
-# ![rusbka1125-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusbka1125.png) Pr.1125 Armored Boat
+# [[/unitpics/rusbka1125.png]] Pr.1125 Armored Boat
 
 ## Introduction
 

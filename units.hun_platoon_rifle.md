@@ -1,4 +1,4 @@
-# ![hun_platoon_rifle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunrifle.png) FEG 35M Rifle Platoon
+# [[/unitpics/hunrifle.png]] FEG 35M Rifle Platoon
 
 ![Cost][1] Cost: 1830
 

@@ -1,4 +1,4 @@
-# ![jpntent-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntent.png) Tent Barracks
+# [[/unitpics/jpntent.png]] Tent Barracks
 
 ## Introduction
 
@@ -34,9 +34,9 @@ without infantry support.
 
 This unit can build the following items:
 
-![jpnhqengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhqengineer.png) [Field](units.jpnhqengineer)
+[[/unitpics/jpnhqengineer.png]] [Field](units.jpnhqengineer)
 
-![jpn_platoon_rifle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnrifle.png) [Arisaka Rifle Platoon](units.jpn_platoon_rifle)
+[[/unitpics/jpnrifle.png]] [Arisaka Rifle Platoon](units.jpn_platoon_rifle)
 
-![jpn_platoon_mg-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype99lmg.png) [Machinegun Squad](units.jpn_platoon_mg)
+[[/unitpics/jpntype99lmg.png]] [Machinegun Squad](units.jpn_platoon_mg)
 

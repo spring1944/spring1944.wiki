@@ -1,4 +1,4 @@
-# ![itaalpinirifle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaalpinirifle.png) Breda Mod. 1935 PG Rifle
+# [[/unitpics/itaalpinirifle.png]] Breda Mod. 1935 PG Rifle
 
 ## Introduction
 

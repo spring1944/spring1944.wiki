@@ -1,4 +1,4 @@
-# ![gersniper-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersniper.png) K98k Heckenschutze
+# [[/unitpics/gersniper.png]] K98k Heckenschutze
 
 ## Introduction
 

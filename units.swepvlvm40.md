@@ -1,4 +1,4 @@
-# ![swepvlvm40-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepvlvm40_at.png) 20 mm maskinkanon M.40 S
+# [[/unitpics/swepvlvm40_at.png]] 20 mm maskinkanon M.40 S
 
 ## Introduction
 
@@ -59,7 +59,7 @@ On the other hand, this unit is not able to damage structures or vehicles
 
 This unit can be converted in the following ones:
 
-![swepvlvm40_aa_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepvlvm40_aa.png) [Deployed PvLv m/40 AA Mount](units.swepvlvm40_aa_stationary)
+[[/unitpics/swepvlvm40_aa.png]] [Deployed PvLv m/40 AA Mount](units.swepvlvm40_aa_stationary)
 
-![swepvlvm40_at_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepvlvm40_at.png) [Deployed PvLv m/40 AT Tripod](units.swepvlvm40_at_stationary)
+[[/unitpics/swepvlvm40_at.png]] [Deployed PvLv m/40 AT Tripod](units.swepvlvm40_at_stationary)
 

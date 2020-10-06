@@ -1,4 +1,4 @@
-# ![jpntype99lmg-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype99lmg.png) Type 99 Light Machinegun
+# [[/unitpics/jpntype99lmg.png]] Type 99 Light Machinegun
 
 ## Introduction
 

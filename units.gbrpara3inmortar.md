@@ -1,4 +1,4 @@
-# ![gbrpara3inmortar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrpara3inmortar.png) ML 3" Mortar Mk II
+# [[/unitpics/gbrpara3inmortar.png]] ML 3" Mortar Mk II
 
 ## Introduction
 
