@@ -1,4 +1,4 @@
-# [[/unitpics/rusbka1125_turret_dshk_rear.png]] Pr.1125 DshK Turret
+# ![rusbka1125_turret_dshk_rear-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusbka1125_turret_dshk_rear.png) Pr.1125 DshK Turret
 
 ## Introduction
 

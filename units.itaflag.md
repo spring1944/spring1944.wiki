@@ -1,2 +1,2 @@
-# [[/unitpics/itaflag.png]] itaFlag
+# ![itaflag-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaflag.png) itaFlag
 

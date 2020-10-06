@@ -1,4 +1,4 @@
-# [[/unitpics/hunme210_bomber.png]] Bomber Sortie
+# ![hun_sortie_bomber-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunme210_bomber.png) Bomber Sortie
 
 ![Cost][1] Cost: 6750
 

@@ -1,4 +1,4 @@
-# [[/unitpics/itaab41.png]] Autoblinda AB-41
+# ![itaab41-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaab41.png) Autoblinda AB-41
 
 ## Introduction
 

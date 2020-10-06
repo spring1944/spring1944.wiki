@@ -1,4 +1,4 @@
-# [[/unitpics/gerpanzeriii.png]] PzKpfw III Ausf L
+# ![gerpanzeriii-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpanzeriii.png) PzKpfw III Ausf L
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/swet21.png]] T-21 torpedo boat
+# ![swet21-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swet21.png) T-21 torpedo boat
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/gernebelwerfer_truck.png]] Towed 15cm Nebelwerfer 41
+# ![gernebelwerfer_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gernebelwerfer_truck.png) Towed 15cm Nebelwerfer 41
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/gernebelwerfer_stationary.png]] [Deployed 15cm Nebelwerfer 41](units.gernebelwerfer_stationary)
+![gernebelwerfer_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gernebelwerfer_stationary.png) [Deployed 15cm Nebelwerfer 41](units.gernebelwerfer_stationary)
 

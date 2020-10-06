@@ -1,4 +1,4 @@
-# [[/unitpics/jpnteke.png]] Type 97 Te-Ke
+# ![jpnteke-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnteke.png) Type 97 Te-Ke
 
 ## Introduction
 

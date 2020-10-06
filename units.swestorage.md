@@ -1,4 +1,4 @@
-# [[/unitpics/swestorage.png]] Storage Shed
+# ![swestorage-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swestorage.png) Storage Shed
 
 ## Introduction
 
@@ -32,5 +32,5 @@ Of course, this units should be placed as far away as possible of enemy fire.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/swepartisanbase.png]] [Partisan supply base](units.swepartisanbase)
+![swepartisanbase-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepartisanbase.png) [Partisan supply base](units.swepartisanbase)
 

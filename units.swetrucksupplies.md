@@ -1,4 +1,4 @@
-# [[/unitpics/swetrucksupplies.png]] Unloaded Truck Supplies
+# ![swetrucksupplies-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swetrucksupplies.png) Unloaded Truck Supplies
 
 ## Introduction
 
@@ -31,5 +31,5 @@ Supply spots are always very frafile, so althought they are cheap units, try to 
 
 This unit can be converted in the following ones:
 
-[[/unitpics/swescaniavabisf11.png]] [Scania Vabis F11 Truck](units.swescaniavabisf11)
+![swescaniavabisf11-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swescaniavabisf11.png) [Scania Vabis F11 Truck](units.swescaniavabisf11)
 

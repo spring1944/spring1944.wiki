@@ -1,4 +1,4 @@
-# [[/unitpics/usm1_45ingun_stationary.png]] Deployed 4.5 inch Gun M1
+# ![usm1_45ingun_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm1_45ingun_stationary.png) Deployed 4.5 inch Gun M1
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/usm1_45ingun_truck.png]] [Towed 4.5 inch Gun M1](units.usm1_45ingun_truck)
+![usm1_45ingun_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm1_45ingun_truck.png) [Towed 4.5 inch Gun M1](units.usm1_45ingun_truck)
 

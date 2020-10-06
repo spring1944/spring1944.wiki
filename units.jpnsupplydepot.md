@@ -1,4 +1,4 @@
-# [[/unitpics/jpnsupplydepot.png]] Large Supply Depot
+# ![jpnsupplydepot-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnsupplydepot.png) Large Supply Depot
 
 ## Introduction
 
@@ -35,7 +35,7 @@ safely resupply your first combat line.
 
 This unit can build the following items:
 
-[[/unitpics/jpnisuzutx40.png]] [Type 97 Isuzu TX 40](units.jpnisuzutx40)
+![jpnisuzutx40-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnisuzutx40.png) [Type 97 Isuzu TX 40](units.jpnisuzutx40)
 
-[[/unitpics/jpnhoha.png]] [Type 1 Ho-Ha](units.jpnhoha)
+![jpnhoha-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhoha.png) [Type 1 Ho-Ha](units.jpnhoha)
 

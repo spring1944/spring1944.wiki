@@ -1,4 +1,4 @@
-# [[/unitpics/ita_platoon_landing.png]] 
+# ![ita_platoon_landing-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ita_platoon_landing.png) 
 
 ![Cost][1] Cost: 3200
 

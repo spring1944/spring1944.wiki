@@ -1,4 +1,4 @@
-# [[/unitpics/gerboatyard.png]] Boat Yard
+# ![gerboatyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerboatyard.png) Boat Yard
 
 ## Introduction
 
@@ -32,19 +32,19 @@ If you want to battle at sea, you need one of this shipyards.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/gerboatyard.png]] [Large Boat Yard](units.gerboatyardlarge)
+![gerboatyardlarge-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerboatyard.png) [Large Boat Yard](units.gerboatyardlarge)
 
 ## Build options
 
 This unit can build the following items:
 
-[[/unitpics/gerassaultboat.png]] [Rubber Dingy](units.gerassaultboat)
+![gerassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerassaultboat.png) [Rubber Dingy](units.gerassaultboat)
 
-[[/unitpics/gerpontoonraft.png]] [Pontoon Raft](units.gerpontoonraft)
+![gerpontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpontoonraft.png) [Pontoon Raft](units.gerpontoonraft)
 
-[[/unitpics/gerrboot.png]] [Raumboot](units.gerrboot)
+![gerrboot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerrboot.png) [Raumboot](units.gerrboot)
 
-[[/unitpics/gerschsturmboot.png]] [Schwere Sturmboot 42](units.gerschsturmboot)
+![gerschsturmboot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerschsturmboot.png) [Schwere Sturmboot 42](units.gerschsturmboot)
 
-[[/unitpics/gersboot.png]] [SchnellBoot](units.gersboot)
+![gersboot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersboot.png) [SchnellBoot](units.gersboot)
 

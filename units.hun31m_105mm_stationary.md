@@ -1,4 +1,4 @@
-# [[/unitpics/hun31m_105mm_stationary.png]] Deployed 105mm 31M Tábori Ágyú
+# ![hun31m_105mm_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun31m_105mm_stationary.png) Deployed 105mm 31M Tábori Ágyú
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/hun31m_105mm_truck.png]] [Towed 105mm 31M Tábori Ágyú](units.hun31m_105mm_truck)
+![hun31m_105mm_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun31m_105mm_truck.png) [Towed 105mm 31M Tábori Ágyú](units.hun31m_105mm_truck)
 

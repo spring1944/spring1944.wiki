@@ -1,4 +1,4 @@
-# [[/unitpics/jpnshinhotochiha.png]] Type 97 Shinhoto Chi-Ha
+# ![jpnshinhotochiha-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnshinhotochiha.png) Type 97 Shinhoto Chi-Ha
 
 ## Introduction
 

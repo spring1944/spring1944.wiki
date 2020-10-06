@@ -1,4 +1,4 @@
-# [[/unitpics/hun40mturan.png]] 40.M Turan
+# ![hun40mturan-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun40mturan.png) 40.M Turan
 
 ## Introduction
 

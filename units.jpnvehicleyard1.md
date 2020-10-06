@@ -1,4 +1,4 @@
-# [[/unitpics/jpnvehicleyard.png]] Light Vehicle & Armour Yard
+# ![jpnvehicleyard1-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnvehicleyard.png) Light Vehicle & Armour Yard
 
 ## Introduction
 
@@ -35,19 +35,19 @@ light anti-tank bullet impacts.
 
 This unit can build the following items:
 
-[[/unitpics/jpnriki.png]] [Type 95 Crane Vehicle Ri-Ki](units.jpnriki)
+![jpnriki-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnriki.png) [Type 95 Crane Vehicle Ri-Ki](units.jpnriki)
 
-[[/unitpics/jpnisuzutx40.png]] [Type 97 Isuzu TX 40](units.jpnisuzutx40)
+![jpnisuzutx40-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnisuzutx40.png) [Type 97 Isuzu TX 40](units.jpnisuzutx40)
 
-[[/unitpics/jpnhoha.png]] [Type 1 Ho-Ha](units.jpnhoha)
+![jpnhoha-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhoha.png) [Type 1 Ho-Ha](units.jpnhoha)
 
-[[/unitpics/jpnisuzutype94_aa.png]] [Type 94 Isuzu w/ Type 98 20mm AA](units.jpnisuzutype94_aa)
+![jpnisuzutype94_aa-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnisuzutype94_aa.png) [Type 94 Isuzu w/ Type 98 20mm AA](units.jpnisuzutype94_aa)
 
-[[/unitpics/jpnteke.png]] [Tankette Platoon](units.jpn_tankette_platoon_teke)
+![jpn_tankette_platoon_teke-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnteke.png) [Tankette Platoon](units.jpn_tankette_platoon_teke)
 
-[[/unitpics/jpnhago.png]] [Type 95 Ha-Go](units.jpnhago)
+![jpnhago-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhago.png) [Type 95 Ha-Go](units.jpnhago)
 
-[[/unitpics/jpnshinhotochiha.png]] [Type 97 Shinhoto Chi-Ha](units.jpnshinhotochiha)
+![jpnshinhotochiha-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnshinhotochiha.png) [Type 97 Shinhoto Chi-Ha](units.jpnshinhotochiha)
 
-[[/unitpics/jpnkurogane.png]] [Type 95 Kurogane](units.jpnkurogane)
+![jpnkurogane-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnkurogane.png) [Type 95 Kurogane](units.jpnkurogane)
 

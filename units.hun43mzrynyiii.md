@@ -1,4 +1,4 @@
-# [[/unitpics/hun43mzrynyiii.png]] 43.M Zrynyi II
+# ![hun43mzrynyiii-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun43mzrynyiii.png) 43.M Zrynyi II
 
 ## Introduction
 

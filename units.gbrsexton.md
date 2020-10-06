@@ -1,4 +1,4 @@
-# [[/unitpics/gbrsexton.png]] 25pdr SP Sexton Mk. II
+# ![gbrsexton-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrsexton.png) 25pdr SP Sexton Mk. II
 
 ## Introduction
 

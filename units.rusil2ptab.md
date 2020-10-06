@@ -1,4 +1,4 @@
-# [[/unitpics/rusil2ptab.png]] IL-2M Shturmovik with PTAB
+# ![rusil2ptab-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusil2ptab.png) IL-2M Shturmovik with PTAB
 
 ## Introduction
 

@@ -1,2 +1,2 @@
-# [[/unitpics/flag.png]] Flag
+# ![flag-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/flag.png) Flag
 

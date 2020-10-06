@@ -1,4 +1,4 @@
-# [[/unitpics/jpnt14.png]] Type T-14 Motor Torpedo Boat
+# ![jpnt14-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnt14.png) Type T-14 Motor Torpedo Boat
 
 ## Introduction
 

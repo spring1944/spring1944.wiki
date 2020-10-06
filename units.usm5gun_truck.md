@@ -1,4 +1,4 @@
-# [[/unitpics/usm5gun_truck.png]] Towed 3-Inch M5
+# ![usm5gun_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm5gun_truck.png) Towed 3-Inch M5
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/usm5gun_stationary.png]] [Deployed 3-Inch M5](units.usm5gun_stationary)
+![usm5gun_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm5gun_stationary.png) [Deployed 3-Inch M5](units.usm5gun_stationary)
 

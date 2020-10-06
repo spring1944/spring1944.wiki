@@ -1,4 +1,4 @@
-# [[/unitpics/hunafp_turret_88mm_rear.png]] 88mm Turret
+# ![hunafp_turret_88mm_rear-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunafp_turret_88mm_rear.png) 88mm Turret
 
 ## Introduction
 

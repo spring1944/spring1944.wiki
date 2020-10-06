@@ -1,4 +1,4 @@
-# [[/unitpics/uspt103.png]] PT-103 Type
+# ![uspt103-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uspt103.png) PT-103 Type
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/jpntype99lmg.png]] Machinegun Squad
+# ![jpn_platoon_mg-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype99lmg.png) Machinegun Squad
 
 ![Cost][1] Cost: 1190
 

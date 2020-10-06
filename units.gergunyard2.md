@@ -1,4 +1,4 @@
-# [[/unitpics/gergunyard.png]] Long Range Artillery Yard
+# ![gergunyard2-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gergunyard.png) Long Range Artillery Yard
 
 ## Introduction
 
@@ -34,17 +34,17 @@ safe position. Watch out of your ammo storages, they will be quickly emptied.
 
 This unit can build the following items:
 
-[[/unitpics/gersdkfz9.png]] [Sd.Kfz. 9](units.gersdkfz9)
+![gersdkfz9-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersdkfz9.png) [Sd.Kfz. 9](units.gersdkfz9)
 
-[[/unitpics/geropelblitz.png]] [Opel Blitz](units.geropelblitz)
+![geropelblitz-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/geropelblitz.png) [Opel Blitz](units.geropelblitz)
 
-[[/unitpics/gerleig18.png]] [7.5cm LeIG 18](units.gerleig18)
+![gerleig18-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerleig18.png) [7.5cm LeIG 18](units.gerleig18)
 
-[[/unitpics/gerpak40_truck.png]] [Towed 7.5cm PaK 40](units.gerpak40_truck)
+![gerpak40_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpak40_truck.png) [Towed 7.5cm PaK 40](units.gerpak40_truck)
 
-[[/unitpics/gerlefh18_truck.png]] [Towed 10.5cm LeFH 18M](units.gerlefh18_truck)
+![gerlefh18_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerlefh18_truck.png) [Towed 10.5cm LeFH 18M](units.gerlefh18_truck)
 
-[[/unitpics/ger10sk18_truck.png]] [Towed 10cm sK 18](units.ger10sk18_truck)
+![ger10sk18_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ger10sk18_truck.png) [Towed 10cm sK 18](units.ger10sk18_truck)
 
-[[/unitpics/gerflak38_truck.png]] [Towed 2cm FlaK 38](units.gerflak38_truck)
+![gerflak38_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerflak38_truck.png) [Towed 2cm FlaK 38](units.gerflak38_truck)
 

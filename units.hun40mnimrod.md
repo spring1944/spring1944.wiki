@@ -1,4 +1,4 @@
-# [[/unitpics/hun40mnimrod.png]] 40.M Nimrod
+# ![hun40mnimrod-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun40mnimrod.png) 40.M Nimrod
 
 ## Introduction
 

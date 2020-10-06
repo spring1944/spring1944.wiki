@@ -1,4 +1,4 @@
-# [[/unitpics/swepvkanm43_truck.png]] Towed 5.7cm PvKan m/43
+# ![swepvkanm43_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepvkanm43_truck.png) Towed 5.7cm PvKan m/43
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/swepvkanm43_stationary.png]] [Deployed 5.7cm PvKan m/43](units.swepvkanm43_stationary)
+![swepvkanm43_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepvkanm43_stationary.png) [Deployed 5.7cm PvKan m/43](units.swepvkanm43_stationary)
 

@@ -1,4 +1,4 @@
-# [[/unitpics/usm4a4sherman.png]] M4A3 Sherman
+# ![usm4a4sherman-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm4a4sherman.png) M4A3 Sherman
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/fraamd35.png]] Panhard 178
+# ![fraamd35-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fraamd35.png) Panhard 178
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/jpnseta.png]] Seta-class Gunboat
+# ![jpnseta-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnseta.png) Seta-class Gunboat
 
 ## Introduction
 

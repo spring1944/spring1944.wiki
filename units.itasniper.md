@@ -1,4 +1,4 @@
-# [[/unitpics/itasniper.png]] Carcano Mod.91/38 Sniper
+# ![itasniper-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itasniper.png) Carcano Mod.91/38 Sniper
 
 ## Introduction
 

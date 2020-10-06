@@ -1,4 +1,4 @@
-# [[/unitpics/usm8scott.png]] M8 Scott GMC
+# ![usm8scott-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm8scott.png) M8 Scott GMC
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/usmortar.png]] Mortar Team
+# ![us_platoon_mortar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usmortar.png) Mortar Team
 
 ![Cost][1] Cost: 2100
 

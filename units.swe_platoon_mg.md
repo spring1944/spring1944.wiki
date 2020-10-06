@@ -1,4 +1,4 @@
-# [[/unitpics/swemg.png]] Machinegun Squad
+# ![swe_platoon_mg-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swemg.png) Machinegun Squad
 
 ![Cost][1] Cost: 1280
 

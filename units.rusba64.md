@@ -1,4 +1,4 @@
-# [[/unitpics/rusba64.png]] BA-64
+# ![rusba64-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusba64.png) BA-64
 
 ## Introduction
 

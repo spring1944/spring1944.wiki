@@ -1,4 +1,4 @@
-# [[/unitpics/hunsniper.png]] FÉG 35M Sniper
+# ![hunsniper-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunsniper.png) FÉG 35M Sniper
 
 ## Introduction
 

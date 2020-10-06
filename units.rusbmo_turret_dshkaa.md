@@ -1,4 +1,4 @@
-# [[/unitpics/rusbmo_turret_dshkaa.png]] BMO DshK Turret
+# ![rusbmo_turret_dshkaa-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusbmo_turret_dshkaa.png) BMO DshK Turret
 
 ## Introduction
 

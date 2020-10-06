@@ -1,2 +1,2 @@
-# [[/unitpics/jpnapminesign.png]] AP Minefield
+# ![jpnapminesign-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnapminesign.png) AP Minefield
 

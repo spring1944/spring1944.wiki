@@ -1,4 +1,4 @@
-# [[/unitpics/usc47.png]] Paratrooper Drop
+# ![us_sortie_paratrooper-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usc47.png) Paratrooper Drop
 
 ![Cost][1] Cost: 4275
 

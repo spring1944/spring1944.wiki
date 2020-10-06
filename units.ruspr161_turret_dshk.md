@@ -1,4 +1,4 @@
-# [[/unitpics/ruspr161_turret_dshk.png]] DshK Turret
+# ![ruspr161_turret_dshk-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruspr161_turret_dshk.png) DshK Turret
 
 ## Introduction
 

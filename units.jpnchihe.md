@@ -1,4 +1,4 @@
-# [[/unitpics/jpnchihe.png]] Type 1 Chi-He
+# ![jpnchihe-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnchihe.png) Type 1 Chi-He
 
 ## Introduction
 

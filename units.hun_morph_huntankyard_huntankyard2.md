@@ -1,2 +1,2 @@
-# [[/unitpics/huntankyard.png]] 
+# ![hun_morph_huntankyard_huntankyard2-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/huntankyard.png) 
 

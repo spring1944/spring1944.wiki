@@ -1,4 +1,4 @@
-# [[/unitpics/itams_turret_20mm_rear.png]] 20mm Turret
+# ![itams_turret_20mm_rear-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itams_turret_20mm_rear.png) 20mm Turret
 
 ## Introduction
 

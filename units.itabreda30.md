@@ -1,4 +1,4 @@
-# [[/unitpics/itabreda30.png]] Breda 30 Light Machinegun
+# ![itabreda30-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabreda30.png) Breda 30 Light Machinegun
 
 ## Introduction
 

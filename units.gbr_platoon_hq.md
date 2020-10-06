@@ -1,4 +1,4 @@
-# [[/unitpics/gbrrifle.png]] HQ Combat Squad
+# ![gbr_platoon_hq-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrrifle.png) HQ Combat Squad
 
 ![Cost][1] Cost: 800
 

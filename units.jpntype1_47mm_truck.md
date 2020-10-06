@@ -1,4 +1,4 @@
-# [[/unitpics/jpntype1_47mm_truck.png]] Towed Type 1 47mm Gun
+# ![jpntype1_47mm_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype1_47mm_truck.png) Towed Type 1 47mm Gun
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/jpntype1_47mm_stationary.png]] [Deployed Type 1 47mm Gun](units.jpntype1_47mm_stationary)
+![jpntype1_47mm_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype1_47mm_stationary.png) [Deployed Type 1 47mm Gun](units.jpntype1_47mm_stationary)
 

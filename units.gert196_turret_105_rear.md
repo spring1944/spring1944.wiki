@@ -1,4 +1,4 @@
-# [[/unitpics/gert196_turret_105_rear.png]] 105mm Turret
+# ![gert196_turret_105_rear-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gert196_turret_105_rear.png) 105mm Turret
 
 ## Introduction
 

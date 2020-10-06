@@ -1,4 +1,4 @@
-# [[/unitpics/gerflak40_twin_turret.png]] 12.8cm Flak40 Zwilling
+# ![gerflak40_twin_turret-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerflak40_twin_turret.png) 12.8cm Flak40 Zwilling
 
 ## Weapons
 

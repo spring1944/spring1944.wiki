@@ -1,4 +1,4 @@
-# [[/unitpics/hunfortifiedstorage.png]] Fortified Storage Shed
+# ![hunfortifiedstorage-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunfortifiedstorage.png) Fortified Storage Shed
 
 ## Introduction
 

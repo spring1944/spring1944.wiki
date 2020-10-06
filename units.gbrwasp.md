@@ -1,4 +1,4 @@
-# [[/unitpics/gbrwasp.png]] Wasp Mk.II
+# ![gbrwasp-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrwasp.png) Wasp Mk.II
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/hunwm21.png]] Weiss WM-21 SOLYOM
+# ![hunwm21-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunwm21.png) Weiss WM-21 SOLYOM
 
 ## Introduction
 

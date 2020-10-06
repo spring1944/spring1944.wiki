@@ -1,4 +1,4 @@
-# [[/unitpics/usgunyard.png]] Towed Gun Yard
+# ![usgunyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgunyard.png) Towed Gun Yard
 
 ## Introduction
 
@@ -34,25 +34,25 @@ great option to setup a defense line.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/usgunyard.png]] [Self-Propelled Gun Yard](units.usspyard)
+![usspyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgunyard.png) [Self-Propelled Gun Yard](units.usspyard)
 
-[[/unitpics/usgunyard.png]] [Tank Destroyer Yard](units.usspyard1)
+![usspyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgunyard.png) [Tank Destroyer Yard](units.usspyard1)
 
-[[/unitpics/usgunyard.png]] [Long Range Artillery Yard](units.usgunyard2)
+![usgunyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgunyard.png) [Long Range Artillery Yard](units.usgunyard2)
 
 ## Build options
 
 This unit can build the following items:
 
-[[/unitpics/usgmcengvehicle.png]] [CCKW-353 Engineer Vehicle](units.usgmcengvehicle)
+![usgmcengvehicle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmcengvehicle.png) [CCKW-353 Engineer Vehicle](units.usgmcengvehicle)
 
-[[/unitpics/usgmctruck.png]] [GMC 2.5t Truck](units.usgmctruck)
+![usgmctruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmctruck.png) [GMC 2.5t Truck](units.usgmctruck)
 
-[[/unitpics/usm8gun.png]] [75mm M8](units.usm8gun)
+![usm8gun-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm8gun.png) [75mm M8](units.usm8gun)
 
-[[/unitpics/usm5gun_truck.png]] [Towed 3-Inch M5](units.usm5gun_truck)
+![usm5gun_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm5gun_truck.png) [Towed 3-Inch M5](units.usm5gun_truck)
 
-[[/unitpics/usm2gun_truck.png]] [Towed 105mm M2](units.usm2gun_truck)
+![usm2gun_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm2gun_truck.png) [Towed 105mm M2](units.usm2gun_truck)
 
-[[/unitpics/usm1bofors_truck.png]] [Towed 40mm M1 Bofors](units.usm1bofors_truck)
+![usm1bofors_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm1bofors_truck.png) [Towed 40mm M1 Bofors](units.usm1bofors_truck)
 

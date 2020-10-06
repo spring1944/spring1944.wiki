@@ -1,4 +1,4 @@
-# [[/unitpics/ruslct.png]] LCT Mk. 6
+# ![ruslct-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruslct.png) LCT Mk. 6
 
 ## Introduction
 

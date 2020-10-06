@@ -1,4 +1,4 @@
-# [[/unitpics/swetankyard.png]] Heavy Tank Yard
+# ![swetankyard2-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swetankyard.png) Heavy Tank Yard
 
 ## Introduction
 

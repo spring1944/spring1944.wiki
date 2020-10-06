@@ -1,4 +1,4 @@
-# [[/unitpics/gerflak38_truck.png]] Towed 2cm FlaK 38
+# ![gerflak38_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerflak38_truck.png) Towed 2cm FlaK 38
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/gerflak38_stationary.png]] [Deployed 2cm FlaK 38](units.gerflak38_stationary)
+![gerflak38_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerflak38_stationary.png) [Deployed 2cm FlaK 38](units.gerflak38_stationary)
 

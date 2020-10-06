@@ -1,4 +1,4 @@
-# [[/unitpics/usradar.png]] AN/TPS-3 (SCR-602-T8) Light Aircraft Detector
+# ![usradar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usradar.png) AN/TPS-3 (SCR-602-T8) Light Aircraft Detector
 
 ## Introduction
 
@@ -34,13 +34,13 @@ ashes valuable structures.
 
 This unit can build the following items:
 
-[[/unitpics/usl4.png]] [Recon Sortie](units.us_sortie_recon)
+![us_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usl4.png) [Recon Sortie](units.us_sortie_recon)
 
-[[/unitpics/usp51dmustang.png]] [Interceptor Sortie](units.us_sortie_interceptor)
+![us_sortie_interceptor-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usp51dmustang.png) [Interceptor Sortie](units.us_sortie_interceptor)
 
-[[/unitpics/usp47thunderbolt.png]] [Fighter-Bomber Sortie](units.us_sortie_fighter_bomber)
+![us_sortie_fighter_bomber-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usp47thunderbolt.png) [Fighter-Bomber Sortie](units.us_sortie_fighter_bomber)
 
-[[/unitpics/usp51dmustangga.png]] [Attack Sortie](units.us_sortie_attack)
+![us_sortie_attack-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usp51dmustangga.png) [Attack Sortie](units.us_sortie_attack)
 
-[[/unitpics/usc47.png]] [Paratrooper Drop](units.us_sortie_paratrooper)
+![us_sortie_paratrooper-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usc47.png) [Paratrooper Drop](units.us_sortie_paratrooper)
 

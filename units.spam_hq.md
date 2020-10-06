@@ -1,4 +1,4 @@
-# [[/unitpics/gerflakturmg.png]] Flakturm G
+# ![spam_hq-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerflakturmg.png) Flakturm G
 
 ## Introduction
 
@@ -33,45 +33,45 @@ forces.
 
 This unit can build the following items:
 
-[[/unitpics/gbrrifle.png]] [SMLE No.4 Mk I Rifle](units.gbrrifle)
+![gbrrifle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrrifle.png) [SMLE No.4 Mk I Rifle](units.gbrrifle)
 
-[[/unitpics/rusppsh.png]] [PPSh 41 Submachinegun](units.rusppsh)
+![rusppsh-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusppsh.png) [PPSh 41 Submachinegun](units.rusppsh)
 
-[[/unitpics/germg42.png]] [MG42 Machinegun](units.germg42)
+![germg42-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germg42.png) [MG42 Machinegun](units.germg42)
 
-[[/unitpics/usbazooka.png]] [M9A1 Bazooka](units.usbazooka)
+![usbazooka-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usbazooka.png) [M9A1 Bazooka](units.usbazooka)
 
-[[/unitpics/gbrcommando.png]] [Commando](units.gbrcommando)
+![gbrcommando-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrcommando.png) [Commando](units.gbrcommando)
 
-[[/unitpics/gbrstaghound.png]] [T17E2 Staghound AA](units.gbrstaghound)
+![gbrstaghound-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrstaghound.png) [T17E2 Staghound AA](units.gbrstaghound)
 
-[[/unitpics/usflamethrower.png]] [M2 Flamethrower](units.usflamethrower)
+![usflamethrower-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usflamethrower.png) [M2 Flamethrower](units.usflamethrower)
 
-[[/unitpics/gersdkfz250.png]] [Sd.Kfz. 250/9](units.gersdkfz250)
+![gersdkfz250-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersdkfz250.png) [Sd.Kfz. 250/9](units.gersdkfz250)
 
-[[/unitpics/gerpuma.png]] [Sd.Kfz. 234/2 Puma](units.gerpuma)
+![gerpuma-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpuma.png) [Sd.Kfz. 234/2 Puma](units.gerpuma)
 
-[[/unitpics/jpnhago.png]] [Type 95 Ha-Go](units.jpnhago)
+![jpnhago-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhago.png) [Type 95 Ha-Go](units.jpnhago)
 
-[[/unitpics/rusvalentine.png]] [Mk.III Valentine Infantry Tank](units.rusvalentine)
+![rusvalentine-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusvalentine.png) [Mk.III Valentine Infantry Tank](units.rusvalentine)
 
-[[/unitpics/gbrcommando.png]] [Commando](units.gbrcommando)
+![gbrcommando-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrcommando.png) [Commando](units.gbrcommando)
 
-[[/unitpics/itasemovente90.png]] [Semovente da 90/53](units.itasemovente90)
+![itasemovente90-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itasemovente90.png) [Semovente da 90/53](units.itasemovente90)
 
-[[/unitpics/uslvta4.png]] [LVT(A)-4](units.uslvta4)
+![uslvta4-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uslvta4.png) [LVT(A)-4](units.uslvta4)
 
-[[/unitpics/usm7priest.png]] [M7 HMC Priest](units.usm7priest)
+![usm7priest-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm7priest.png) [M7 HMC Priest](units.usm7priest)
 
-[[/unitpics/swestrvm41.png]] [Stridsvagn m/41 SII](units.swestrvm41)
+![swestrvm41-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swestrvm41.png) [Stridsvagn m/41 SII](units.swestrvm41)
 
-[[/unitpics/hunhetzer.png]] [Sd.Kfz. 138/2 JagdPanzer 38 Hetzer](units.hunhetzer)
+![hunhetzer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunhetzer.png) [Sd.Kfz. 138/2 JagdPanzer 38 Hetzer](units.hunhetzer)
 
-[[/unitpics/rusisu152.png]] [ISU-152](units.rusisu152)
+![rusisu152-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusisu152.png) [ISU-152](units.rusisu152)
 
-[[/unitpics/usm4a3105sherman.png]] [M4A3(105) Sherman](units.usm4a3105sherman)
+![usm4a3105sherman-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm4a3105sherman.png) [M4A3(105) Sherman](units.usm4a3105sherman)
 
-[[/unitpics/rust3485.png]] [T-34-85](units.rust3485)
+![rust3485-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust3485.png) [T-34-85](units.rust3485)
 
-[[/unitpics/gertigerii.png]] [PzKpfw VII Koenigstiger Ausf B](units.gertigerii)
+![gertigerii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gertigerii.png) [PzKpfw VII Koenigstiger Ausf B](units.gertigerii)
 

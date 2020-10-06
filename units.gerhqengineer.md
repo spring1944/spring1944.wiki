@@ -1,4 +1,4 @@
-# [[/unitpics/gerhqengineer.png]] Feldpionier
+# ![gerhqengineer-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerhqengineer.png) Feldpionier
 
 ## Introduction
 
@@ -57,23 +57,23 @@ from the first line.
 
 This unit can build the following items:
 
-[[/unitpics/gervehicleyard.png]] [Light Vehicle Yard](units.gervehicleyard)
+![gervehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gervehicleyard.png) [Light Vehicle Yard](units.gervehicleyard)
 
-[[/unitpics/gerbarracks.png]] [Barracks](units.gerbarracks)
+![gerbarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerbarracks.png) [Barracks](units.gerbarracks)
 
-[[/unitpics/gergunyard.png]] [Towed Gun Yard](units.gergunyard)
+![gergunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gergunyard.png) [Towed Gun Yard](units.gergunyard)
 
-[[/unitpics/gerradar.png]] [Freya Air Control Station](units.gerradar)
+![gerradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerradar.png) [Freya Air Control Station](units.gerradar)
 
-[[/unitpics/gerstorage.png]] [Storage Shed](units.gerstorage)
+![gerstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerstorage.png) [Storage Shed](units.gerstorage)
 
-[[/unitpics/geratminesign.png]] [AT Minefield](units.geratminesign)
+![geratminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/geratminesign.png) [AT Minefield](units.geratminesign)
 
-[[/unitpics/gerapminesign.png]] [AP Minefield](units.gerapminesign)
+![gerapminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerapminesign.png) [AP Minefield](units.gerapminesign)
 
-[[/unitpics/gertankobstacle.png]] [Tank Obstacle](units.gertankobstacle)
+![gertankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gertankobstacle.png) [Tank Obstacle](units.gertankobstacle)
 
-[[/unitpics/gerassaultboat.png]] [Rubber Dingy](units.gerassaultboat)
+![gerassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerassaultboat.png) [Rubber Dingy](units.gerassaultboat)
 
-[[/unitpics/gerpontoonraft.png]] [Pontoon Raft](units.gerpontoonraft)
+![gerpontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpontoonraft.png) [Pontoon Raft](units.gerpontoonraft)
 

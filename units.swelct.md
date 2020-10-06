@@ -1,4 +1,4 @@
-# [[/unitpics/swelct.png]] LCT Mk. 6
+# ![swelct-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swelct.png) LCT Mk. 6
 
 ## Introduction
 

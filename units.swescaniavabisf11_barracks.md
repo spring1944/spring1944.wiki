@@ -1,4 +1,4 @@
-# [[/unitpics/swescaniavabisf11.png]] Scania Vabis F11 Truck
+# ![swescaniavabisf11_barracks-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swescaniavabisf11.png) Scania Vabis F11 Truck
 
 ## Introduction
 
@@ -74,5 +74,5 @@ Vehicles are in general faster and stronger than infantry, becoming by themselve
 
 This unit can be converted in the following ones:
 
-[[/unitpics/swebarracks.png]] [Barracks](units.swebarracks)
+![swebarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swebarracks.png) [Barracks](units.swebarracks)
 

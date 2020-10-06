@@ -1,4 +1,4 @@
-# [[/unitpics/sweagm42.png]] 6,5 mm Automatgevär m/42
+# ![sweagm42-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweagm42.png) 6,5 mm Automatgevär m/42
 
 ## Introduction
 

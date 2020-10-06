@@ -1,4 +1,4 @@
-# [[/unitpics/swearholma_turret_40mm_rear.png]] Bofors Turret
+# ![swearholma_turret_40mm_rear-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swearholma_turret_40mm_rear.png) Bofors Turret
 
 ## Introduction
 

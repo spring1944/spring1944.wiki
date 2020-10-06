@@ -1,4 +1,4 @@
-# [[/unitpics/gerpanzerschrek.png]] Panzerschrek RPzB 54
+# ![gerpanzerschrek-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpanzerschrek.png) Panzerschrek RPzB 54
 
 ## Introduction
 

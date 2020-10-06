@@ -1,4 +1,4 @@
-# [[/unitpics/usstorage.png]] Storage Shed
+# ![usstorage-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usstorage.png) Storage Shed
 
 ## Introduction
 
@@ -32,5 +32,5 @@ Of course, this units should be placed as far away as possible of enemy fire.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/usstoragelarge.png]] [Large Storage Shed](units.usstoragelarge)
+![usstoragelarge-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usstoragelarge.png) [Large Storage Shed](units.usstoragelarge)
 

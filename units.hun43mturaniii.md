@@ -1,4 +1,4 @@
-# [[/unitpics/hun43mturaniii.png]] 43.M Turan III
+# ![hun43mturaniii-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun43mturaniii.png) 43.M Turan III
 
 ## Introduction
 

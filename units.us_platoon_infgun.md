@@ -1,4 +1,4 @@
-# [[/unitpics/usm8gun.png]] Pack Howitzer Team
+# ![us_platoon_infgun-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm8gun.png) Pack Howitzer Team
 
 ![Cost][1] Cost: 1290
 

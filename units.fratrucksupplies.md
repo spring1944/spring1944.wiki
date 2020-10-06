@@ -1,4 +1,4 @@
-# [[/unitpics/fratrucksupplies.png]] Unloaded Truck Supplies
+# ![fratrucksupplies-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fratrucksupplies.png) Unloaded Truck Supplies
 
 ## Introduction
 
@@ -31,5 +31,5 @@ Supply spots are always very frafile, so althought they are cheap units, try to 
 
 This unit can be converted in the following ones:
 
-[[/unitpics/fracitroentype45.png]] [Citroen Type 45](units.fracitroentype45)
+![fracitroentype45-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fracitroentype45.png) [Citroen Type 45](units.fracitroentype45)
 

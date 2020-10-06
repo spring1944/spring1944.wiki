@@ -1,4 +1,4 @@
-# [[/unitpics/usvehicleyard.png]] Light Vehicle Yard
+# ![usvehicleyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usvehicleyard.png) Light Vehicle Yard
 
 ## Introduction
 
@@ -36,25 +36,25 @@ infantry scort.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/usvehicleyard.png]] [Light Vehicle & Armour Yard](units.usvehicleyard1)
+![usvehicleyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usvehicleyard.png) [Light Vehicle & Armour Yard](units.usvehicleyard1)
 
 ## Build options
 
 This unit can build the following items:
 
-[[/unitpics/usgmcengvehicle.png]] [CCKW-353 Engineer Vehicle](units.usgmcengvehicle)
+![usgmcengvehicle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmcengvehicle.png) [CCKW-353 Engineer Vehicle](units.usgmcengvehicle)
 
-[[/unitpics/usgmctruck.png]] [GMC 2.5t Truck](units.usgmctruck)
+![usgmctruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmctruck.png) [GMC 2.5t Truck](units.usgmctruck)
 
-[[/unitpics/usm3halftrack.png]] [M3A1 Halftrack](units.usm3halftrack)
+![usm3halftrack-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm3halftrack.png) [M3A1 Halftrack](units.usm3halftrack)
 
-[[/unitpics/usm16mgmc.png]] [M16 MGMC](units.usm16mgmc)
+![usm16mgmc-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm16mgmc.png) [M16 MGMC](units.usm16mgmc)
 
-[[/unitpics/usdukw.png]] [DUKW](units.usdukw)
+![usdukw-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usdukw.png) [DUKW](units.usdukw)
 
-[[/unitpics/usm8greyhound.png]] [M8 Greyhound](units.usm8greyhound)
+![usm8greyhound-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm8greyhound.png) [M8 Greyhound](units.usm8greyhound)
 
-[[/unitpics/usm8scott.png]] [M8 Scott GMC](units.usm8scott)
+![usm8scott-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm8scott.png) [M8 Scott GMC](units.usm8scott)
 
-[[/unitpics/usjeep.png]] [Jeep](units.usjeep)
+![usjeep-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usjeep.png) [Jeep](units.usjeep)
 

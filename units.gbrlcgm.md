@@ -1,4 +1,4 @@
-# [[/unitpics/gbrlcgm.png]] LCG(M)
+# ![gbrlcgm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrlcgm.png) LCG(M)
 
 ## Introduction
 

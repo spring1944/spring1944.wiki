@@ -1,4 +1,4 @@
-# [[/unitpics/sweb17a.png]] SAAB B 17A
+# ![sweb17a-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweb17a.png) SAAB B 17A
 
 ## Introduction
 

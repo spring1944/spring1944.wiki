@@ -1,4 +1,4 @@
-# [[/unitpics/gerflak38_stationary.png]] Deployed 2cm FlaK 38
+# ![gerflak38_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerflak38_stationary.png) Deployed 2cm FlaK 38
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/gerflak38_truck.png]] [Towed 2cm FlaK 38](units.gerflak38_truck)
+![gerflak38_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerflak38_truck.png) [Towed 2cm FlaK 38](units.gerflak38_truck)
 

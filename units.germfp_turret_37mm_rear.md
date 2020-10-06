@@ -1,4 +1,4 @@
-# [[/unitpics/germfp_turret_37mm_rear.png]] 37mm Turret
+# ![germfp_turret_37mm_rear-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germfp_turret_37mm_rear.png) 37mm Turret
 
 ## Introduction
 

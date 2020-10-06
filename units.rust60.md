@@ -1,4 +1,4 @@
-# [[/unitpics/rust60.png]] T-60/M41
+# ![rust60-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust60.png) T-60/M41
 
 ## Introduction
 

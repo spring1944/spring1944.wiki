@@ -1,4 +1,4 @@
-# [[/unitpics/jpntrucksupplies.png]] Unloaded Truck Supplies
+# ![jpntrucksupplies-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntrucksupplies.png) Unloaded Truck Supplies
 
 ## Introduction
 
@@ -31,5 +31,5 @@ Supply spots are always very frafile, so althought they are cheap units, try to 
 
 This unit can be converted in the following ones:
 
-[[/unitpics/jpnisuzutx40.png]] [Type 97 Isuzu TX 40](units.jpnisuzutx40)
+![jpnisuzutx40-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnisuzutx40.png) [Type 97 Isuzu TX 40](units.jpnisuzutx40)
 

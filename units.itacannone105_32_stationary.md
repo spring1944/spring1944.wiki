@@ -1,4 +1,4 @@
-# [[/unitpics/itacannone105_32_stationary.png]] Deployed Cannone da 105/32
+# ![itacannone105_32_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itacannone105_32_stationary.png) Deployed Cannone da 105/32
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/itacannone105_32_truck.png]] [Towed Cannone da 105/32](units.itacannone105_32_truck)
+![itacannone105_32_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itacannone105_32_truck.png) [Towed Cannone da 105/32](units.itacannone105_32_truck)
 

@@ -1,4 +1,4 @@
-# [[/unitpics/rusturret_37mm_rear.png]] 37mm Turret
+# ![rusturret_37mm_rear-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusturret_37mm_rear.png) 37mm Turret
 
 ## Introduction
 

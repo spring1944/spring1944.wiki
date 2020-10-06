@@ -1,4 +1,4 @@
-# [[/unitpics/itamg.png]] Deployed Breda M37 Heavy Machinegun
+# ![itamg_dugin-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamg.png) Deployed Breda M37 Heavy Machinegun
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/itamg.png]] [Breda M37 Heavy Machinegun](units.itamg)
+![itamg-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamg.png) [Breda M37 Heavy Machinegun](units.itamg)
 

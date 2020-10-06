@@ -1,4 +1,4 @@
-# [[/unitpics/gerju87g.png]] Ju-87G-1 Stuka
+# ![gerju87g-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerju87g.png) Ju-87G-1 Stuka
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/germal.png]] Marineartillerieleichter
+# ![germal-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germal.png) Marineartillerieleichter
 
 ## Introduction
 

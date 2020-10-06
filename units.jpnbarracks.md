@@ -1,4 +1,4 @@
-# [[/unitpics/jpnbarracks.png]] Barracks
+# ![jpnbarracks-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnbarracks.png) Barracks
 
 ## Introduction
 
@@ -34,23 +34,23 @@ without infantry support.
 
 This unit can build the following items:
 
-[[/unitpics/jpnhqengineer.png]] [Field](units.jpnhqengineer)
+![jpnhqengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhqengineer.png) [Field](units.jpnhqengineer)
 
-[[/unitpics/jpnrifle.png]] [Arisaka Rifle Platoon](units.jpn_platoon_rifle)
+![jpn_platoon_rifle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnrifle.png) [Arisaka Rifle Platoon](units.jpn_platoon_rifle)
 
-[[/unitpics/jpntype100smg.png]] [Assault Platoon](units.jpn_platoon_assault)
+![jpn_platoon_assault-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype100smg.png) [Assault Platoon](units.jpn_platoon_assault)
 
-[[/unitpics/jpntype99lmg.png]] [Machinegun Squad](units.jpn_platoon_mg)
+![jpn_platoon_mg-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype99lmg.png) [Machinegun Squad](units.jpn_platoon_mg)
 
-[[/unitpics/jpntype3at.png]] [Anti-Tank Squad](units.jpn_platoon_at)
+![jpn_platoon_at-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype3at.png) [Anti-Tank Squad](units.jpn_platoon_at)
 
-[[/unitpics/jpnsniper.png]] [Sniper Team](units.jpn_platoon_sniper)
+![jpn_platoon_sniper-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnsniper.png) [Sniper Team](units.jpn_platoon_sniper)
 
-[[/unitpics/jpnmortar.png]] [Mortar Team](units.jpn_platoon_mortar)
+![jpn_platoon_mortar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnmortar.png) [Mortar Team](units.jpn_platoon_mortar)
 
-[[/unitpics/jpnisuzutx40.png]] [Type 97 Isuzu TX 40](units.jpnisuzutx40)
+![jpnisuzutx40-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnisuzutx40.png) [Type 97 Isuzu TX 40](units.jpnisuzutx40)
 
-[[/unitpics/jpnpontoontruck.png]] [Type 97 Isuzu TX 40 Pontoon Carrier](units.jpnpontoontruck)
+![jpnpontoontruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnpontoontruck.png) [Type 97 Isuzu TX 40 Pontoon Carrier](units.jpnpontoontruck)
 
-[[/unitpics/jpntype4mortar_mobile.png]] [Type 4 200mm Mortar](units.jpntype4mortar_mobile)
+![jpntype4mortar_mobile-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype4mortar_mobile.png) [Type 4 200mm Mortar](units.jpntype4mortar_mobile)
 

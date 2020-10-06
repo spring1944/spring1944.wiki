@@ -1,4 +1,4 @@
-# [[/unitpics/gersdkfz10.png]] SdKfz 10/5
+# ![gersdkfz10-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersdkfz10.png) SdKfz 10/5
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/fralafflyv15r.png]] Laffly V15R
+# ![fralafflyv15r-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fralafflyv15r.png) Laffly V15R
 
 ## Introduction
 

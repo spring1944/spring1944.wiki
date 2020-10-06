@@ -1,4 +1,4 @@
-# [[/unitpics/gerstugiii.png]] SdKfz 142/1 StuG III Ausf. G
+# ![gerstugiii-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerstugiii.png) SdKfz 142/1 StuG III Ausf. G
 
 ## Introduction
 

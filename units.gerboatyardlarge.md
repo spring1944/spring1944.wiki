@@ -1,4 +1,4 @@
-# [[/unitpics/gerboatyard.png]] Large Boat Yard
+# ![gerboatyardlarge-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerboatyard.png) Large Boat Yard
 
 ## Introduction
 
@@ -33,17 +33,17 @@ producing larger ships, with an upgraded armour and weaponry.
 
 This unit can build the following items:
 
-[[/unitpics/gerassaultboat.png]] [Rubber Dingy](units.gerassaultboat)
+![gerassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerassaultboat.png) [Rubber Dingy](units.gerassaultboat)
 
-[[/unitpics/gerpontoonraft.png]] [Pontoon Raft](units.gerpontoonraft)
+![gerpontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpontoonraft.png) [Pontoon Raft](units.gerpontoonraft)
 
-[[/unitpics/gerrboot.png]] [Raumboot](units.gerrboot)
+![gerrboot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerrboot.png) [Raumboot](units.gerrboot)
 
-[[/unitpics/gerschsturmboot.png]] [Schwere Sturmboot 42](units.gerschsturmboot)
+![gerschsturmboot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerschsturmboot.png) [Schwere Sturmboot 42](units.gerschsturmboot)
 
-[[/unitpics/gersboot.png]] [SchnellBoot](units.gersboot)
+![gersboot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersboot.png) [SchnellBoot](units.gersboot)
 
-[[/unitpics/germfp.png]] [Marinefahrprahm](units.germfp)
+![germfp-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germfp.png) [Marinefahrprahm](units.germfp)
 
-[[/unitpics/germal.png]] [Marineartillerieleichter](units.germal)
+![germal-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germal.png) [Marineartillerieleichter](units.germal)
 

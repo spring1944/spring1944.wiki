@@ -1,4 +1,4 @@
-# [[/unitpics/jpntype5nato.png]] Type 5 Na-To
+# ![jpntype5nato-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype5nato.png) Type 5 Na-To
 
 ## Introduction
 

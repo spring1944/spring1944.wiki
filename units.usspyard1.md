@@ -1,4 +1,4 @@
-# [[/unitpics/usgunyard.png]] Tank Destroyer Yard
+# ![usspyard1-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgunyard.png) Tank Destroyer Yard
 
 ## Introduction
 
@@ -35,19 +35,19 @@ quite efficient way to drive out enemy armoured forces from your territory.
 
 This unit can build the following items:
 
-[[/unitpics/usgmcengvehicle.png]] [CCKW-353 Engineer Vehicle](units.usgmcengvehicle)
+![usgmcengvehicle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmcengvehicle.png) [CCKW-353 Engineer Vehicle](units.usgmcengvehicle)
 
-[[/unitpics/usgmctruck.png]] [GMC 2.5t Truck](units.usgmctruck)
+![usgmctruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmctruck.png) [GMC 2.5t Truck](units.usgmctruck)
 
-[[/unitpics/usm8gun.png]] [75mm M8](units.usm8gun)
+![usm8gun-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm8gun.png) [75mm M8](units.usm8gun)
 
-[[/unitpics/usm5gun_truck.png]] [Towed 3-Inch M5](units.usm5gun_truck)
+![usm5gun_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm5gun_truck.png) [Towed 3-Inch M5](units.usm5gun_truck)
 
-[[/unitpics/usm2gun_truck.png]] [Towed 105mm M2](units.usm2gun_truck)
+![usm2gun_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm2gun_truck.png) [Towed 105mm M2](units.usm2gun_truck)
 
-[[/unitpics/usm1bofors_truck.png]] [Towed 40mm M1 Bofors](units.usm1bofors_truck)
+![usm1bofors_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm1bofors_truck.png) [Towed 40mm M1 Bofors](units.usm1bofors_truck)
 
-[[/unitpics/usm10wolverine.png]] [M10 GMC Wolverine](units.usm10wolverine)
+![usm10wolverine-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm10wolverine.png) [M10 GMC Wolverine](units.usm10wolverine)
 
-[[/unitpics/usm36jackson.png]] [M36 GMC Jackson](units.usm36jackson)
+![usm36jackson-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm36jackson.png) [M36 GMC Jackson](units.usm36jackson)
 

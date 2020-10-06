@@ -1,4 +1,4 @@
-# [[/unitpics/gergunyard.png]] Self-Propelled Gun Yard
+# ![gerspyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gergunyard.png) Self-Propelled Gun Yard
 
 ## Introduction
 
@@ -35,21 +35,21 @@ get closer to the enemy base to maximize the accuracy.
 
 This unit can build the following items:
 
-[[/unitpics/gersdkfz9.png]] [Sd.Kfz. 9](units.gersdkfz9)
+![gersdkfz9-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersdkfz9.png) [Sd.Kfz. 9](units.gersdkfz9)
 
-[[/unitpics/geropelblitz.png]] [Opel Blitz](units.geropelblitz)
+![geropelblitz-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/geropelblitz.png) [Opel Blitz](units.geropelblitz)
 
-[[/unitpics/gerleig18.png]] [7.5cm LeIG 18](units.gerleig18)
+![gerleig18-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerleig18.png) [7.5cm LeIG 18](units.gerleig18)
 
-[[/unitpics/gerpak40_truck.png]] [Towed 7.5cm PaK 40](units.gerpak40_truck)
+![gerpak40_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpak40_truck.png) [Towed 7.5cm PaK 40](units.gerpak40_truck)
 
-[[/unitpics/gerlefh18_truck.png]] [Towed 10.5cm LeFH 18M](units.gerlefh18_truck)
+![gerlefh18_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerlefh18_truck.png) [Towed 10.5cm LeFH 18M](units.gerlefh18_truck)
 
-[[/unitpics/gernebelwerfer_truck.png]] [Towed 15cm Nebelwerfer 41](units.gernebelwerfer_truck)
+![gernebelwerfer_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gernebelwerfer_truck.png) [Towed 15cm Nebelwerfer 41](units.gernebelwerfer_truck)
 
-[[/unitpics/gerflak38_truck.png]] [Towed 2cm FlaK 38](units.gerflak38_truck)
+![gerflak38_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerflak38_truck.png) [Towed 2cm FlaK 38](units.gerflak38_truck)
 
-[[/unitpics/gersdkfz10.png]] [SdKfz 10/5](units.gersdkfz10)
+![gersdkfz10-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersdkfz10.png) [SdKfz 10/5](units.gersdkfz10)
 
-[[/unitpics/gerwespe.png]] [SdKfz 124 Wespe](units.gerwespe)
+![gerwespe-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerwespe.png) [SdKfz 124 Wespe](units.gerwespe)
 

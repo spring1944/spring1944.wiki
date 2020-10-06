@@ -1,4 +1,4 @@
-# [[/unitpics/usrifle.png]] M1 Garand Rifle
+# ![usrifle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usrifle.png) M1 Garand Rifle
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/uslcsl_turret_76mm.png]] 3in M7 Turret
+# ![uslcsl_turret_76mm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uslcsl_turret_76mm.png) 3in M7 Turret
 
 ## Introduction
 

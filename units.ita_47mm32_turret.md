@@ -1,4 +1,4 @@
-# [[/unitpics/ita_47mm32_turret.png]] Cannone da 47/32 M35
+# ![ita_47mm32_turret-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ita_47mm32_turret.png) Cannone da 47/32 M35
 
 ## Introduction
 

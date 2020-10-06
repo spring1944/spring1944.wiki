@@ -1,4 +1,4 @@
-# [[/unitpics/russu76.png]] SU-76
+# ![russu76-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russu76.png) SU-76
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/gerlefh18_truck.png]] Towed 10.5cm LeFH 18M
+# ![gerlefh18_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerlefh18_truck.png) Towed 10.5cm LeFH 18M
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/gerlefh18_stationary.png]] [Deployed 10.5cm LeFH 18M](units.gerlefh18_stationary)
+![gerlefh18_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerlefh18_stationary.png) [Deployed 10.5cm LeFH 18M](units.gerlefh18_stationary)
 

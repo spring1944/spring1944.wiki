@@ -1,4 +1,4 @@
-# [[/unitpics/gertankyard.png]] Tank Yard
+# ![gertankyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gertankyard.png) Tank Yard
 
 ## Introduction
 
@@ -35,21 +35,21 @@ forces.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/gertankyard.png]] [Advanced Tank Yard](units.gertankyard1)
+![gertankyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gertankyard.png) [Advanced Tank Yard](units.gertankyard1)
 
-[[/unitpics/gertankyard.png]] [Heavy Tank Yard](units.gertankyard2)
+![gertankyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gertankyard.png) [Heavy Tank Yard](units.gertankyard2)
 
 ## Build options
 
 This unit can build the following items:
 
-[[/unitpics/gersdkfz9.png]] [Sd.Kfz. 9](units.gersdkfz9)
+![gersdkfz9-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersdkfz9.png) [Sd.Kfz. 9](units.gersdkfz9)
 
-[[/unitpics/gerpanzeriii.png]] [PzKpfw III Ausf L](units.gerpanzeriii)
+![gerpanzeriii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpanzeriii.png) [PzKpfw III Ausf L](units.gerpanzeriii)
 
-[[/unitpics/gerstugiii.png]] [SdKfz 142/1 StuG III Ausf. G](units.gerstugiii)
+![gerstugiii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerstugiii.png) [SdKfz 142/1 StuG III Ausf. G](units.gerstugiii)
 
-[[/unitpics/gerpanzeriv.png]] [PzKpfw IV Ausf H](units.gerpanzeriv)
+![gerpanzeriv-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpanzeriv.png) [PzKpfw IV Ausf H](units.gerpanzeriv)
 
-[[/unitpics/gertiger.png]] [PzKpfw VI Tiger Ausf E](units.gertiger)
+![gertiger-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gertiger.png) [PzKpfw VI Tiger Ausf E](units.gertiger)
 

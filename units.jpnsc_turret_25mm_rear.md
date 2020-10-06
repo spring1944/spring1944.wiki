@@ -1,4 +1,4 @@
-# [[/unitpics/jpnsc_turret_25mm_rear.png]] SC 25mm Turret
+# ![jpnsc_turret_25mm_rear-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnsc_turret_25mm_rear.png) SC 25mm Turret
 
 ## Introduction
 

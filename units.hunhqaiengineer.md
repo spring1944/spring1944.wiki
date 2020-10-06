@@ -1,4 +1,4 @@
-# [[/unitpics/hunengineer.png]] Engineer
+# ![hunhqaiengineer-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunengineer.png) Engineer
 
 ## Introduction
 
@@ -57,35 +57,35 @@ from the first line.
 
 This unit can build the following items:
 
-[[/unitpics/hunvehicleyard.png]] [Light Vehicle Yard](units.hunvehicleyard)
+![hunvehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunvehicleyard.png) [Light Vehicle Yard](units.hunvehicleyard)
 
-[[/unitpics/hunvehicleyard.png]] [Light Vehicle & Armour Yard](units.hunvehicleyard1)
+![hunvehicleyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunvehicleyard.png) [Light Vehicle & Armour Yard](units.hunvehicleyard1)
 
-[[/unitpics/hunbarracks.png]] [Barracks](units.hunbarracks)
+![hunbarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunbarracks.png) [Barracks](units.hunbarracks)
 
-[[/unitpics/hungunyard.png]] [Towed Gun Yard](units.hungunyard)
+![hungunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hungunyard.png) [Towed Gun Yard](units.hungunyard)
 
-[[/unitpics/hungunyard.png]] [Self-Propelled Gun Yard](units.hunspyard)
+![hunspyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hungunyard.png) [Self-Propelled Gun Yard](units.hunspyard)
 
-[[/unitpics/hungunyard.png]] [Tank Destroyer Yard](units.hunspyard1)
+![hunspyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hungunyard.png) [Tank Destroyer Yard](units.hunspyard1)
 
-[[/unitpics/huntankyard.png]] [Tank Yard](units.huntankyard)
+![huntankyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/huntankyard.png) [Tank Yard](units.huntankyard)
 
-[[/unitpics/huntankyard.png]] [Advanced Tank Yard](units.huntankyard1)
+![huntankyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/huntankyard.png) [Advanced Tank Yard](units.huntankyard1)
 
-[[/unitpics/huntankyard.png]] [Heavy Tank Yard](units.huntankyard2)
+![huntankyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/huntankyard.png) [Heavy Tank Yard](units.huntankyard2)
 
-[[/unitpics/hunradar.png]] [SAS Air Control Station](units.hunradar)
+![hunradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunradar.png) [SAS Air Control Station](units.hunradar)
 
-[[/unitpics/hunstorage.png]] [Storage Shed](units.hunstorage)
+![hunstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunstorage.png) [Storage Shed](units.hunstorage)
 
-[[/unitpics/hunatminesign.png]] [AT Minefield](units.hunatminesign)
+![hunatminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunatminesign.png) [AT Minefield](units.hunatminesign)
 
-[[/unitpics/hunapminesign.png]] [AP Minefield](units.hunapminesign)
+![hunapminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunapminesign.png) [AP Minefield](units.hunapminesign)
 
-[[/unitpics/huntankobstacle.png]] [Tank Obstacle](units.huntankobstacle)
+![huntankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/huntankobstacle.png) [Tank Obstacle](units.huntankobstacle)
 
-[[/unitpics/hunassaultboat.png]] [Rubber Dingy](units.hunassaultboat)
+![hunassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunassaultboat.png) [Rubber Dingy](units.hunassaultboat)
 
-[[/unitpics/hunpontoonraft.png]] [Pontoon Raft](units.hunpontoonraft)
+![hunpontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpontoonraft.png) [Pontoon Raft](units.hunpontoonraft)
 

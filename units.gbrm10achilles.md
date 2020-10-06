@@ -1,4 +1,4 @@
-# [[/unitpics/gbrm10achilles.png]] 17pdr SP Achilles Ic
+# ![gbrm10achilles-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrm10achilles.png) 17pdr SP Achilles Ic
 
 ## Introduction
 

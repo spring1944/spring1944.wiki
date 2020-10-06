@@ -1,4 +1,4 @@
-# [[/unitpics/russandbagmg.png]] Maxim PM 1910 Heavy Machinegun
+# ![rusmaxim-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russandbagmg.png) Maxim PM 1910 Heavy Machinegun
 
 ## Introduction
 
@@ -59,5 +59,5 @@ On the other hand, this unit is not able to damage structures or vehicles
 
 This unit can be converted in the following ones:
 
-[[/unitpics/russandbagmg.png]] [Deployed Maxim PM 1910 Heavy Machinegun](units.rusmaxim_sandbag)
+![rusmaxim_sandbag-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russandbagmg.png) [Deployed Maxim PM 1910 Heavy Machinegun](units.rusmaxim_sandbag)
 

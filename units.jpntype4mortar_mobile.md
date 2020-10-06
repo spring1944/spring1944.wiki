@@ -1,4 +1,4 @@
-# [[/unitpics/jpntype4mortar_mobile.png]] Type 4 200mm Mortar
+# ![jpntype4mortar_mobile-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype4mortar_mobile.png) Type 4 200mm Mortar
 
 ## Introduction
 
@@ -64,5 +64,5 @@ Watch out, mortars are ammo hungry! They can eventually drain your storages...
 
 This unit can be converted in the following ones:
 
-[[/unitpics/jpntype4mortar_stationary.png]] [Type 4 200mm Mortar](units.jpntype4mortar_stationary)
+![jpntype4mortar_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype4mortar_stationary.png) [Type 4 200mm Mortar](units.jpntype4mortar_stationary)
 

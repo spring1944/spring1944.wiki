@@ -1,4 +1,4 @@
-# [[/unitpics/uslcsl.png]] LCS(L) Mk. 3
+# ![uslcsl-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uslcsl.png) LCS(L) Mk. 3
 
 ## Introduction
 

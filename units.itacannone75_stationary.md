@@ -1,4 +1,4 @@
-# [[/unitpics/itacannone75_stationary.png]] Towed Cannone da 75/32
+# ![itacannone75_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itacannone75_stationary.png) Towed Cannone da 75/32
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/itacannone75_truck.png]] [Towed Cannone da 75/32](units.itacannone75_truck)
+![itacannone75_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itacannone75_truck.png) [Towed Cannone da 75/32](units.itacannone75_truck)
 

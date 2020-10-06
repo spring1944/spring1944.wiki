@@ -1,4 +1,4 @@
-# [[/unitpics/itabreda61.png]] Breda tipo 61
+# ![itabreda61-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabreda61.png) Breda tipo 61
 
 ## Introduction
 
@@ -77,9 +77,9 @@ significantly expensive and vulnerable, keep it safe!
 
 This unit can build the following items:
 
-[[/unitpics/itaatminesign.png]] [AT Minefield](units.itaatminesign)
+![itaatminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaatminesign.png) [AT Minefield](units.itaatminesign)
 
-[[/unitpics/itaapminesign.png]] [AP Minefield](units.itaapminesign)
+![itaapminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaapminesign.png) [AP Minefield](units.itaapminesign)
 
-[[/unitpics/itatankobstacle.png]] [Tank Obstacle](units.itatankobstacle)
+![itatankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itatankobstacle.png) [Tank Obstacle](units.itatankobstacle)
 

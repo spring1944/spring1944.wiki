@@ -1,4 +1,4 @@
-# [[/unitpics/swescaniavabisf11.png]] Scania Vabis F11 Truck
+# ![swescaniavabisf11-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swescaniavabisf11.png) Scania Vabis F11 Truck
 
 ## Introduction
 
@@ -76,5 +76,5 @@ resupply ammo. To resupply units, this truck should be deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/swetrucksupplies.png]] [Unloaded Truck Supplies](units.swetrucksupplies)
+![swetrucksupplies-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swetrucksupplies.png) [Unloaded Truck Supplies](units.swetrucksupplies)
 

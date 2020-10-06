@@ -1,4 +1,4 @@
-# [[/unitpics/hunboatyard.png]] Boat Yard
+# ![hunboatyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunboatyard.png) Boat Yard
 
 ## Introduction
 
@@ -32,21 +32,21 @@ If you want to battle at sea, you need one of this shipyards.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/hunboatyard.png]] [Large Boat Yard](units.hunboatyardlarge)
+![hunboatyardlarge-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunboatyard.png) [Large Boat Yard](units.hunboatyardlarge)
 
 ## Build options
 
 This unit can build the following items:
 
-[[/unitpics/hunassaultboat.png]] [Rubber Dingy](units.hunassaultboat)
+![hunassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunassaultboat.png) [Rubber Dingy](units.hunassaultboat)
 
-[[/unitpics/hunpontoonraft.png]] [Pontoon Raft](units.hunpontoonraft)
+![hunpontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpontoonraft.png) [Pontoon Raft](units.hunpontoonraft)
 
-[[/unitpics/hunpam21.png]] [PAM-21](units.hunpam21)
+![hunpam21-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpam21.png) [PAM-21](units.hunpam21)
 
-[[/unitpics/hunpm.png]] [PM1](units.hunpm)
+![hunpm-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpm.png) [PM1](units.hunpm)
 
-[[/unitpics/hungunboat.png]] [Armored river gunboat](units.hungunboat)
+![hungunboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hungunboat.png) [Armored river gunboat](units.hungunboat)
 
-[[/unitpics/hunschsturmboot.png]] [Schwere Sturmboot 42](units.hunschsturmboot)
+![hunschsturmboot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunschsturmboot.png) [Schwere Sturmboot 42](units.hunschsturmboot)
 

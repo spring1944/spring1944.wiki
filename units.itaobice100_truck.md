@@ -1,4 +1,4 @@
-# [[/unitpics/itaobice100_truck.png]] Towed Obice da 100/22
+# ![itaobice100_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaobice100_truck.png) Towed Obice da 100/22
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/itaobice100_stationary.png]] [Deployed Obice da 100/22](units.itaobice100_stationary)
+![itaobice100_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaobice100_stationary.png) [Deployed Obice da 100/22](units.itaobice100_stationary)
 

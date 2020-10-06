@@ -1,4 +1,4 @@
-# [[/unitpics/gbrhorsa.png]] Glider-Borne Infantry Sortie
+# ![gbr_sortie_glider_horsa-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrhorsa.png) Glider-Borne Infantry Sortie
 
 ![Cost][1] Cost: 5625
 

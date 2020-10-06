@@ -1,4 +1,4 @@
-# [[/unitpics/jpnkami.png]] Type 2 Ka-Mi
+# ![jpnkami-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnkami.png) Type 2 Ka-Mi
 
 ## Introduction
 

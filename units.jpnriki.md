@@ -1,4 +1,4 @@
-# [[/unitpics/jpnriki.png]] Type 95 Crane Vehicle Ri-Ki
+# ![jpnriki-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnriki.png) Type 95 Crane Vehicle Ri-Ki
 
 ## Introduction
 
@@ -77,19 +77,19 @@ significantly expensive and vulnerable, keep it safe!
 
 This unit can build the following items:
 
-[[/unitpics/jpnbarracks.png]] [Barracks](units.jpnbarracks)
+![jpnbarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnbarracks.png) [Barracks](units.jpnbarracks)
 
-[[/unitpics/jpngunyard.png]] [Towed Gun Yard](units.jpngunyard)
+![jpngunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpngunyard.png) [Towed Gun Yard](units.jpngunyard)
 
-[[/unitpics/jpnvehicleyard.png]] [Light Vehicle Yard](units.jpnvehicleyard)
+![jpnvehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnvehicleyard.png) [Light Vehicle Yard](units.jpnvehicleyard)
 
-[[/unitpics/jpnradar.png]] [Type 1 Model 2 'Mobile Matress' Radar](units.jpnradar)
+![jpnradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnradar.png) [Type 1 Model 2 'Mobile Matress' Radar](units.jpnradar)
 
-[[/unitpics/jpntankyard.png]] [Tank Yard](units.jpntankyard)
+![jpntankyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntankyard.png) [Tank Yard](units.jpntankyard)
 
-[[/unitpics/jpnstorage.png]] [Storage Shed](units.jpnstorage)
+![jpnstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnstorage.png) [Storage Shed](units.jpnstorage)
 
-[[/unitpics/jpnsupplydepot.png]] [Large Supply Depot](units.jpnsupplydepot)
+![jpnsupplydepot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnsupplydepot.png) [Large Supply Depot](units.jpnsupplydepot)
 
-[[/unitpics/jpntankobstacle.png]] [Tank Obstacle](units.jpntankobstacle)
+![jpntankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntankobstacle.png) [Tank Obstacle](units.jpntankobstacle)
 

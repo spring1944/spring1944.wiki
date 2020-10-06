@@ -1,4 +1,4 @@
-# [[/unitpics/gbrbedfordtruck.png]] Bedford QL
+# ![gbrbedfordtruck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbedfordtruck.png) Bedford QL
 
 ## Introduction
 
@@ -76,5 +76,5 @@ resupply ammo. To resupply units, this truck should be deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/gbrtrucksupplies.png]] [Unloaded Truck Supplies](units.gbrtrucksupplies)
+![gbrtrucksupplies-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrtrucksupplies.png) [Unloaded Truck Supplies](units.gbrtrucksupplies)
 

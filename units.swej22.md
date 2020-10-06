@@ -1,4 +1,4 @@
-# [[/unitpics/swej22.png]] FFVS J 22B
+# ![swej22-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swej22.png) FFVS J 22B
 
 ## Introduction
 

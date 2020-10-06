@@ -1,4 +1,4 @@
-# [[/unitpics/swesupplydepot.png]] Large Supply Depot
+# ![swesupplydepot-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swesupplydepot.png) Large Supply Depot
 
 ## Introduction
 
@@ -35,7 +35,7 @@ safely resupply your first combat line.
 
 This unit can build the following items:
 
-[[/unitpics/swescaniavabisf11.png]] [Scania Vabis F11 Truck](units.swescaniavabisf11)
+![swescaniavabisf11-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swescaniavabisf11.png) [Scania Vabis F11 Truck](units.swescaniavabisf11)
 
-[[/unitpics/swetgbilm42.png]] [Terrängbil m/42 KP](units.swetgbilm42)
+![swetgbilm42-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swetgbilm42.png) [Terrängbil m/42 KP](units.swetgbilm42)
 

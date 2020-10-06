@@ -1,4 +1,4 @@
-# [[/unitpics/russupplytruck.png]] ZiS-5 Supply Storage Truck
+# ![russupplytruck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russupplytruck.png) ZiS-5 Supply Storage Truck
 
 ## Introduction
 
@@ -74,5 +74,5 @@ Vehicles are in general faster and stronger than infantry, becoming by themselve
 
 This unit can be converted in the following ones:
 
-[[/unitpics/russtorage.png]] [Storage Shed](units.russtorage)
+![russtorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russtorage.png) [Storage Shed](units.russtorage)
 

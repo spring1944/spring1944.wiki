@@ -1,4 +1,4 @@
-# [[/unitpics/gbr45ingun_stationary.png]] Deployed BL 4.5 inch Medium Gun
+# ![gbr45ingun_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbr45ingun_stationary.png) Deployed BL 4.5 inch Medium Gun
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/gbr45ingun_truck.png]] [Towed BL 4.5 inch Medium Gun](units.gbr45ingun_truck)
+![gbr45ingun_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbr45ingun_truck.png) [Towed BL 4.5 inch Medium Gun](units.gbr45ingun_truck)
 

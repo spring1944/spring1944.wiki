@@ -1,4 +1,4 @@
-# [[/unitpics/itam37.png]] Machinegun Squad
+# ![ita_platoon_mg-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itam37.png) Machinegun Squad
 
 ![Cost][1] Cost: 1160
 

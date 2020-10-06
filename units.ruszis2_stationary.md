@@ -1,4 +1,4 @@
-# [[/unitpics/ruszis2_stationary.png]] Deployed 57mm ZiS-2
+# ![ruszis2_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis2_stationary.png) Deployed 57mm ZiS-2
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/ruszis2_truck.png]] [Towed 57mm ZiS-2](units.ruszis2_truck)
+![ruszis2_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis2_truck.png) [Towed 57mm ZiS-2](units.ruszis2_truck)
 

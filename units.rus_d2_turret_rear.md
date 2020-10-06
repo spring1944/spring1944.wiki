@@ -1,4 +1,4 @@
-# [[/unitpics/rus_d2_turret_rear.png]] 76.2mm mod. 1902/30
+# ![rus_d2_turret_rear-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rus_d2_turret_rear.png) 76.2mm mod. 1902/30
 
 ## Introduction
 

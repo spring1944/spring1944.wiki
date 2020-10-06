@@ -1,4 +1,4 @@
-# [[/unitpics/itafiatcr42.png]] Light Ground-Attack Sortie
+# ![ita_sortie_light_attack-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itafiatcr42.png) Light Ground-Attack Sortie
 
 ![Cost][1] Cost: 2800
 

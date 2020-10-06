@@ -1,4 +1,4 @@
-# [[/unitpics/gbr45ingun_truck.png]] Towed BL 4.5 inch Medium Gun
+# ![gbr45ingun_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbr45ingun_truck.png) Towed BL 4.5 inch Medium Gun
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/gbr45ingun_stationary.png]] [Deployed BL 4.5 inch Medium Gun](units.gbr45ingun_stationary)
+![gbr45ingun_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbr45ingun_stationary.png) [Deployed BL 4.5 inch Medium Gun](units.gbr45ingun_stationary)
 

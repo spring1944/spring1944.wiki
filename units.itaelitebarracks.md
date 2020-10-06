@@ -1,4 +1,4 @@
-# [[/unitpics/itabarracks.png]] Barracks
+# ![itaelitebarracks-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabarracks.png) Barracks
 
 ## Introduction
 
@@ -34,27 +34,27 @@ without infantry support.
 
 This unit can build the following items:
 
-[[/unitpics/itahqengineer.png]] [Field Engineer](units.itahqengineer)
+![itahqengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itahqengineer.png) [Field Engineer](units.itahqengineer)
 
-[[/unitpics/itarifle.png]] [Carcano Rifle Platoon](units.ita_platoon_rifle)
+![ita_platoon_rifle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itarifle.png) [Carcano Rifle Platoon](units.ita_platoon_rifle)
 
-[[/unitpics/itam38.png]] [Assault Platoon](units.ita_platoon_assault)
+![ita_platoon_assault-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itam38.png) [Assault Platoon](units.ita_platoon_assault)
 
-[[/unitpics/itam37.png]] [Machinegun Squad](units.ita_platoon_mg)
+![ita_platoon_mg-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itam37.png) [Machinegun Squad](units.ita_platoon_mg)
 
-[[/unitpics/itapanzerfaust.png]] [Anti-Tank Squad](units.ita_platoon_at)
+![ita_platoon_at-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itapanzerfaust.png) [Anti-Tank Squad](units.ita_platoon_at)
 
-[[/unitpics/itasniper.png]] [Sniper Team](units.ita_platoon_sniper)
+![ita_platoon_sniper-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itasniper.png) [Sniper Team](units.ita_platoon_sniper)
 
-[[/unitpics/itamortar.png]] [Mortar Team](units.ita_platoon_mortar)
+![ita_platoon_mortar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamortar.png) [Mortar Team](units.ita_platoon_mortar)
 
-[[/unitpics/itaalpini.png]] [Alpini Mountain Division](units.ita_platoon_alpini)
+![ita_platoon_alpini-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaalpini.png) [Alpini Mountain Division](units.ita_platoon_alpini)
 
-[[/unitpics/itabersaglieri.png]] [Bersaglieri Combat Platoon](units.ita_platoon_bersaglieri)
+![ita_platoon_bersaglieri-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabersaglieri.png) [Bersaglieri Combat Platoon](units.ita_platoon_bersaglieri)
 
-[[/unitpics/itafiat626.png]] [Fiat 626](units.itafiat626)
+![itafiat626-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itafiat626.png) [Fiat 626](units.itafiat626)
 
-[[/unitpics/itacannone65.png]] [Infantry Gun Team](units.ita_platoon_infgun)
+![ita_platoon_infgun-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itacannone65.png) [Infantry Gun Team](units.ita_platoon_infgun)
 
-[[/unitpics/itapontoontruck.png]] [Fiat 626 Pontoon Carrier](units.itapontoontruck)
+![itapontoontruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itapontoontruck.png) [Fiat 626 Pontoon Carrier](units.itapontoontruck)
 

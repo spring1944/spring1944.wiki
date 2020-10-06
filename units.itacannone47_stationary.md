@@ -1,4 +1,4 @@
-# [[/unitpics/itacannone47_stationary.png]] Deployed Cannone da 47/32
+# ![itacannone47_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itacannone47_stationary.png) Deployed Cannone da 47/32
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/itacannone47_truck.png]] [Towed Cannone da 47/32](units.itacannone47_truck)
+![itacannone47_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itacannone47_truck.png) [Towed Cannone da 47/32](units.itacannone47_truck)
 

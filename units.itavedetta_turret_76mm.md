@@ -1,4 +1,4 @@
-# [[/unitpics/itavedetta_turret_76mm.png]] 76mm Turret
+# ![itavedetta_turret_76mm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itavedetta_turret_76mm.png) 76mm Turret
 
 ## Introduction
 

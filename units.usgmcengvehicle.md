@@ -1,4 +1,4 @@
-# [[/unitpics/usgmcengvehicle.png]] CCKW-353 Engineer Vehicle
+# ![usgmcengvehicle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmcengvehicle.png) CCKW-353 Engineer Vehicle
 
 ## Introduction
 
@@ -77,19 +77,19 @@ significantly expensive and vulnerable, keep it safe!
 
 This unit can build the following items:
 
-[[/unitpics/usbarracks.png]] [Barracks](units.usbarracks)
+![usbarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usbarracks.png) [Barracks](units.usbarracks)
 
-[[/unitpics/usgunyard.png]] [Towed Gun Yard](units.usgunyard)
+![usgunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgunyard.png) [Towed Gun Yard](units.usgunyard)
 
-[[/unitpics/usvehicleyard.png]] [Light Vehicle Yard](units.usvehicleyard)
+![usvehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usvehicleyard.png) [Light Vehicle Yard](units.usvehicleyard)
 
-[[/unitpics/usradar.png]] [AN/TPS-3 (SCR-602-T8) Light Aircraft Detector](units.usradar)
+![usradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usradar.png) [AN/TPS-3 (SCR-602-T8) Light Aircraft Detector](units.usradar)
 
-[[/unitpics/ustankyard.png]] [Tank Yard](units.ustankyard)
+![ustankyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ustankyard.png) [Tank Yard](units.ustankyard)
 
-[[/unitpics/usstorage.png]] [Storage Shed](units.usstorage)
+![usstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usstorage.png) [Storage Shed](units.usstorage)
 
-[[/unitpics/ussupplydepot.png]] [Large Supply Depot](units.ussupplydepot)
+![ussupplydepot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ussupplydepot.png) [Large Supply Depot](units.ussupplydepot)
 
-[[/unitpics/ustankobstacle.png]] [Tank Obstacle](units.ustankobstacle)
+![ustankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ustankobstacle.png) [Tank Obstacle](units.ustankobstacle)
 

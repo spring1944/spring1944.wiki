@@ -1,4 +1,4 @@
-# [[/unitpics/hunme210_bomber.png]] Me 210Ca-1 gyorsbombázó
+# ![hunme210_bomber-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunme210_bomber.png) Me 210Ca-1 gyorsbombázó
 
 ## Introduction
 

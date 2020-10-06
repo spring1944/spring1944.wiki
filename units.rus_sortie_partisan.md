@@ -1,4 +1,4 @@
-# [[/unitpics/ruspo2partisan.png]] Partisan Supply Drop Sortie
+# ![rus_sortie_partisan-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruspo2partisan.png) Partisan Supply Drop Sortie
 
 ![Cost][1] Cost: 500
 

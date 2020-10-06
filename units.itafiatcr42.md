@@ -1,4 +1,4 @@
-# [[/unitpics/itafiatcr42.png]] Fiat CR.42 Falco
+# ![itafiatcr42-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itafiatcr42.png) Fiat CR.42 Falco
 
 ## Introduction
 

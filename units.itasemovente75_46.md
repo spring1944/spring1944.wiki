@@ -1,4 +1,4 @@
-# [[/unitpics/itasemovente75_46.png]] Semovente da 75/46
+# ![itasemovente75_46-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itasemovente75_46.png) Semovente da 75/46
 
 ## Introduction
 

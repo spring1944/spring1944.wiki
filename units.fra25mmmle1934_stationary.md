@@ -1,4 +1,4 @@
-# [[/unitpics/fra25mmmle1934_stationary.png]] Deployed Canon léger de 25 antichar SA-L modèle 1934
+# ![fra25mmmle1934_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fra25mmmle1934_stationary.png) Deployed Canon léger de 25 antichar SA-L modèle 1934
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/fra25mmmle1934_truck.png]] [Towed Canon léger de 25 antichar SA-L modèle 1934](units.fra25mmmle1934_truck)
+![fra25mmmle1934_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fra25mmmle1934_truck.png) [Towed Canon léger de 25 antichar SA-L modèle 1934](units.fra25mmmle1934_truck)
 

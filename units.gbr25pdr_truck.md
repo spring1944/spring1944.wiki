@@ -1,4 +1,4 @@
-# [[/unitpics/gbr25pdr_truck.png]] Towed Q.F. 25 Pounder
+# ![gbr25pdr_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbr25pdr_truck.png) Towed Q.F. 25 Pounder
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/gbr25pdr_stationary.png]] [Deployed Q.F. 25 Pounder](units.gbr25pdr_stationary)
+![gbr25pdr_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbr25pdr_stationary.png) [Deployed Q.F. 25 Pounder](units.gbr25pdr_stationary)
 

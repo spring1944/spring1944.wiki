@@ -1,4 +1,4 @@
-# [[/unitpics/ussc.png]] SC-497 Submarine Chaser
+# ![ussc-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ussc.png) SC-497 Submarine Chaser
 
 ## Introduction
 

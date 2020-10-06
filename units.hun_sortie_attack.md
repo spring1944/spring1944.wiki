@@ -1,4 +1,4 @@
-# [[/unitpics/hunme210_bomber.png]] Attack sortie
+# ![hun_sortie_attack-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunme210_bomber.png) Attack sortie
 
 ![Cost][1] Cost: 6270
 

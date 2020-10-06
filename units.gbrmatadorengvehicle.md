@@ -1,4 +1,4 @@
-# [[/unitpics/gbrmatadorengvehicle.png]] AEC Matador w/Coles Crane
+# ![gbrmatadorengvehicle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrmatadorengvehicle.png) AEC Matador w/Coles Crane
 
 ## Introduction
 
@@ -77,19 +77,19 @@ significantly expensive and vulnerable, keep it safe!
 
 This unit can build the following items:
 
-[[/unitpics/gbrbarracks.png]] [Barracks](units.gbrbarracks)
+![gbrbarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbarracks.png) [Barracks](units.gbrbarracks)
 
-[[/unitpics/gbrgunyard.png]] [Towed Gun Yard](units.gbrgunyard)
+![gbrgunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrgunyard.png) [Towed Gun Yard](units.gbrgunyard)
 
-[[/unitpics/gbrvehicleyard.png]] [Light Vehicle Yard](units.gbrvehicleyard)
+![gbrvehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrvehicleyard.png) [Light Vehicle Yard](units.gbrvehicleyard)
 
-[[/unitpics/gbrradar.png]] [AA No4 Mk3(P) Light Warning Set](units.gbrradar)
+![gbrradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrradar.png) [AA No4 Mk3(P) Light Warning Set](units.gbrradar)
 
-[[/unitpics/gbrtankyard.png]] [Tank Yard](units.gbrtankyard)
+![gbrtankyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrtankyard.png) [Tank Yard](units.gbrtankyard)
 
-[[/unitpics/gbrstorage.png]] [Storage Shed](units.gbrstorage)
+![gbrstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrstorage.png) [Storage Shed](units.gbrstorage)
 
-[[/unitpics/gbrsupplydepot.png]] [Large Supply Depot](units.gbrsupplydepot)
+![gbrsupplydepot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrsupplydepot.png) [Large Supply Depot](units.gbrsupplydepot)
 
-[[/unitpics/gbrtankobstacle.png]] [Tank Obstacle](units.gbrtankobstacle)
+![gbrtankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrtankobstacle.png) [Tank Obstacle](units.gbrtankobstacle)
 

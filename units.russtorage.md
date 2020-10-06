@@ -1,4 +1,4 @@
-# [[/unitpics/russtorage.png]] Storage Shed
+# ![russtorage-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russtorage.png) Storage Shed
 
 ## Introduction
 
@@ -32,5 +32,5 @@ Of course, this units should be placed as far away as possible of enemy fire.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/russupplytruck.png]] [ZiS-5 Supply Storage Truck](units.russupplytruck)
+![russupplytruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russupplytruck.png) [ZiS-5 Supply Storage Truck](units.russupplytruck)
 

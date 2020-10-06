@@ -1,4 +1,4 @@
-# [[/unitpics/itam38.png]] MAB38 Submachinegun
+# ![itam38-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itam38.png) MAB38 Submachinegun
 
 ## Introduction
 

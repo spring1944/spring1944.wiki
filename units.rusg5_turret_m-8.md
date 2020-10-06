@@ -1,4 +1,4 @@
-# [[/unitpics/rusg5_turret_m-8.png]] M-8 Turret
+# ![rusg5_turret_m-8-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusg5_turret_m-8.png) M-8 Turret
 
 ## Introduction
 

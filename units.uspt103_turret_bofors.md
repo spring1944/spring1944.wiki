@@ -1,4 +1,4 @@
-# [[/unitpics/uspt103_turret_bofors.png]] 40mm Bofors Turret
+# ![uspt103_turret_bofors-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uspt103_turret_bofors.png) 40mm Bofors Turret
 
 ## Introduction
 

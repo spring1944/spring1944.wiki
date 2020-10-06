@@ -1,4 +1,4 @@
-# [[/unitpics/rusengineer.png]] Engineer
+# ![rusengineer-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusengineer.png) Engineer
 
 ## Introduction
 
@@ -57,21 +57,21 @@ from the first line.
 
 This unit can build the following items:
 
-[[/unitpics/rusvehicleyard.png]] [Light Vehicle Yard](units.rusvehicleyard)
+![rusvehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusvehicleyard.png) [Light Vehicle Yard](units.rusvehicleyard)
 
-[[/unitpics/rusgunyard.png]] [Towed Gun Yard](units.rusgunyard)
+![rusgunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusgunyard.png) [Towed Gun Yard](units.rusgunyard)
 
-[[/unitpics/rusradar.png]] [RUS-2 Air Control Station](units.rusradar)
+![rusradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusradar.png) [RUS-2 Air Control Station](units.rusradar)
 
-[[/unitpics/rusapminesign.png]] [AP Minefield](units.rusapminesign)
+![rusapminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusapminesign.png) [AP Minefield](units.rusapminesign)
 
-[[/unitpics/rusatminesign.png]] [AT Minefield](units.rusatminesign)
+![rusatminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusatminesign.png) [AT Minefield](units.rusatminesign)
 
-[[/unitpics/rustankobstacle.png]] [Tank Obstacle](units.rustankobstacle)
+![rustankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rustankobstacle.png) [Tank Obstacle](units.rustankobstacle)
 
-[[/unitpics/russtorage.png]] [Storage Shed](units.russtorage)
+![russtorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russtorage.png) [Storage Shed](units.russtorage)
 
-[[/unitpics/rusassaultboat.png]] [PG-117](units.rusassaultboat)
+![rusassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusassaultboat.png) [PG-117](units.rusassaultboat)
 
-[[/unitpics/ruspontoonraft.png]] [Pontoon Raft](units.ruspontoonraft)
+![ruspontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruspontoonraft.png) [Pontoon Raft](units.ruspontoonraft)
 

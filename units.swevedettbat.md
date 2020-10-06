@@ -1,4 +1,4 @@
-# [[/unitpics/swevedettbat.png]] Vedettbat
+# ![swevedettbat-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevedettbat.png) Vedettbat
 
 ## Introduction
 

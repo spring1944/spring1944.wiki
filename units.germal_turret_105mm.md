@@ -1,4 +1,4 @@
-# [[/unitpics/germal_turret_105mm.png]] 105mm Turret
+# ![germal_turret_105mm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germal_turret_105mm.png) 105mm Turret
 
 ## Introduction
 

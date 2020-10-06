@@ -1,4 +1,4 @@
-# [[/unitpics/gbrgunyard.png]] Self-Propelled Gun Yard
+# ![gbrspyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrgunyard.png) Self-Propelled Gun Yard
 
 ## Introduction
 
@@ -35,19 +35,19 @@ get closer to the enemy base to maximize the accuracy.
 
 This unit can build the following items:
 
-[[/unitpics/gbrmatadorengvehicle.png]] [AEC Matador w/Coles Crane](units.gbrmatadorengvehicle)
+![gbrmatadorengvehicle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrmatadorengvehicle.png) [AEC Matador w/Coles Crane](units.gbrmatadorengvehicle)
 
-[[/unitpics/gbrbedfordtruck.png]] [Bedford QL](units.gbrbedfordtruck)
+![gbrbedfordtruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbedfordtruck.png) [Bedford QL](units.gbrbedfordtruck)
 
-[[/unitpics/gbr17pdr_truck.png]] [Towed Q.F. 17 Pounder](units.gbr17pdr_truck)
+![gbr17pdr_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbr17pdr_truck.png) [Towed Q.F. 17 Pounder](units.gbr17pdr_truck)
 
-[[/unitpics/gbr25pdr_truck.png]] [Towed Q.F. 25 Pounder](units.gbr25pdr_truck)
+![gbr25pdr_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbr25pdr_truck.png) [Towed Q.F. 25 Pounder](units.gbr25pdr_truck)
 
-[[/unitpics/gbrbofors_truck.png]] [Towed Q.F. 40mm Bofors](units.gbrbofors_truck)
+![gbrbofors_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbofors_truck.png) [Towed Q.F. 40mm Bofors](units.gbrbofors_truck)
 
-[[/unitpics/gbrstaghound.png]] [T17E2 Staghound AA](units.gbrstaghound)
+![gbrstaghound-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrstaghound.png) [T17E2 Staghound AA](units.gbrstaghound)
 
-[[/unitpics/gbrsexton.png]] [25pdr SP Sexton Mk. II](units.gbrsexton)
+![gbrsexton-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrsexton.png) [25pdr SP Sexton Mk. II](units.gbrsexton)
 
-[[/unitpics/gbrm10achilles.png]] [17pdr SP Achilles Ic](units.gbrm10achilles)
+![gbrm10achilles-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrm10achilles.png) [17pdr SP Achilles Ic](units.gbrm10achilles)
 

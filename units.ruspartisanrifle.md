@@ -1,4 +1,4 @@
-# [[/unitpics/ruspartisanrifle.png]] Mosin Nagant M91/30 Partisan
+# ![ruspartisanrifle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruspartisanrifle.png) Mosin Nagant M91/30 Partisan
 
 ## Introduction
 

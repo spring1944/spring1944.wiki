@@ -1,4 +1,4 @@
-# [[/unitpics/gbrcromwell.png]] A27M Cromwell Mk. IV
+# ![gbrcromwell-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrcromwell.png) A27M Cromwell Mk. IV
 
 ## Introduction
 

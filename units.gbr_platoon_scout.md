@@ -1,4 +1,4 @@
-# [[/unitpics/gbrobserv.png]] Scout Team
+# ![gbr_platoon_scout-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrobserv.png) Scout Team
 
 ![Cost][1] Cost: 580
 

@@ -1,4 +1,4 @@
-# [[/unitpics/usm2gun_stationary.png]] Deployed 105mm M2
+# ![usm2gun_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm2gun_stationary.png) Deployed 105mm M2
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/usm2gun_truck.png]] [Towed 105mm M2](units.usm2gun_truck)
+![usm2gun_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm2gun_truck.png) [Towed 105mm M2](units.usm2gun_truck)
 

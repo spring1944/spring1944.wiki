@@ -1,4 +1,4 @@
-# [[/unitpics/itamg.png]] Breda M37 Heavy Machinegun
+# ![itamg-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamg.png) Breda M37 Heavy Machinegun
 
 ## Introduction
 
@@ -59,5 +59,5 @@ On the other hand, this unit is not able to damage structures or vehicles
 
 This unit can be converted in the following ones:
 
-[[/unitpics/itamg.png]] [Deployed Breda M37 Heavy Machinegun](units.itamg_dugin)
+![itamg_dugin-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamg.png) [Deployed Breda M37 Heavy Machinegun](units.itamg_dugin)
 

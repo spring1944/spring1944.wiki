@@ -1,4 +1,4 @@
-# [[/unitpics/huntankyard.png]] Heavy Tank Yard
+# ![huntankyard2-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/huntankyard.png) Heavy Tank Yard
 
 ## Introduction
 
@@ -35,13 +35,13 @@ expensive units.
 
 This unit can build the following items:
 
-[[/unitpics/hunbergehetzer.png]] [Berge Hetzer](units.hunbergehetzer)
+![hunbergehetzer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunbergehetzer.png) [Berge Hetzer](units.hunbergehetzer)
 
-[[/unitpics/huntoldiiia.png]] [42.M Toldi IIA](units.huntoldiiia)
+![huntoldiiia-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/huntoldiiia.png) [42.M Toldi IIA](units.huntoldiiia)
 
-[[/unitpics/hun40mturan.png]] [40.M Turan](units.hun40mturan)
+![hun40mturan-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun40mturan.png) [40.M Turan](units.hun40mturan)
 
-[[/unitpics/hun41mturanii.png]] [41.M Turan II](units.hun41mturanii)
+![hun41mturanii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun41mturanii.png) [41.M Turan II](units.hun41mturanii)
 
-[[/unitpics/hun44mtas.png]] [44.M Tas](units.hun44mtas)
+![hun44mtas-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun44mtas.png) [44.M Tas](units.hun44mtas)
 

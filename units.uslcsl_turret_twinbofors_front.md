@@ -1,4 +1,4 @@
-# [[/unitpics/uslcsl_turret_twinbofors_front.png]] 40mm Twin Bofors Turret
+# ![uslcsl_turret_twinbofors_front-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uslcsl_turret_twinbofors_front.png) 40mm Twin Bofors Turret
 
 ## Introduction
 

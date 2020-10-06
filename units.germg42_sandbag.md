@@ -1,4 +1,4 @@
-# [[/unitpics/gersandbagmg.png]] Deployed MG42 Heavy Machinegun
+# ![germg42_sandbag-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersandbagmg.png) Deployed MG42 Heavy Machinegun
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/germg42.png]] [MG42 Machinegun](units.germg42)
+![germg42-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germg42.png) [MG42 Machinegun](units.germg42)
 

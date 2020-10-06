@@ -1,4 +1,4 @@
-# [[/unitpics/itahq.png]] Italian Army HQ
+# ![itahq-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itahq.png) Italian Army HQ
 
 ## Introduction
 
@@ -33,9 +33,9 @@ forces.
 
 This unit can build the following items:
 
-[[/unitpics/itaro37.png]] [Recon Sortie](units.ita_sortie_recon)
+![ita_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaro37.png) [Recon Sortie](units.ita_sortie_recon)
 
-[[/unitpics/itahqengineer.png]] [Field Engineer](units.itahqengineer)
+![itahqengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itahqengineer.png) [Field Engineer](units.itahqengineer)
 
-[[/unitpics/itarifle.png]] [Rifle Squad](units.ita_platoon_hq)
+![ita_platoon_hq-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itarifle.png) [Rifle Squad](units.ita_platoon_hq)
 

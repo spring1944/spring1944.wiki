@@ -1,4 +1,4 @@
-# [[/unitpics/gergrw34.png]] GrW 34 Mortar Team
+# ![ger_platoon_mortar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gergrw34.png) GrW 34 Mortar Team
 
 ![Cost][1] Cost: 2110
 

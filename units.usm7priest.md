@@ -1,4 +1,4 @@
-# [[/unitpics/usm7priest.png]] M7 HMC Priest
+# ![usm7priest-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm7priest.png) M7 HMC Priest
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/itamc200.png]] Macchi MC.200 CB
+# ![itamc200-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itamc200.png) Macchi MC.200 CB
 
 ## Introduction
 

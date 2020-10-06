@@ -1,4 +1,4 @@
-# [[/unitpics/rusrifle.png]] Mosin-Nagant M91/30 Rifle
+# ![rusrifle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusrifle.png) Mosin-Nagant M91/30 Rifle
 
 ## Introduction
 

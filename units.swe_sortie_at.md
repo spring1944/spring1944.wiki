@@ -1,4 +1,4 @@
-# [[/unitpics/sweb18.png]] Anti-tank sortie
+# ![swe_sortie_at-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweb18.png) Anti-tank sortie
 
 ![Cost][1] Cost: 4500
 

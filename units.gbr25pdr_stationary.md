@@ -1,4 +1,4 @@
-# [[/unitpics/gbr25pdr_stationary.png]] Deployed Q.F. 25 Pounder
+# ![gbr25pdr_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbr25pdr_stationary.png) Deployed Q.F. 25 Pounder
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/gbr25pdr_truck.png]] [Towed Q.F. 25 Pounder](units.gbr25pdr_truck)
+![gbr25pdr_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbr25pdr_truck.png) [Towed Q.F. 25 Pounder](units.gbr25pdr_truck)
 

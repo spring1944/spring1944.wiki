@@ -1,4 +1,4 @@
-# [[/unitpics/jpnhqengineer.png]] Field
+# ![jpnhqengineer-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhqengineer.png) Field
 
 ## Introduction
 
@@ -57,25 +57,25 @@ from the first line.
 
 This unit can build the following items:
 
-[[/unitpics/jpnvehicleyard.png]] [Light Vehicle Yard](units.jpnvehicleyard)
+![jpnvehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnvehicleyard.png) [Light Vehicle Yard](units.jpnvehicleyard)
 
-[[/unitpics/jpnbarracks.png]] [Barracks](units.jpnbarracks)
+![jpnbarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnbarracks.png) [Barracks](units.jpnbarracks)
 
-[[/unitpics/jpntent.png]] [Tent Barracks](units.jpntent)
+![jpntent-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntent.png) [Tent Barracks](units.jpntent)
 
-[[/unitpics/jpngunyard.png]] [Towed Gun Yard](units.jpngunyard)
+![jpngunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpngunyard.png) [Towed Gun Yard](units.jpngunyard)
 
-[[/unitpics/jpnstorage.png]] [Storage Shed](units.jpnstorage)
+![jpnstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnstorage.png) [Storage Shed](units.jpnstorage)
 
-[[/unitpics/jpnradar.png]] [Type 1 Model 2 'Mobile Matress' Radar](units.jpnradar)
+![jpnradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnradar.png) [Type 1 Model 2 'Mobile Matress' Radar](units.jpnradar)
 
-[[/unitpics/jpnatminesign.png]] [AT Minefield](units.jpnatminesign)
+![jpnatminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnatminesign.png) [AT Minefield](units.jpnatminesign)
 
-[[/unitpics/jpnapminesign.png]] [AP Minefield](units.jpnapminesign)
+![jpnapminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnapminesign.png) [AP Minefield](units.jpnapminesign)
 
-[[/unitpics/jpntankobstacle.png]] [Tank Obstacle](units.jpntankobstacle)
+![jpntankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntankobstacle.png) [Tank Obstacle](units.jpntankobstacle)
 
-[[/unitpics/jpnassaultboat.png]] [Rubber Dingy](units.jpnassaultboat)
+![jpnassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnassaultboat.png) [Rubber Dingy](units.jpnassaultboat)
 
-[[/unitpics/jpnpontoonraft.png]] [Pontoon Raft](units.jpnpontoonraft)
+![jpnpontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnpontoonraft.png) [Pontoon Raft](units.jpnpontoonraft)
 

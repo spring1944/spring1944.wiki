@@ -1,4 +1,4 @@
-# [[/unitpics/ussniper.png]] M1903A4 Sniper
+# ![ussniper-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ussniper.png) M1903A4 Sniper
 
 ## Introduction
 

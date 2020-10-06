@@ -1,4 +1,4 @@
-# [[/unitpics/rustankyard.png]] Tank Yard
+# ![rustankyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rustankyard.png) Tank Yard
 
 ## Introduction
 
@@ -35,19 +35,19 @@ forces.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/rustankyard.png]] [Advanced Tank Yard](units.rustankyard1)
+![rustankyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rustankyard.png) [Advanced Tank Yard](units.rustankyard1)
 
-[[/unitpics/rustankyard.png]] [Heavy Tank Yard](units.rustankyard2)
+![rustankyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rustankyard.png) [Heavy Tank Yard](units.rustankyard2)
 
 ## Build options
 
 This unit can build the following items:
 
-[[/unitpics/rusk31.png]] [K-31 Crane](units.rusk31)
+![rusk31-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusk31.png) [K-31 Crane](units.rusk31)
 
-[[/unitpics/rust70.png]] [T-70/M42](units.rust70)
+![rust70-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust70.png) [T-70/M42](units.rust70)
 
-[[/unitpics/rust3476.png]] [T-34 Model 1943](units.rust3476)
+![rust3476-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rust3476.png) [T-34 Model 1943](units.rust3476)
 
-[[/unitpics/rusisu152.png]] [ISU-152](units.rusisu152)
+![rusisu152-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusisu152.png) [ISU-152](units.rusisu152)
 

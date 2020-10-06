@@ -1,4 +1,4 @@
-# [[/unitpics/jpnisuzutx40.png]] Type 97 Isuzu TX 40
+# ![jpnisuzutx40-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnisuzutx40.png) Type 97 Isuzu TX 40
 
 ## Introduction
 
@@ -76,5 +76,5 @@ resupply ammo. To resupply units, this truck should be deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/jpntrucksupplies.png]] [Unloaded Truck Supplies](units.jpntrucksupplies)
+![jpntrucksupplies-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntrucksupplies.png) [Unloaded Truck Supplies](units.jpntrucksupplies)
 

@@ -1,4 +1,4 @@
-# [[/unitpics/itafiat626.png]] Fiat 626
+# ![itafiat626-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itafiat626.png) Fiat 626
 
 ## Introduction
 
@@ -76,5 +76,5 @@ resupply ammo. To resupply units, this truck should be deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/itatrucksupplies.png]] [Unloaded Truck Supplies](units.itatrucksupplies)
+![itatrucksupplies-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itatrucksupplies.png) [Unloaded Truck Supplies](units.itatrucksupplies)
 

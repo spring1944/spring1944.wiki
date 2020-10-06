@@ -1,4 +1,4 @@
-# [[/unitpics/swes14b.png]] S 14B Storch
+# ![swes14b-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swes14b.png) S 14B Storch
 
 ## Introduction
 

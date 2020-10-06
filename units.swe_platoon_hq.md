@@ -1,4 +1,4 @@
-# [[/unitpics/swerifle.png]] HQ Platoon
+# ![swe_platoon_hq-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swerifle.png) HQ Platoon
 
 ![Cost][1] Cost: 577
 

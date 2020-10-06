@@ -1,4 +1,4 @@
-# [[/unitpics/hungunboat.png]] Armored river gunboat
+# ![hungunboat-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hungunboat.png) Armored river gunboat
 
 ## Introduction
 

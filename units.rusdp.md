@@ -1,4 +1,4 @@
-# [[/unitpics/rusdp.png]] DP 28 Light Machinegun
+# ![rusdp-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusdp.png) DP 28 Light Machinegun
 
 ## Introduction
 

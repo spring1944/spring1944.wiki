@@ -1,4 +1,4 @@
-# [[/unitpics/gbrhqengineer.png]] Sapper
+# ![gbrhqaiengineer-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrhqengineer.png) Sapper
 
 ## Introduction
 
@@ -57,31 +57,31 @@ from the first line.
 
 This unit can build the following items:
 
-[[/unitpics/gbrbarracks.png]] [Barracks](units.gbrbarracks)
+![gbrbarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbarracks.png) [Barracks](units.gbrbarracks)
 
-[[/unitpics/gbrvehicleyard.png]] [Light Vehicle Yard](units.gbrvehicleyard)
+![gbrvehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrvehicleyard.png) [Light Vehicle Yard](units.gbrvehicleyard)
 
-[[/unitpics/gbrgunyard.png]] [Towed Gun Yard](units.gbrgunyard)
+![gbrgunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrgunyard.png) [Towed Gun Yard](units.gbrgunyard)
 
-[[/unitpics/gbrradar.png]] [AA No4 Mk3(P) Light Warning Set](units.gbrradar)
+![gbrradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrradar.png) [AA No4 Mk3(P) Light Warning Set](units.gbrradar)
 
-[[/unitpics/gbrstorage.png]] [Storage Shed](units.gbrstorage)
+![gbrstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrstorage.png) [Storage Shed](units.gbrstorage)
 
-[[/unitpics/gbratminesign.png]] [AT Minefield](units.gbratminesign)
+![gbratminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbratminesign.png) [AT Minefield](units.gbratminesign)
 
-[[/unitpics/gbrapminesign.png]] [AP Minefield](units.gbrapminesign)
+![gbrapminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrapminesign.png) [AP Minefield](units.gbrapminesign)
 
-[[/unitpics/gbrtankobstacle.png]] [Tank Obstacle](units.gbrtankobstacle)
+![gbrtankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrtankobstacle.png) [Tank Obstacle](units.gbrtankobstacle)
 
-[[/unitpics/gbrgunyard.png]] [Self-Propelled Gun Yard](units.gbrspyard)
+![gbrspyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrgunyard.png) [Self-Propelled Gun Yard](units.gbrspyard)
 
-[[/unitpics/gbrgunyard.png]] [Tank Destroyer Yard](units.gbrspyard1)
+![gbrspyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrgunyard.png) [Tank Destroyer Yard](units.gbrspyard1)
 
-[[/unitpics/gbrtankyard.png]] [Advanced Tank Yard](units.gbrtankyard1)
+![gbrtankyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrtankyard.png) [Advanced Tank Yard](units.gbrtankyard1)
 
-[[/unitpics/gbrtankyard.png]] [Heavy Tank Yard](units.gbrtankyard2)
+![gbrtankyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrtankyard.png) [Heavy Tank Yard](units.gbrtankyard2)
 
-[[/unitpics/gbrassaultboat.png]] [Rubber Dingy](units.gbrassaultboat)
+![gbrassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrassaultboat.png) [Rubber Dingy](units.gbrassaultboat)
 
-[[/unitpics/gbrpontoonraft.png]] [Pontoon Raft](units.gbrpontoonraft)
+![gbrpontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrpontoonraft.png) [Pontoon Raft](units.gbrpontoonraft)
 

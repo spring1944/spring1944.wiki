@@ -1,4 +1,4 @@
-# [[/unitpics/gbrchurchillmkvii.png]] A22F Churchill Mk. VII
+# ![gbrchurchillmkvii-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrchurchillmkvii.png) A22F Churchill Mk. VII
 
 ## Introduction
 

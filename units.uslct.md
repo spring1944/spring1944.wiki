@@ -1,4 +1,4 @@
-# [[/unitpics/uslct.png]] LCT Mk. 5
+# ![uslct-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uslct.png) LCT Mk. 5
 
 ## Introduction
 

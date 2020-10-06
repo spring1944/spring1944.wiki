@@ -1,4 +1,4 @@
-# [[/unitpics/russandbagmg.png]] Deployed Maxim PM 1910 Heavy Machinegun
+# ![rusmaxim_sandbag-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russandbagmg.png) Deployed Maxim PM 1910 Heavy Machinegun
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/russandbagmg.png]] [Maxim PM 1910 Heavy Machinegun](units.rusmaxim)
+![rusmaxim-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russandbagmg.png) [Maxim PM 1910 Heavy Machinegun](units.rusmaxim)
 

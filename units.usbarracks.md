@@ -1,4 +1,4 @@
-# [[/unitpics/usbarracks.png]] Barracks
+# ![usbarracks-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usbarracks.png) Barracks
 
 ## Introduction
 
@@ -34,25 +34,25 @@ without infantry support.
 
 This unit can build the following items:
 
-[[/unitpics/ushqengineer.png]] [Field Engineer](units.ushqengineer)
+![ushqengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ushqengineer.png) [Field Engineer](units.ushqengineer)
 
-[[/unitpics/usrifle.png]] [Rifle Platoon](units.us_platoon_rifle)
+![us_platoon_rifle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usrifle.png) [Rifle Platoon](units.us_platoon_rifle)
 
-[[/unitpics/usthompson.png]] [Assault Platoon](units.us_platoon_assault)
+![us_platoon_assault-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usthompson.png) [Assault Platoon](units.us_platoon_assault)
 
-[[/unitpics/usmg.png]] [Machinegun Squad](units.us_platoon_mg)
+![us_platoon_mg-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usmg.png) [Machinegun Squad](units.us_platoon_mg)
 
-[[/unitpics/usbazooka.png]] [Anti-Tank Squad](units.us_platoon_at)
+![us_platoon_at-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usbazooka.png) [Anti-Tank Squad](units.us_platoon_at)
 
-[[/unitpics/ussniper.png]] [Sniper Team](units.us_platoon_sniper)
+![us_platoon_sniper-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ussniper.png) [Sniper Team](units.us_platoon_sniper)
 
-[[/unitpics/usflamethrower.png]] [Flamethrower Squad](units.us_platoon_flame)
+![us_platoon_flame-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usflamethrower.png) [Flamethrower Squad](units.us_platoon_flame)
 
-[[/unitpics/usmortar.png]] [Mortar Team](units.us_platoon_mortar)
+![us_platoon_mortar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usmortar.png) [Mortar Team](units.us_platoon_mortar)
 
-[[/unitpics/usm8gun.png]] [Pack Howitzer Team](units.us_platoon_infgun)
+![us_platoon_infgun-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm8gun.png) [Pack Howitzer Team](units.us_platoon_infgun)
 
-[[/unitpics/usgmctruck.png]] [GMC 2.5t Truck](units.usgmctruck)
+![usgmctruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmctruck.png) [GMC 2.5t Truck](units.usgmctruck)
 
-[[/unitpics/uspontoontruck.png]] [GMC 2.5t Truck Pontoon Carrier](units.uspontoontruck)
+![uspontoontruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uspontoontruck.png) [GMC 2.5t Truck Pontoon Carrier](units.uspontoontruck)
 

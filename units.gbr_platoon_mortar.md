@@ -1,4 +1,4 @@
-# [[/unitpics/gbr3inmortar.png]] 3-inch Mortar Team
+# ![gbr_platoon_mortar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbr3inmortar.png) 3-inch Mortar Team
 
 ![Cost][1] Cost: 2140
 

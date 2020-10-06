@@ -1,4 +1,4 @@
-# [[/unitpics/usboatyard.png]] Large Boat Yard
+# ![usboatyardlarge-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usboatyard.png) Large Boat Yard
 
 ## Introduction
 
@@ -33,23 +33,23 @@ producing larger ships, with an upgraded armour and weaponry.
 
 This unit can build the following items:
 
-[[/unitpics/usassaultboat.png]] [Rubber Dingy](units.usassaultboat)
+![usassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usassaultboat.png) [Rubber Dingy](units.usassaultboat)
 
-[[/unitpics/uspontoonraft.png]] [Pontoon Raft](units.uspontoonraft)
+![uspontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uspontoonraft.png) [Pontoon Raft](units.uspontoonraft)
 
-[[/unitpics/usdukw.png]] [DUKW](units.usdukw)
+![usdukw-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usdukw.png) [DUKW](units.usdukw)
 
-[[/unitpics/uslcvp.png]] [Landing Craft, Vehicle, Personnel](units.uslcvp)
+![uslcvp-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uslcvp.png) [Landing Craft, Vehicle, Personnel](units.uslcvp)
 
-[[/unitpics/uspt103.png]] [PT-103 Type](units.uspt103)
+![uspt103-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uspt103.png) [PT-103 Type](units.uspt103)
 
-[[/unitpics/ussc.png]] [SC-497 Submarine Chaser](units.ussc)
+![ussc-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ussc.png) [SC-497 Submarine Chaser](units.ussc)
 
-[[/unitpics/uslcss.png]] [Landing Craft, Support, Small](units.uslcss)
+![uslcss-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uslcss.png) [Landing Craft, Support, Small](units.uslcss)
 
-[[/unitpics/uslvta4.png]] [LVT(A)-4](units.uslvta4)
+![uslvta4-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uslvta4.png) [LVT(A)-4](units.uslvta4)
 
-[[/unitpics/uslct.png]] [LCT Mk. 5](units.uslct)
+![uslct-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uslct.png) [LCT Mk. 5](units.uslct)
 
-[[/unitpics/uslcsl.png]] [LCS(L) Mk. 3](units.uslcsl)
+![uslcsl-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uslcsl.png) [LCS(L) Mk. 3](units.uslcsl)
 

@@ -1,4 +1,4 @@
-# [[/unitpics/jpnki51.png]] Dive Bomber Sortie
+# ![jpn_sortie_divebomber-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnki51.png) Dive Bomber Sortie
 
 ![Cost][1] Cost: 5255
 

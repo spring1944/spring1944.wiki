@@ -1,4 +1,4 @@
-# [[/unitpics/swehaubitsm06_truck.png]] Towed Haubits m/06
+# ![swehaubitsm06_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swehaubitsm06_truck.png) Towed Haubits m/06
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/swehaubitsm06_stationary.png]] [Deployed Haubits m/06](units.swehaubitsm06_stationary)
+![swehaubitsm06_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swehaubitsm06_stationary.png) [Deployed Haubits m/06](units.swehaubitsm06_stationary)
 

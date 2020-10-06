@@ -1,4 +1,4 @@
-# [[/unitpics/rusrifle.png]] Rifle Platoon
+# ![rus_platoon_rifle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusrifle.png) Rifle Platoon
 
 ![Cost][1] Cost: 1100
 

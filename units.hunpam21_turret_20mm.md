@@ -1,4 +1,4 @@
-# [[/unitpics/hunpam21_turret_20mm.png]] PAM-21 Solothurn Turret
+# ![hunpam21_turret_20mm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpam21_turret_20mm.png) PAM-21 Solothurn Turret
 
 ## Introduction
 

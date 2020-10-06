@@ -1,4 +1,4 @@
-# [[/unitpics/ruspartisansupplies.png]] Small Supply Dump
+# ![ruspartisansupplies-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruspartisansupplies.png) Small Supply Dump
 
 ## Introduction
 

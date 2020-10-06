@@ -1,4 +1,4 @@
-# [[/unitpics/itaalpinimortar.png]] 81/14 Mortar
+# ![itaalpinimortar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaalpinimortar.png) 81/14 Mortar
 
 ## Introduction
 

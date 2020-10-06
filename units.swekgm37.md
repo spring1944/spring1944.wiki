@@ -1,4 +1,4 @@
-# [[/unitpics/swekgm37.png]] Kulsprutegevär m/37 Light Machinegun
+# ![swekgm37-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swekgm37.png) Kulsprutegevär m/37 Light Machinegun
 
 ## Introduction
 

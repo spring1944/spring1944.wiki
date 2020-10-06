@@ -1,4 +1,4 @@
-# [[/unitpics/gerflak38_stationary.png]] Deployed 2cm FlaK 38
+# ![gerflak38_stationary_base-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerflak38_stationary.png) Deployed 2cm FlaK 38
 
 ## Weapons
 

@@ -1,4 +1,4 @@
-# [[/unitpics/usm10wolverine.png]] M10 GMC Wolverine
+# ![usm10wolverine-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm10wolverine.png) M10 GMC Wolverine
 
 ## Introduction
 

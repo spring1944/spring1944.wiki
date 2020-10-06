@@ -1,4 +1,4 @@
-# [[/unitpics/ustrucksupplies.png]] Unloaded Truck Supplies
+# ![ustrucksupplies-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ustrucksupplies.png) Unloaded Truck Supplies
 
 ## Introduction
 
@@ -31,5 +31,5 @@ Supply spots are always very frafile, so althought they are cheap units, try to 
 
 This unit can be converted in the following ones:
 
-[[/unitpics/usgmctruck.png]] [GMC 2.5t Truck](units.usgmctruck)
+![usgmctruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmctruck.png) [GMC 2.5t Truck](units.usgmctruck)
 

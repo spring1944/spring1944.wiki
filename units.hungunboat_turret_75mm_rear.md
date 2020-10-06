@@ -1,4 +1,4 @@
-# [[/unitpics/hungunboat_turret_75mm_rear.png]] Gunboat 75mm Turret
+# ![hungunboat_turret_75mm_rear-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hungunboat_turret_75mm_rear.png) Gunboat 75mm Turret
 
 ## Introduction
 

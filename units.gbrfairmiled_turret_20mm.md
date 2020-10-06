@@ -1,4 +1,4 @@
-# [[/unitpics/gbrfairmiled_turret_20mm.png]] Twin Oerlikon 20mm Turret
+# ![gbrfairmiled_turret_20mm-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrfairmiled_turret_20mm.png) Twin Oerlikon 20mm Turret
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/itahqengineer.png]] Field Engineer
+# ![itahqengineer-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itahqengineer.png) Field Engineer
 
 ## Introduction
 
@@ -57,23 +57,23 @@ from the first line.
 
 This unit can build the following items:
 
-[[/unitpics/itavehicleyard.png]] [Light Vehicle Yard](units.itavehicleyard)
+![itavehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itavehicleyard.png) [Light Vehicle Yard](units.itavehicleyard)
 
-[[/unitpics/itabarracks.png]] [Barracks](units.itabarracks)
+![itabarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabarracks.png) [Barracks](units.itabarracks)
 
-[[/unitpics/itagunyard.png]] [Towed Gun Yard](units.itagunyard)
+![itagunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itagunyard.png) [Towed Gun Yard](units.itagunyard)
 
-[[/unitpics/itastorage.png]] [Storage Shed](units.itastorage)
+![itastorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itastorage.png) [Storage Shed](units.itastorage)
 
-[[/unitpics/itaradar.png]] [Freya Air Control Station](units.itaradar)
+![itaradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaradar.png) [Freya Air Control Station](units.itaradar)
 
-[[/unitpics/itaatminesign.png]] [AT Minefield](units.itaatminesign)
+![itaatminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaatminesign.png) [AT Minefield](units.itaatminesign)
 
-[[/unitpics/itaapminesign.png]] [AP Minefield](units.itaapminesign)
+![itaapminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaapminesign.png) [AP Minefield](units.itaapminesign)
 
-[[/unitpics/itatankobstacle.png]] [Tank Obstacle](units.itatankobstacle)
+![itatankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itatankobstacle.png) [Tank Obstacle](units.itatankobstacle)
 
-[[/unitpics/itaassaultboat.png]] [Rubber Dingy](units.itaassaultboat)
+![itaassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaassaultboat.png) [Rubber Dingy](units.itaassaultboat)
 
-[[/unitpics/itapontoonraft.png]] [Pontoon Raft](units.itapontoonraft)
+![itapontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itapontoonraft.png) [Pontoon Raft](units.itapontoonraft)
 

@@ -1,4 +1,4 @@
-# [[/unitpics/swepontoontruck.png]] Scania Vabis F11 Truck Pontoon Carrier
+# ![swepontoontruck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepontoontruck.png) Scania Vabis F11 Truck Pontoon Carrier
 
 ## Introduction
 
@@ -76,5 +76,5 @@ be engaged by almost every weapon of the game, becoming a very good target.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/sweboatyard.png]] [Boat Yard](units.sweboatyard)
+![sweboatyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweboatyard.png) [Boat Yard](units.sweboatyard)
 

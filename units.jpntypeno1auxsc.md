@@ -1,4 +1,4 @@
-# [[/unitpics/jpntypeno1auxsc.png]] Type No.1 Class Auxiliary Subchaser
+# ![jpntypeno1auxsc-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntypeno1auxsc.png) Type No.1 Class Auxiliary Subchaser
 
 ## Introduction
 

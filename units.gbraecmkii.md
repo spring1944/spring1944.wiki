@@ -1,4 +1,4 @@
-# [[/unitpics/gbraecmkii.png]] AEC Armoured Car Mk.II
+# ![gbraecmkii-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbraecmkii.png) AEC Armoured Car Mk.II
 
 ## Introduction
 

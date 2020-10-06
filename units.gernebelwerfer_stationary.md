@@ -1,4 +1,4 @@
-# [[/unitpics/gernebelwerfer_stationary.png]] Deployed 15cm Nebelwerfer 41
+# ![gernebelwerfer_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gernebelwerfer_stationary.png) Deployed 15cm Nebelwerfer 41
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/gernebelwerfer_truck.png]] [Towed 15cm Nebelwerfer 41](units.gernebelwerfer_truck)
+![gernebelwerfer_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gernebelwerfer_truck.png) [Towed 15cm Nebelwerfer 41](units.gernebelwerfer_truck)
 

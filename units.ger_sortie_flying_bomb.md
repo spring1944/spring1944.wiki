@@ -1,4 +1,4 @@
-# [[/unitpics/gerv1.png]] Flying Bomb Strike
+# ![ger_sortie_flying_bomb-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerv1.png) Flying Bomb Strike
 
 ![Cost][1] Cost: 1825
 

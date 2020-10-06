@@ -1,4 +1,4 @@
-# [[/unitpics/itastorage.png]] Storage Shed
+# ![itastorage-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itastorage.png) Storage Shed
 
 ## Introduction
 
@@ -32,5 +32,5 @@ Of course, this units should be placed as far away as possible of enemy fire.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/itastoragesupply.png]] [Storage & Supply Center](units.itastoragesupply)
+![itastoragesupply-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itastoragesupply.png) [Storage & Supply Center](units.itastoragesupply)
 

@@ -1,4 +1,4 @@
-# [[/unitpics/itatankyard.png]] Tank Yard
+# ![itatankyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itatankyard.png) Tank Yard
 
 ## Introduction
 
@@ -35,21 +35,21 @@ forces.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/itatankyard.png]] [Advanced Tank Yard](units.itatankyard1)
+![itatankyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itatankyard.png) [Advanced Tank Yard](units.itatankyard1)
 
-[[/unitpics/itatankyard.png]] [Heavy Tank Yard](units.itatankyard2)
+![itatankyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itatankyard.png) [Heavy Tank Yard](units.itatankyard2)
 
 ## Build options
 
 This unit can build the following items:
 
-[[/unitpics/itabreda41.png]] [Trattrice pesante coloniale Breda 41](units.itabreda41)
+![itabreda41-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabreda41.png) [Trattrice pesante coloniale Breda 41](units.itabreda41)
 
-[[/unitpics/ital6_40lf.png]] [L6/40 Lancia Flamme](units.ital6_40lf)
+![ital6_40lf-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ital6_40lf.png) [L6/40 Lancia Flamme](units.ital6_40lf)
 
-[[/unitpics/itam1542.png]] [Carro Mediuo M15/42](units.itam1542)
+![itam1542-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itam1542.png) [Carro Mediuo M15/42](units.itam1542)
 
-[[/unitpics/itasemovente75_18.png]] [Semovente da 75/18](units.itasemovente75_18)
+![itasemovente75_18-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itasemovente75_18.png) [Semovente da 75/18](units.itasemovente75_18)
 
-[[/unitpics/itasemovente90.png]] [Semovente da 90/53](units.itasemovente90)
+![itasemovente90-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itasemovente90.png) [Semovente da 90/53](units.itasemovente90)
 

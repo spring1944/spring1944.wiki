@@ -1,4 +1,4 @@
-# [[/unitpics/itabersaglieririfle.png]] Carcano Mod.91/41 Rifle
+# ![itabersaglieririfle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabersaglieririfle.png) Carcano Mod.91/41 Rifle
 
 ## Introduction
 

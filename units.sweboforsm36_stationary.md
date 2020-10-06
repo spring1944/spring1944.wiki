@@ -1,4 +1,4 @@
-# [[/unitpics/sweboforsm36_stationary.png]] Deployed 4cm LvAkan m/36
+# ![sweboforsm36_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweboforsm36_stationary.png) Deployed 4cm LvAkan m/36
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/sweboforsm36_truck.png]] [Towed 4cm LvAkan m/36](units.sweboforsm36_truck)
+![sweboforsm36_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweboforsm36_truck.png) [Towed 4cm LvAkan m/36](units.sweboforsm36_truck)
 

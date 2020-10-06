@@ -1,4 +1,4 @@
-# [[/unitpics/swekanonm02_33_truck.png]] Towed 7,5cm Kanon m/02-33
+# ![swekanonm02_33_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swekanonm02_33_truck.png) Towed 7,5cm Kanon m/02-33
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/swekanonm02_33_stationary.png]] [Deployed 7,5cm Kanon m/02-33](units.swekanonm02_33_stationary)
+![swekanonm02_33_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swekanonm02_33_stationary.png) [Deployed 7,5cm Kanon m/02-33](units.swekanonm02_33_stationary)
 

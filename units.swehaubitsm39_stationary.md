@@ -1,4 +1,4 @@
-# [[/unitpics/swehaubitsm39_stationary.png]] Deployed 10.5cm Haubits m/39
+# ![swehaubitsm39_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swehaubitsm39_stationary.png) Deployed 10.5cm Haubits m/39
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/swehaubitsm39_truck.png]] [Towed 10.5cm Haubits m/39](units.swehaubitsm39_truck)
+![swehaubitsm39_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swehaubitsm39_truck.png) [Towed 10.5cm Haubits m/39](units.swehaubitsm39_truck)
 

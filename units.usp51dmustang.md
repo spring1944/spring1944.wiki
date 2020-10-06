@@ -1,4 +1,4 @@
-# [[/unitpics/usp51dmustang.png]] P-51D Mustang
+# ![usp51dmustang-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usp51dmustang.png) P-51D Mustang
 
 ## Introduction
 

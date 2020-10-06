@@ -1,4 +1,4 @@
-# [[/unitpics/gbrcommando.png]] Commando
+# ![gbrcommandoc-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrcommando.png) Commando
 
 ## Introduction
 
@@ -118,7 +118,7 @@ combination of a short range sub-machinegun and grenades.
 
 This unit can build the following items:
 
-[[/unitpics/gbrsatchelcharge.png]] [Satchel Charge](units.gbrsatchelcharge)
+![gbrsatchelcharge-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrsatchelcharge.png) [Satchel Charge](units.gbrsatchelcharge)
 
-[[/unitpics/gbrlz.png]] [Commando Landing Zone](units.gbrlz)
+![gbrlz-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrlz.png) [Commando Landing Zone](units.gbrlz)
 

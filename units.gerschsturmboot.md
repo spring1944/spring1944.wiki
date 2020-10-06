@@ -1,4 +1,4 @@
-# [[/unitpics/gerschsturmboot.png]] Schwere Sturmboot 42
+# ![gerschsturmboot-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerschsturmboot.png) Schwere Sturmboot 42
 
 ## Introduction
 

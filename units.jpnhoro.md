@@ -1,4 +1,4 @@
-# [[/unitpics/jpnhoro.png]] Type 4 Ho-Ro
+# ![jpnhoro-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhoro.png) Type 4 Ho-Ro
 
 ## Introduction
 

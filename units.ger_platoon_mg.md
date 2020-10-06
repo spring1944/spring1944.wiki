@@ -1,4 +1,4 @@
-# [[/unitpics/germg42.png]] Machinegun Squad
+# ![ger_platoon_mg-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germg42.png) Machinegun Squad
 
 ![Cost][1] Cost: 1220
 

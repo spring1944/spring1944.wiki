@@ -1,4 +1,4 @@
-# [[/unitpics/jpntype100smg.png]] Type 100 Submachinegun
+# ![jpntype100smg-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype100smg.png) Type 100 Submachinegun
 
 ## Introduction
 

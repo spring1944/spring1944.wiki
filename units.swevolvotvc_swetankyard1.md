@@ -1,4 +1,4 @@
-# [[/unitpics/swevolvotvc.png]] Volvo TVC m/42
+# ![swevolvotvc_swetankyard1-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevolvotvc.png) Volvo TVC m/42
 
 ## Introduction
 
@@ -74,13 +74,13 @@ Vehicles are in general faster and stronger than infantry, becoming by themselve
 
 This unit can be converted in the following ones:
 
-[[/unitpics/swegunyard.png]] [Towed Gun Yard](units.swegunyard)
+![swegunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swegunyard.png) [Towed Gun Yard](units.swegunyard)
 
-[[/unitpics/swevehicleyard.png]] [Light Vehicle Yard](units.swevehicleyard)
+![swevehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevehicleyard.png) [Light Vehicle Yard](units.swevehicleyard)
 
-[[/unitpics/swetankyard.png]] [Tank Yard](units.swetankyard)
+![swetankyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swetankyard.png) [Tank Yard](units.swetankyard)
 
-[[/unitpics/swesupplydepot.png]] [Large Supply Depot](units.swesupplydepot)
+![swesupplydepot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swesupplydepot.png) [Large Supply Depot](units.swesupplydepot)
 
-[[/unitpics/swetankyard.png]] [Advanced Tank Yard](units.swetankyard1)
+![swetankyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swetankyard.png) [Advanced Tank Yard](units.swetankyard1)
 

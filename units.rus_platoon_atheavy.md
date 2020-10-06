@@ -1,4 +1,4 @@
-# [[/unitpics/rusrpg43.png]] Anti-Tank Assault Squad
+# ![rus_platoon_atheavy-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusrpg43.png) Anti-Tank Assault Squad
 
 ![Cost][1] Cost: 400
 

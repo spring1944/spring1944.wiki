@@ -1,4 +1,4 @@
-# [[/unitpics/usbazooka.png]] Anti-Tank Squad
+# ![us_platoon_at-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usbazooka.png) Anti-Tank Squad
 
 ![Cost][1] Cost: 350
 

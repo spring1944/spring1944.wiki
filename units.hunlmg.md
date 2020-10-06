@@ -1,4 +1,4 @@
-# [[/unitpics/hunlmg.png]] Solothurn 31M light machinegun
+# ![hunlmg-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunlmg.png) Solothurn 31M light machinegun
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/hunpam21_turret_mg_right.png]] PAM-21 Machinegun Turret
+# ![hunpam21_turret_mg_right-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunpam21_turret_mg_right.png) PAM-21 Machinegun Turret
 
 ## Introduction
 

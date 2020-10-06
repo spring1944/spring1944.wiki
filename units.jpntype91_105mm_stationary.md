@@ -1,4 +1,4 @@
-# [[/unitpics/jpntype91_105mm_stationary.png]] Deployed Type 91 105mm Howitzer
+# ![jpntype91_105mm_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype91_105mm_stationary.png) Deployed Type 91 105mm Howitzer
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/jpntype91_105mm_truck.png]] [Towed Type 91 105mm Howitzer](units.jpntype91_105mm_truck)
+![jpntype91_105mm_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype91_105mm_truck.png) [Towed Type 91 105mm Howitzer](units.jpntype91_105mm_truck)
 

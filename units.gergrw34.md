@@ -1,4 +1,4 @@
-# [[/unitpics/gergrw34.png]] 8cm GrW 34 Mortar
+# ![gergrw34-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gergrw34.png) 8cm GrW 34 Mortar
 
 ## Introduction
 

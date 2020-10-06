@@ -1,4 +1,4 @@
-# [[/unitpics/hunsupplydepot.png]] Large Supply Depot
+# ![hunsupplydepot-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunsupplydepot.png) Large Supply Depot
 
 ## Introduction
 
@@ -35,7 +35,7 @@ safely resupply your first combat line.
 
 This unit can build the following items:
 
-[[/unitpics/hun38mbotond.png]] [38M Botond](units.hun38mbotond)
+![hun38mbotond-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun38mbotond.png) [38M Botond](units.hun38mbotond)
 
-[[/unitpics/hun43mlehel.png]] [43.M Lehel](units.hun43mlehel)
+![hun43mlehel-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun43mlehel.png) [43.M Lehel](units.hun43mlehel)
 

@@ -1,4 +1,4 @@
-# [[/unitpics/ruszis3_truck.png]] Towed 76mm ZiS-3
+# ![ruszis3_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis3_truck.png) Towed 76mm ZiS-3
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/ruszis3_stationary.png]] [Deployed 76mm ZiS-3](units.ruszis3_stationary)
+![ruszis3_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis3_stationary.png) [Deployed 76mm ZiS-3](units.ruszis3_stationary)
 

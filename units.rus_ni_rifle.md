@@ -1,4 +1,4 @@
-# [[/unitpics/rus_ni_rifle.png]] SVT-40 Rifle
+# ![rus_ni_rifle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rus_ni_rifle.png) SVT-40 Rifle
 
 ## Introduction
 

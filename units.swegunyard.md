@@ -1,4 +1,4 @@
-# [[/unitpics/swegunyard.png]] Towed Gun Yard
+# ![swegunyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swegunyard.png) Towed Gun Yard
 
 ## Introduction
 
@@ -34,29 +34,29 @@ great option to setup a defense line.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/swegunyard.png]] [Self-Propelled Gun Yard](units.swespyard)
+![swespyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swegunyard.png) [Self-Propelled Gun Yard](units.swespyard)
 
-[[/unitpics/swegunyard.png]] [Tank Destroyer Yard](units.swespyard1)
+![swespyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swegunyard.png) [Tank Destroyer Yard](units.swespyard1)
 
-[[/unitpics/swegunyard.png]] [Long Range Artillery Yard](units.swegunyard2)
+![swegunyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swegunyard.png) [Long Range Artillery Yard](units.swegunyard2)
 
-[[/unitpics/swevolvotvc.png]] [Volvo TVC m/42](units.swevolvotvc_swegunyard)
+![swevolvotvc_swegunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevolvotvc.png) [Volvo TVC m/42](units.swevolvotvc_swegunyard)
 
 ## Build options
 
 This unit can build the following items:
 
-[[/unitpics/swevolvotvc.png]] [Volvo TVC m/42](units.swevolvotvc)
+![swevolvotvc-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevolvotvc.png) [Volvo TVC m/42](units.swevolvotvc)
 
-[[/unitpics/swescaniavabisf11.png]] [Scania Vabis F11 Truck](units.swescaniavabisf11_barracks)
+![swescaniavabisf11_barracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swescaniavabisf11.png) [Scania Vabis F11 Truck](units.swescaniavabisf11_barracks)
 
-[[/unitpics/swescaniavabisf11.png]] [Scania Vabis F11 Truck](units.swescaniavabisf11)
+![swescaniavabisf11-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swescaniavabisf11.png) [Scania Vabis F11 Truck](units.swescaniavabisf11)
 
-[[/unitpics/sweboforsm36_truck.png]] [Towed 4cm LvAkan m/36](units.sweboforsm36_truck)
+![sweboforsm36_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweboforsm36_truck.png) [Towed 4cm LvAkan m/36](units.sweboforsm36_truck)
 
-[[/unitpics/swepvkanm43_truck.png]] [Towed 5.7cm PvKan m/43](units.swepvkanm43_truck)
+![swepvkanm43_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepvkanm43_truck.png) [Towed 5.7cm PvKan m/43](units.swepvkanm43_truck)
 
-[[/unitpics/swekanonm02_33_truck.png]] [Towed 7,5cm Kanon m/02-33](units.swekanonm02_33_truck)
+![swekanonm02_33_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swekanonm02_33_truck.png) [Towed 7,5cm Kanon m/02-33](units.swekanonm02_33_truck)
 
-[[/unitpics/swehaubitsm39_truck.png]] [Towed 10.5cm Haubits m/39](units.swehaubitsm39_truck)
+![swehaubitsm39_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swehaubitsm39_truck.png) [Towed 10.5cm Haubits m/39](units.swehaubitsm39_truck)
 

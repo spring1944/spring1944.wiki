@@ -1,4 +1,4 @@
-# [[/unitpics/hunafp_turret_20mm_left.png]] 20mm Turret
+# ![hunafp_turret_20mm_left-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunafp_turret_20mm_left.png) 20mm Turret
 
 ## Introduction
 

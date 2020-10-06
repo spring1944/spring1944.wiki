@@ -1,4 +1,4 @@
-# [[/unitpics/gbrspitfiremkxiv.png]] Spitfire Mk XIVe
+# ![gbrspitfiremkxiv-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrspitfiremkxiv.png) Spitfire Mk XIVe
 
 ## Introduction
 

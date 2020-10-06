@@ -1,4 +1,4 @@
-# [[/unitpics/ruspr161_turret_85mm_front.png]] 85mm Turret
+# ![ruspr161_turret_85mm_front-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruspr161_turret_85mm_front.png) 85mm Turret
 
 ## Introduction
 

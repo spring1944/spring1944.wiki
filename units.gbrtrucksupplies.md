@@ -1,4 +1,4 @@
-# [[/unitpics/gbrtrucksupplies.png]] Unloaded Truck Supplies
+# ![gbrtrucksupplies-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrtrucksupplies.png) Unloaded Truck Supplies
 
 ## Introduction
 
@@ -31,5 +31,5 @@ Supply spots are always very frafile, so althought they are cheap units, try to 
 
 This unit can be converted in the following ones:
 
-[[/unitpics/gbrbedfordtruck.png]] [Bedford QL](units.gbrbedfordtruck)
+![gbrbedfordtruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbedfordtruck.png) [Bedford QL](units.gbrbedfordtruck)
 

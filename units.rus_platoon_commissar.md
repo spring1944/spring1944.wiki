@@ -1,4 +1,4 @@
-# [[/unitpics/ruscommissar.png]] Political Commissar Group
+# ![rus_platoon_commissar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruscommissar.png) Political Commissar Group
 
 ![Cost][1] Cost: 1150
 

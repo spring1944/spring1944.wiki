@@ -1,4 +1,4 @@
-# [[/unitpics/gersboot.png]] SchnellBoot
+# ![gersboot-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersboot.png) SchnellBoot
 
 ## Introduction
 

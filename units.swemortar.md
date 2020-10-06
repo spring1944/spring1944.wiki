@@ -1,4 +1,4 @@
-# [[/unitpics/swemortar.png]] 8 cm Granatkastare m/29-34
+# ![swemortar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swemortar.png) 8 cm Granatkastare m/29-34
 
 ## Introduction
 

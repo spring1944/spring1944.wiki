@@ -1,4 +1,4 @@
-# [[/unitpics/usgmctruck.png]] GMC 2.5t Truck
+# ![usgmctruck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmctruck.png) GMC 2.5t Truck
 
 ## Introduction
 
@@ -76,5 +76,5 @@ resupply ammo. To resupply units, this truck should be deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/ustrucksupplies.png]] [Unloaded Truck Supplies](units.ustrucksupplies)
+![ustrucksupplies-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ustrucksupplies.png) [Unloaded Truck Supplies](units.ustrucksupplies)
 

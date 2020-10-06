@@ -1,4 +1,4 @@
-# [[/unitpics/gbrspitfiremkix.png]] Spitfire Mk IXe LF
+# ![gbrspitfiremkix-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrspitfiremkix.png) Spitfire Mk IXe LF
 
 ## Introduction
 

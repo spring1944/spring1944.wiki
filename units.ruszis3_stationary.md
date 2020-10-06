@@ -1,4 +1,4 @@
-# [[/unitpics/ruszis3_stationary.png]] Deployed 76mm ZiS-3
+# ![ruszis3_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis3_stationary.png) Deployed 76mm ZiS-3
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/ruszis3_truck.png]] [Towed 76mm ZiS-3](units.ruszis3_truck)
+![ruszis3_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis3_truck.png) [Towed 76mm ZiS-3](units.ruszis3_truck)
 

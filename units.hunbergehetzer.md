@@ -1,4 +1,4 @@
-# [[/unitpics/hunbergehetzer.png]] Berge Hetzer
+# ![hunbergehetzer-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunbergehetzer.png) Berge Hetzer
 
 ## Introduction
 
@@ -77,19 +77,19 @@ significantly expensive and vulnerable, keep it safe!
 
 This unit can build the following items:
 
-[[/unitpics/hunbarracks.png]] [Barracks](units.hunbarracks)
+![hunbarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunbarracks.png) [Barracks](units.hunbarracks)
 
-[[/unitpics/hungunyard.png]] [Towed Gun Yard](units.hungunyard)
+![hungunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hungunyard.png) [Towed Gun Yard](units.hungunyard)
 
-[[/unitpics/hunvehicleyard.png]] [Light Vehicle Yard](units.hunvehicleyard)
+![hunvehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunvehicleyard.png) [Light Vehicle Yard](units.hunvehicleyard)
 
-[[/unitpics/hunradar.png]] [SAS Air Control Station](units.hunradar)
+![hunradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunradar.png) [SAS Air Control Station](units.hunradar)
 
-[[/unitpics/huntankyard.png]] [Tank Yard](units.huntankyard)
+![huntankyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/huntankyard.png) [Tank Yard](units.huntankyard)
 
-[[/unitpics/hunstorage.png]] [Storage Shed](units.hunstorage)
+![hunstorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunstorage.png) [Storage Shed](units.hunstorage)
 
-[[/unitpics/hunsupplydepot.png]] [Large Supply Depot](units.hunsupplydepot)
+![hunsupplydepot-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunsupplydepot.png) [Large Supply Depot](units.hunsupplydepot)
 
-[[/unitpics/huntankobstacle.png]] [Tank Obstacle](units.huntankobstacle)
+![huntankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/huntankobstacle.png) [Tank Obstacle](units.huntankobstacle)
 

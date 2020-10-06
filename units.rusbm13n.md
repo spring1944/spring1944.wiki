@@ -1,4 +1,4 @@
-# [[/unitpics/rusbm13n.png]] BM-13N Katyusha
+# ![rusbm13n-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusbm13n.png) BM-13N Katyusha
 
 ## Introduction
 

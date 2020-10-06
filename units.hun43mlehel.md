@@ -1,4 +1,4 @@
-# [[/unitpics/hun43mlehel.png]] 43.M Lehel
+# ![hun43mlehel-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun43mlehel.png) 43.M Lehel
 
 ## Introduction
 

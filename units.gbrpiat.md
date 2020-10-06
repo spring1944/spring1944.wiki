@@ -1,4 +1,4 @@
-# [[/unitpics/gbrpiat.png]] PIAT
+# ![gbrpiat-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrpiat.png) PIAT
 
 ## Introduction
 

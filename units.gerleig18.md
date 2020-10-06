@@ -1,4 +1,4 @@
-# [[/unitpics/gerleig18.png]] 7.5cm LeIG 18
+# ![gerleig18-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerleig18.png) 7.5cm LeIG 18
 
 ## Introduction
 

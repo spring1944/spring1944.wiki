@@ -1,4 +1,4 @@
-# [[/unitpics/itagunyard.png]] Tank Destroyer Yard
+# ![itaspyard1-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itagunyard.png) Tank Destroyer Yard
 
 ## Introduction
 

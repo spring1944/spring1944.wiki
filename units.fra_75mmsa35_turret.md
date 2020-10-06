@@ -1,4 +1,4 @@
-# [[/unitpics/fra_75mmsa35_turret.png]] 75mm SA35
+# ![fra_75mmsa35_turret-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fra_75mmsa35_turret.png) 75mm SA35
 
 ## Introduction
 

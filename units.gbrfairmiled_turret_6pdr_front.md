@@ -1,4 +1,4 @@
-# [[/unitpics/gbrfairmiled_turret_6pdr_front.png]] 6Pdr Turret
+# ![gbrfairmiled_turret_6pdr_front-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrfairmiled_turret_6pdr_front.png) 6Pdr Turret
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/itabreda20_stationary.png]] Deployed Breda 20/65
+# ![itabreda20_stationary_base-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itabreda20_stationary.png) Deployed Breda 20/65
 
 ## Weapons
 

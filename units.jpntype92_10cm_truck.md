@@ -1,4 +1,4 @@
-# [[/unitpics/jpntype92_10cm_truck.png]] Towed Type 92 10cm Cannon
+# ![jpntype92_10cm_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype92_10cm_truck.png) Towed Type 92 10cm Cannon
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/jpntype92_10cm_stationary.png]] [Deployed Type 92 10cm Cannon](units.jpntype92_10cm_stationary)
+![jpntype92_10cm_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype92_10cm_stationary.png) [Deployed Type 92 10cm Cannon](units.jpntype92_10cm_stationary)
 

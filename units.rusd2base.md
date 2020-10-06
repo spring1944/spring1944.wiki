@@ -1,4 +1,4 @@
-# [[/unitpics/rusd2base.png]] MBV D-2
+# ![rusd2base-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusd2base.png) MBV D-2
 
 ## Introduction
 

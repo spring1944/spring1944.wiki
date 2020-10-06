@@ -1,4 +1,4 @@
-# [[/unitpics/usm4jumbo.png]] M4A3E2 Sherman Jumbo
+# ![usm4jumbo-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm4jumbo.png) M4A3E2 Sherman Jumbo
 
 ## Introduction
 

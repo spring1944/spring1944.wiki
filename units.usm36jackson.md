@@ -1,4 +1,4 @@
-# [[/unitpics/usm36jackson.png]] M36 GMC Jackson
+# ![usm36jackson-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm36jackson.png) M36 GMC Jackson
 
 ## Introduction
 

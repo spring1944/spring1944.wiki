@@ -1,4 +1,4 @@
-# [[/unitpics/jpnboatyard.png]] Boat Yard
+# ![jpnboatyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnboatyard.png) Boat Yard
 
 ## Introduction
 
@@ -32,27 +32,27 @@ If you want to battle at sea, you need one of this shipyards.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/jpnboatyard.png]] [Large Boat Yard](units.jpnboatyardlarge)
+![jpnboatyardlarge-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnboatyard.png) [Large Boat Yard](units.jpnboatyardlarge)
 
 ## Build options
 
 This unit can build the following items:
 
-[[/unitpics/jpnassaultboat.png]] [Rubber Dingy](units.jpnassaultboat)
+![jpnassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnassaultboat.png) [Rubber Dingy](units.jpnassaultboat)
 
-[[/unitpics/jpnpontoonraft.png]] [Pontoon Raft](units.jpnpontoonraft)
+![jpnpontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnpontoonraft.png) [Pontoon Raft](units.jpnpontoonraft)
 
-[[/unitpics/jpndaihatsu.png]] [Daihatsu Landing Craft](units.jpndaihatsu)
+![jpndaihatsu-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpndaihatsu.png) [Daihatsu Landing Craft](units.jpndaihatsu)
 
-[[/unitpics/jpntokudaihatsu.png]] [Toku Daihatsu Landing Craft](units.jpntokudaihatsu)
+![jpntokudaihatsu-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntokudaihatsu.png) [Toku Daihatsu Landing Craft](units.jpntokudaihatsu)
 
-[[/unitpics/jpntypeno1auxsc.png]] [Type No.1 Class Auxiliary Subchaser](units.jpntypeno1auxsc)
+![jpntypeno1auxsc-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntypeno1auxsc.png) [Type No.1 Class Auxiliary Subchaser](units.jpntypeno1auxsc)
 
-[[/unitpics/jpnabtei.png]] [Armored Boat Ab-Tei](units.jpnabtei)
+![jpnabtei-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnabtei.png) [Armored Boat Ab-Tei](units.jpnabtei)
 
-[[/unitpics/jpnt14.png]] [Type T-14 Motor Torpedo Boat](units.jpnt14)
+![jpnt14-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnt14.png) [Type T-14 Motor Torpedo Boat](units.jpnt14)
 
-[[/unitpics/jpnkatsu.png]] [Type 4 Ka-Tsu](units.jpnkatsu)
+![jpnkatsu-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnkatsu.png) [Type 4 Ka-Tsu](units.jpnkatsu)
 
-[[/unitpics/jpnkami.png]] [Type 2 Ka-Mi](units.jpnkami)
+![jpnkami-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnkami.png) [Type 2 Ka-Mi](units.jpnkami)
 

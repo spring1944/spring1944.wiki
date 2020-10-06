@@ -1,4 +1,4 @@
-# [[/unitpics/huntoldiiia.png]] 42.M Toldi IIA
+# ![huntoldiiia-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/huntoldiiia.png) 42.M Toldi IIA
 
 ## Introduction
 

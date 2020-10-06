@@ -1,4 +1,4 @@
-# [[/unitpics/itavedetta_turret_mg.png]] MG Turret
+# ![itavedetta_turret_mg-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itavedetta_turret_mg.png) MG Turret
 
 ## Introduction
 

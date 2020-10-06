@@ -1,4 +1,4 @@
-# [[/unitpics/gbrauster.png]] Recon Sortie
+# ![gbr_sortie_recon-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrauster.png) Recon Sortie
 
 ![Cost][1] Cost: 1000
 

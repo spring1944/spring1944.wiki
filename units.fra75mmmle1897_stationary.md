@@ -1,4 +1,4 @@
-# [[/unitpics/fra75mmmle1897_stationary.png]] Deployed Canon de 75 modèle 1897
+# ![fra75mmmle1897_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fra75mmmle1897_stationary.png) Deployed Canon de 75 modèle 1897
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/fra75mmmle1897_truck.png]] [Towed Canon de 75 modèle 1897](units.fra75mmmle1897_truck)
+![fra75mmmle1897_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fra75mmmle1897_truck.png) [Towed Canon de 75 modèle 1897](units.fra75mmmle1897_truck)
 

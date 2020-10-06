@@ -1,4 +1,4 @@
-# [[/unitpics/hunhmg.png]] Schwarzlose 07/31M heavy machinegun
+# ![hunhmg-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunhmg.png) Schwarzlose 07/31M heavy machinegun
 
 ## Introduction
 
@@ -59,5 +59,5 @@ On the other hand, this unit is not able to damage structures or vehicles
 
 This unit can be converted in the following ones:
 
-[[/unitpics/hunsandbagmg.png]] [Deployed Schwarzlose 07/31M heavy machinegun](units.hunhmg_sandbags)
+![hunhmg_sandbags-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunsandbagmg.png) [Deployed Schwarzlose 07/31M heavy machinegun](units.hunhmg_sandbags)
 

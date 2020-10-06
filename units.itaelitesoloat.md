@@ -1,4 +1,4 @@
-# [[/unitpics/itaelitesoloat.png]] Scoped Solothurn S-18/100
+# ![itaelitesoloat-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaelitesoloat.png) Scoped Solothurn S-18/100
 
 ## Introduction
 

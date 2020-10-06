@@ -1,4 +1,4 @@
-# [[/unitpics/hun38mbotond.png]] 38M Botond
+# ![hun38mbotond-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun38mbotond.png) 38M Botond
 
 ## Introduction
 
@@ -76,5 +76,5 @@ resupply ammo. To resupply units, this truck should be deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/huntrucksupplies.png]] [Unloaded Truck Supplies](units.huntrucksupplies)
+![huntrucksupplies-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/huntrucksupplies.png) [Unloaded Truck Supplies](units.huntrucksupplies)
 

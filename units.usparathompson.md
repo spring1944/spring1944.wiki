@@ -1,4 +1,4 @@
-# [[/unitpics/usparathompson.png]] M1A1 Thompson Submachinegun
+# ![usparathompson-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usparathompson.png) M1A1 Thompson Submachinegun
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/uspioneer.png]] Pioneer Squad
+# ![us_platoon_hq_pioneers-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uspioneer.png) Pioneer Squad
 
 ![Cost][1] Cost: 1970
 

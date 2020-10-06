@@ -1,4 +1,4 @@
-# [[/unitpics/usjeep.png]] Jeep
+# ![usjeep-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usjeep.png) Jeep
 
 ## Introduction
 

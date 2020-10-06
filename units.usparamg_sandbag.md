@@ -1,4 +1,4 @@
-# [[/unitpics/ussandbagmg.png]] Browning M1919A4 Machinegun
+# ![usparamg_sandbag-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ussandbagmg.png) Browning M1919A4 Machinegun
 
 ## Weapons
 
@@ -34,5 +34,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/usparamg.png]] [Browning M1919A4 Machinegun](units.usparamg)
+![usparamg-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usparamg.png) [Browning M1919A4 Machinegun](units.usparamg)
 

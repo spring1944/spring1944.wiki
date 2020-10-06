@@ -1,4 +1,4 @@
-# [[/unitpics/gerpanzerfaust.png]] Panzerfaust 60
+# ![gerpanzerfaust-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpanzerfaust.png) Panzerfaust 60
 
 ## Introduction
 

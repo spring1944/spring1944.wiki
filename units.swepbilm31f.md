@@ -1,4 +1,4 @@
-# [[/unitpics/swepbilm31f.png]] PBil m/31f Command Car
+# ![swepbilm31f-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepbilm31f.png) PBil m/31f Command Car
 
 ## Introduction
 
@@ -108,5 +108,5 @@ are cheap enough to worth making a couple of them.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/swehq.png]] [Swedish Army HQ](units.swehq)
+![swehq-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swehq.png) [Swedish Army HQ](units.swehq)
 

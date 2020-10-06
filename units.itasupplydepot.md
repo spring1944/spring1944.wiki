@@ -1,4 +1,4 @@
-# [[/unitpics/itasupplydepot.png]] Large Supply Depot
+# ![itasupplydepot-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itasupplydepot.png) Large Supply Depot
 
 ## Introduction
 
@@ -35,7 +35,7 @@ safely resupply your first combat line.
 
 This unit can build the following items:
 
-[[/unitpics/itafiat626.png]] [Fiat 626](units.itafiat626)
+![itafiat626-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itafiat626.png) [Fiat 626](units.itafiat626)
 
-[[/unitpics/itaas37.png]] [Carro Protetto A.S. 37](units.itaas37)
+![itaas37-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaas37.png) [Carro Protetto A.S. 37](units.itaas37)
 

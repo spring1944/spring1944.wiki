@@ -1,4 +1,4 @@
-# [[/unitpics/sweb17a.png]] Dive Bomber Sortie
+# ![swe_sortie_divebomber-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweb17a.png) Dive Bomber Sortie
 
 ![Cost][1] Cost: 6750
 

@@ -1,4 +1,4 @@
-# [[/unitpics/hunme210.png]] Air Superiority Fighter Sortie
+# ![hun_sortie_fighter-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunme210.png) Air Superiority Fighter Sortie
 
 ![Cost][1] Cost: 4500
 

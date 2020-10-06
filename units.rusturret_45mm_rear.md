@@ -1,4 +1,4 @@
-# [[/unitpics/rusturret_45mm_rear.png]] 45mm Turret
+# ![rusturret_45mm_rear-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusturret_45mm_rear.png) 45mm Turret
 
 ## Introduction
 

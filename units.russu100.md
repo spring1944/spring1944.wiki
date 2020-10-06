@@ -1,4 +1,4 @@
-# [[/unitpics/russu100.png]] SU-100
+# ![russu100-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russu100.png) SU-100
 
 ## Introduction
 

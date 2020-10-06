@@ -1,4 +1,4 @@
-# [[/unitpics/fra105mmmle1935b_truck.png]] Towed Canon de 105 court modèle 1935 B
+# ![fra105mmmle1935b_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fra105mmmle1935b_truck.png) Towed Canon de 105 court modèle 1935 B
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/fra105mmmle1935b_stationary.png]] [Deployed Canon de 105 court modèle 1935 B](units.fra105mmmle1935b_stationary)
+![fra105mmmle1935b_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/fra105mmmle1935b_stationary.png) [Deployed Canon de 105 court modèle 1935 B](units.fra105mmmle1935b_stationary)
 

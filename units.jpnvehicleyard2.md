@@ -1,4 +1,4 @@
-# [[/unitpics/jpnvehicleyard.png]] Light Vehicle & Amphibian Yard
+# ![jpnvehicleyard2-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnvehicleyard.png) Light Vehicle & Amphibian Yard
 
 ## Introduction
 
@@ -35,23 +35,23 @@ light anti-tank bullet impacts.
 
 This unit can build the following items:
 
-[[/unitpics/jpnriki.png]] [Type 95 Crane Vehicle Ri-Ki](units.jpnriki)
+![jpnriki-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnriki.png) [Type 95 Crane Vehicle Ri-Ki](units.jpnriki)
 
-[[/unitpics/jpnisuzutx40.png]] [Type 97 Isuzu TX 40](units.jpnisuzutx40)
+![jpnisuzutx40-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnisuzutx40.png) [Type 97 Isuzu TX 40](units.jpnisuzutx40)
 
-[[/unitpics/jpnhoha.png]] [Type 1 Ho-Ha](units.jpnhoha)
+![jpnhoha-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhoha.png) [Type 1 Ho-Ha](units.jpnhoha)
 
-[[/unitpics/jpnisuzutype94_aa.png]] [Type 94 Isuzu w/ Type 98 20mm AA](units.jpnisuzutype94_aa)
+![jpnisuzutype94_aa-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnisuzutype94_aa.png) [Type 94 Isuzu w/ Type 98 20mm AA](units.jpnisuzutype94_aa)
 
-[[/unitpics/jpnteke.png]] [Tankette Platoon](units.jpn_tankette_platoon_teke)
+![jpn_tankette_platoon_teke-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnteke.png) [Tankette Platoon](units.jpn_tankette_platoon_teke)
 
-[[/unitpics/jpnhago.png]] [Type 95 Ha-Go](units.jpnhago)
+![jpnhago-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhago.png) [Type 95 Ha-Go](units.jpnhago)
 
-[[/unitpics/jpnkatsu.png]] [Type 4 Ka-Tsu](units.jpnkatsu)
+![jpnkatsu-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnkatsu.png) [Type 4 Ka-Tsu](units.jpnkatsu)
 
-[[/unitpics/jpnkami.png]] [Type 2 Ka-Mi](units.jpnkami)
+![jpnkami-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnkami.png) [Type 2 Ka-Mi](units.jpnkami)
 
-[[/unitpics/jpnpontoontruck.png]] [Type 97 Isuzu TX 40 Pontoon Carrier](units.jpnpontoontruck)
+![jpnpontoontruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnpontoontruck.png) [Type 97 Isuzu TX 40 Pontoon Carrier](units.jpnpontoontruck)
 
-[[/unitpics/jpnkurogane.png]] [Type 95 Kurogane](units.jpnkurogane)
+![jpnkurogane-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnkurogane.png) [Type 95 Kurogane](units.jpnkurogane)
 

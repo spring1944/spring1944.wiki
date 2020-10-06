@@ -1,4 +1,4 @@
-# [[/unitpics/gbrboatyard.png]] Large Boat Yard
+# ![gbrboatyardlarge-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrboatyard.png) Large Boat Yard
 
 ## Introduction
 
@@ -33,17 +33,17 @@ producing larger ships, with an upgraded armour and weaponry.
 
 This unit can build the following items:
 
-[[/unitpics/gbrassaultboat.png]] [Rubber Dingy](units.gbrassaultboat)
+![gbrassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrassaultboat.png) [Rubber Dingy](units.gbrassaultboat)
 
-[[/unitpics/gbrpontoonraft.png]] [Pontoon Raft](units.gbrpontoonraft)
+![gbrpontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrpontoonraft.png) [Pontoon Raft](units.gbrpontoonraft)
 
-[[/unitpics/gbrlca.png]] [Landing Craft, Assault](units.gbrlca)
+![gbrlca-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrlca.png) [Landing Craft, Assault](units.gbrlca)
 
-[[/unitpics/gbrfairmiled.png]] [Fairmile D](units.gbrfairmiled)
+![gbrfairmiled-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrfairmiled.png) [Fairmile D](units.gbrfairmiled)
 
-[[/unitpics/gbrlcsl.png]] [LCS(L) Mk. 2](units.gbrlcsl)
+![gbrlcsl-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrlcsl.png) [LCS(L) Mk. 2](units.gbrlcsl)
 
-[[/unitpics/gbrlct.png]] [LCT Mk. 4](units.gbrlct)
+![gbrlct-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrlct.png) [LCT Mk. 4](units.gbrlct)
 
-[[/unitpics/gbrlcgm.png]] [LCG(M)](units.gbrlcgm)
+![gbrlcgm-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrlcgm.png) [LCG(M)](units.gbrlcgm)
 

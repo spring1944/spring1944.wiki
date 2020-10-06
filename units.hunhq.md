@@ -1,4 +1,4 @@
-# [[/unitpics/hunhq.png]] Hungarian HQ Bunker
+# ![hunhq-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunhq.png) Hungarian HQ Bunker
 
 ## Introduction
 
@@ -63,9 +63,9 @@ forces.
 
 This unit can build the following items:
 
-[[/unitpics/hunwm21.png]] [Recon Sortie](units.hun_sortie_recon)
+![hun_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunwm21.png) [Recon Sortie](units.hun_sortie_recon)
 
-[[/unitpics/hunengineer.png]] [Engineer](units.hunengineer)
+![hunengineer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunengineer.png) [Engineer](units.hunengineer)
 
-[[/unitpics/hunrifle.png]] [Rifle Squad](units.hun_platoon_hq)
+![hun_platoon_hq-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunrifle.png) [Rifle Squad](units.hun_platoon_hq)
 

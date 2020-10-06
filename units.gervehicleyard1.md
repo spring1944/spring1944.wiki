@@ -1,4 +1,4 @@
-# [[/unitpics/gervehicleyard.png]] Light Vehicle & Armour Yard
+# ![gervehicleyard1-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gervehicleyard.png) Light Vehicle & Armour Yard
 
 ## Introduction
 
@@ -35,19 +35,19 @@ light anti-tank bullet impacts.
 
 This unit can build the following items:
 
-[[/unitpics/gersdkfz9.png]] [Sd.Kfz. 9](units.gersdkfz9)
+![gersdkfz9-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersdkfz9.png) [Sd.Kfz. 9](units.gersdkfz9)
 
-[[/unitpics/geropelblitz.png]] [Opel Blitz](units.geropelblitz)
+![geropelblitz-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/geropelblitz.png) [Opel Blitz](units.geropelblitz)
 
-[[/unitpics/gersdkfz250.png]] [Sd.Kfz. 250/9](units.gersdkfz250)
+![gersdkfz250-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersdkfz250.png) [Sd.Kfz. 250/9](units.gersdkfz250)
 
-[[/unitpics/gersdkfz251.png]] [SdKfz 251/1 Halftrack](units.gersdkfz251)
+![gersdkfz251-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersdkfz251.png) [SdKfz 251/1 Halftrack](units.gersdkfz251)
 
-[[/unitpics/gersdkfz10.png]] [SdKfz 10/5](units.gersdkfz10)
+![gersdkfz10-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersdkfz10.png) [SdKfz 10/5](units.gersdkfz10)
 
-[[/unitpics/germarder.png]] [SdKfz 138 Panzerjäger Marder III Ausf. M](units.germarder)
+![germarder-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/germarder.png) [SdKfz 138 Panzerjäger Marder III Ausf. M](units.germarder)
 
-[[/unitpics/gerpuma.png]] [Sd.Kfz. 234/2 Puma](units.gerpuma)
+![gerpuma-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerpuma.png) [Sd.Kfz. 234/2 Puma](units.gerpuma)
 
-[[/unitpics/gerkubel.png]] [Kuebelwagen](units.gerkubel)
+![gerkubel-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerkubel.png) [Kuebelwagen](units.gerkubel)
 

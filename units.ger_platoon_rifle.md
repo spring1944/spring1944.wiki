@@ -1,4 +1,4 @@
-# [[/unitpics/gerrifle.png]] Kar 98K Rifle Platoon
+# ![ger_platoon_rifle-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerrifle.png) Kar 98K Rifle Platoon
 
 ![Cost][1] Cost: 1830
 

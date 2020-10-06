@@ -1,4 +1,4 @@
-# [[/unitpics/swevehicleyard.png]] Light Vehicle Yard
+# ![swevehicleyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevehicleyard.png) Light Vehicle Yard
 
 ## Introduction
 
@@ -36,27 +36,27 @@ infantry scort.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/swevehicleyard.png]] [Light Vehicle & Armour Yard](units.swevehicleyard1)
+![swevehicleyard1-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevehicleyard.png) [Light Vehicle & Armour Yard](units.swevehicleyard1)
 
-[[/unitpics/swevolvotvc.png]] [Volvo TVC m/42](units.swevolvotvc_swevehicleyard)
+![swevolvotvc_swevehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevolvotvc.png) [Volvo TVC m/42](units.swevolvotvc_swevehicleyard)
 
 ## Build options
 
 This unit can build the following items:
 
-[[/unitpics/swevolvotvc.png]] [Volvo TVC m/42](units.swevolvotvc)
+![swevolvotvc-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevolvotvc.png) [Volvo TVC m/42](units.swevolvotvc)
 
-[[/unitpics/swescaniavabisf11.png]] [Scania Vabis F11 Truck](units.swescaniavabisf11_barracks)
+![swescaniavabisf11_barracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swescaniavabisf11.png) [Scania Vabis F11 Truck](units.swescaniavabisf11_barracks)
 
-[[/unitpics/swescaniavabisf11.png]] [Scania Vabis F11 Truck](units.swescaniavabisf11)
+![swescaniavabisf11-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swescaniavabisf11.png) [Scania Vabis F11 Truck](units.swescaniavabisf11)
 
-[[/unitpics/swepbilm40.png]] [PBil m/40 Lynx](units.swepbilm40)
+![swepbilm40-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepbilm40.png) [PBil m/40 Lynx](units.swepbilm40)
 
-[[/unitpics/swetgbilm42.png]] [Terrängbil m/42 KP](units.swetgbilm42)
+![swetgbilm42-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swetgbilm42.png) [Terrängbil m/42 KP](units.swetgbilm42)
 
-[[/unitpics/swestrvm37.png]] [Stridsvagn m/37](units.swestrvm37)
+![swestrvm37-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swestrvm37.png) [Stridsvagn m/37](units.swestrvm37)
 
-[[/unitpics/swepbilm31.png]] [PBil m/31 w/ 20mm Bofors m/40](units.swepbilm31)
+![swepbilm31-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepbilm31.png) [PBil m/31 w/ 20mm Bofors m/40](units.swepbilm31)
 
-[[/unitpics/swevolvotpv.png]] [Volvo TPV](units.swevolvotpv)
+![swevolvotpv-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevolvotpv.png) [Volvo TPV](units.swevolvotpv)
 

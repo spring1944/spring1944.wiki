@@ -1,4 +1,4 @@
-# [[/unitpics/gersupplydepot.png]] Large Supply Depot
+# ![gersupplydepot-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersupplydepot.png) Large Supply Depot
 
 ## Introduction
 
@@ -35,7 +35,7 @@ safely resupply your first combat line.
 
 This unit can build the following items:
 
-[[/unitpics/geropelblitz.png]] [Opel Blitz](units.geropelblitz)
+![geropelblitz-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/geropelblitz.png) [Opel Blitz](units.geropelblitz)
 
-[[/unitpics/gersdkfz251.png]] [SdKfz 251/1 Halftrack](units.gersdkfz251)
+![gersdkfz251-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gersdkfz251.png) [SdKfz 251/1 Halftrack](units.gersdkfz251)
 

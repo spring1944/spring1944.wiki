@@ -1,4 +1,4 @@
-# [[/unitpics/swearholma_turret_105mm_rear.png]] 105mm Turret
+# ![swearholma_turret_105mm_rear-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swearholma_turret_105mm_rear.png) 105mm Turret
 
 ## Introduction
 

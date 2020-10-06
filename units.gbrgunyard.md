@@ -1,4 +1,4 @@
-# [[/unitpics/gbrgunyard.png]] Towed Gun Yard
+# ![gbrgunyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrgunyard.png) Towed Gun Yard
 
 ## Introduction
 
@@ -34,21 +34,21 @@ great option to setup a defense line.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/gbrgunyard.png]] [Self-Propelled Gun Yard](units.gbrspyard)
+![gbrspyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrgunyard.png) [Self-Propelled Gun Yard](units.gbrspyard)
 
-[[/unitpics/gbrgunyard.png]] [Long Range Artillery Yard](units.gbrgunyard2)
+![gbrgunyard2-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrgunyard.png) [Long Range Artillery Yard](units.gbrgunyard2)
 
 ## Build options
 
 This unit can build the following items:
 
-[[/unitpics/gbrmatadorengvehicle.png]] [AEC Matador w/Coles Crane](units.gbrmatadorengvehicle)
+![gbrmatadorengvehicle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrmatadorengvehicle.png) [AEC Matador w/Coles Crane](units.gbrmatadorengvehicle)
 
-[[/unitpics/gbrbedfordtruck.png]] [Bedford QL](units.gbrbedfordtruck)
+![gbrbedfordtruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbedfordtruck.png) [Bedford QL](units.gbrbedfordtruck)
 
-[[/unitpics/gbr17pdr_truck.png]] [Towed Q.F. 17 Pounder](units.gbr17pdr_truck)
+![gbr17pdr_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbr17pdr_truck.png) [Towed Q.F. 17 Pounder](units.gbr17pdr_truck)
 
-[[/unitpics/gbr25pdr_truck.png]] [Towed Q.F. 25 Pounder](units.gbr25pdr_truck)
+![gbr25pdr_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbr25pdr_truck.png) [Towed Q.F. 25 Pounder](units.gbr25pdr_truck)
 
-[[/unitpics/gbrbofors_truck.png]] [Towed Q.F. 40mm Bofors](units.gbrbofors_truck)
+![gbrbofors_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrbofors_truck.png) [Towed Q.F. 40mm Bofors](units.gbrbofors_truck)
 

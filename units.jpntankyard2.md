@@ -1,4 +1,4 @@
-# [[/unitpics/jpntankyard.png]] Support Tank Depot
+# ![jpntankyard2-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntankyard.png) Support Tank Depot
 
 ## Introduction
 
@@ -35,17 +35,17 @@ expensive units.
 
 This unit can build the following items:
 
-[[/unitpics/jpnriki.png]] [Type 95 Crane Vehicle Ri-Ki](units.jpnriki)
+![jpnriki-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnriki.png) [Type 95 Crane Vehicle Ri-Ki](units.jpnriki)
 
-[[/unitpics/jpnhago.png]] [Type 95 Ha-Go](units.jpnhago)
+![jpnhago-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhago.png) [Type 95 Ha-Go](units.jpnhago)
 
-[[/unitpics/jpnhoniiii.png]] [Type 3 Ho-Ni III](units.jpnhoniiii)
+![jpnhoniiii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhoniiii.png) [Type 3 Ho-Ni III](units.jpnhoniiii)
 
-[[/unitpics/jpnchiha.png]] [Type 97 Chi-Ha](units.jpnchiha)
+![jpnchiha-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnchiha.png) [Type 97 Chi-Ha](units.jpnchiha)
 
-[[/unitpics/jpnchihe.png]] [Type 1 Chi-He](units.jpnchihe)
+![jpnchihe-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnchihe.png) [Type 1 Chi-He](units.jpnchihe)
 
-[[/unitpics/jpnchinu.png]] [Type 3 Chi-Nu](units.jpnchinu)
+![jpnchinu-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnchinu.png) [Type 3 Chi-Nu](units.jpnchinu)
 
-[[/unitpics/jpnhoro.png]] [Type 4 Ho-Ro](units.jpnhoro)
+![jpnhoro-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnhoro.png) [Type 4 Ho-Ro](units.jpnhoro)
 

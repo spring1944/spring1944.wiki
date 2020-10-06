@@ -1,4 +1,4 @@
-# [[/unitpics/jpntype90_75mm_truck.png]] Towed Type 90 75mm Gun
+# ![jpntype90_75mm_truck-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype90_75mm_truck.png) Towed Type 90 75mm Gun
 
 ## Introduction
 
@@ -75,5 +75,5 @@ This unit is unarmed until it is not deployed.
 
 This unit can be converted in the following ones:
 
-[[/unitpics/jpntype90_75mm_stationary.png]] [Towed Type 90 75mm Gun](units.jpntype90_75mm_stationary)
+![jpntype90_75mm_stationary-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpntype90_75mm_stationary.png) [Towed Type 90 75mm Gun](units.jpntype90_75mm_stationary)
 

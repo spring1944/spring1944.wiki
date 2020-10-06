@@ -1,4 +1,4 @@
-# [[/unitpics/gbrparasten.png]] STEN Mk II Submachinegun
+# ![gbrparasten-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrparasten.png) STEN Mk II Submachinegun
 
 ## Introduction
 

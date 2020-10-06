@@ -1,4 +1,4 @@
-# [[/unitpics/itaalpini.png]] Alpini Mountain Division
+# ![ita_platoon_alpini-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/itaalpini.png) Alpini Mountain Division
 
 ![Cost][1] Cost: 2880
 

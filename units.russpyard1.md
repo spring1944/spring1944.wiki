@@ -1,4 +1,4 @@
-# [[/unitpics/rusgunyard.png]] Tank Destroyer Yard
+# ![russpyard1-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusgunyard.png) Tank Destroyer Yard
 
 ## Introduction
 
@@ -35,19 +35,19 @@ quite efficient way to drive out enemy armoured forces from your territory.
 
 This unit can build the following items:
 
-[[/unitpics/rusk31.png]] [K-31 Crane](units.rusk31)
+![rusk31-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusk31.png) [K-31 Crane](units.rusk31)
 
-[[/unitpics/ruszis5.png]] [ZiS-5](units.ruszis5)
+![ruszis5-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis5.png) [ZiS-5](units.ruszis5)
 
-[[/unitpics/ruszis2_truck.png]] [Towed 57mm ZiS-2](units.ruszis2_truck)
+![ruszis2_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis2_truck.png) [Towed 57mm ZiS-2](units.ruszis2_truck)
 
-[[/unitpics/ruszis3_truck.png]] [Towed 76mm ZiS-3](units.ruszis3_truck)
+![ruszis3_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis3_truck.png) [Towed 76mm ZiS-3](units.ruszis3_truck)
 
-[[/unitpics/rus61k_truck.png]] [Towed 37mm 61-K](units.rus61k_truck)
+![rus61k_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rus61k_truck.png) [Towed 37mm 61-K](units.rus61k_truck)
 
-[[/unitpics/rusm30_truck.png]] [Towed 122mm M-30](units.rusm30_truck)
+![rusm30_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusm30_truck.png) [Towed 122mm M-30](units.rusm30_truck)
 
-[[/unitpics/russu85.png]] [SU-85](units.russu85)
+![russu85-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russu85.png) [SU-85](units.russu85)
 
-[[/unitpics/russu100.png]] [SU-100](units.russu100)
+![russu100-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russu100.png) [SU-100](units.russu100)
 

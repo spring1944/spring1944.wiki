@@ -1,4 +1,4 @@
-# [[/unitpics/rusassaultboat.png]] PG-117
+# ![rusassaultboat-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusassaultboat.png) PG-117
 
 ## Introduction
 

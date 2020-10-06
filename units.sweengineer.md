@@ -1,4 +1,4 @@
-# [[/unitpics/sweengineer.png]] Ingenjörer
+# ![sweengineer-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweengineer.png) Ingenjörer
 
 ## Introduction
 
@@ -57,23 +57,23 @@ from the first line.
 
 This unit can build the following items:
 
-[[/unitpics/swevehicleyard.png]] [Light Vehicle Yard](units.swevehicleyard)
+![swevehicleyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swevehicleyard.png) [Light Vehicle Yard](units.swevehicleyard)
 
-[[/unitpics/swebarracks.png]] [Barracks](units.swebarracks)
+![swebarracks-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swebarracks.png) [Barracks](units.swebarracks)
 
-[[/unitpics/swegunyard.png]] [Towed Gun Yard](units.swegunyard)
+![swegunyard-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swegunyard.png) [Towed Gun Yard](units.swegunyard)
 
-[[/unitpics/swestorage.png]] [Storage Shed](units.swestorage)
+![swestorage-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swestorage.png) [Storage Shed](units.swestorage)
 
-[[/unitpics/sweradar.png]] [Acoustic Airplane Locator](units.sweradar)
+![sweradar-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweradar.png) [Acoustic Airplane Locator](units.sweradar)
 
-[[/unitpics/sweatminesign.png]] [AT Minefield](units.sweatminesign)
+![sweatminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweatminesign.png) [AT Minefield](units.sweatminesign)
 
-[[/unitpics/sweapminesign.png]] [AP Minefield](units.sweapminesign)
+![sweapminesign-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweapminesign.png) [AP Minefield](units.sweapminesign)
 
-[[/unitpics/swetankobstacle.png]] [Tank Obstacle](units.swetankobstacle)
+![swetankobstacle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swetankobstacle.png) [Tank Obstacle](units.swetankobstacle)
 
-[[/unitpics/sweassaultboat.png]] [Rubber Dingy](units.sweassaultboat)
+![sweassaultboat-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweassaultboat.png) [Rubber Dingy](units.sweassaultboat)
 
-[[/unitpics/swepontoonraft.png]] [Pontoon Raft](units.swepontoonraft)
+![swepontoonraft-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swepontoonraft.png) [Pontoon Raft](units.swepontoonraft)
 

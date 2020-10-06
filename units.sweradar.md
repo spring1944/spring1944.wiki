@@ -1,4 +1,4 @@
-# [[/unitpics/sweradar.png]] Acoustic Airplane Locator
+# ![sweradar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweradar.png) Acoustic Airplane Locator
 
 ## Introduction
 
@@ -34,13 +34,13 @@ ashes valuable structures.
 
 This unit can build the following items:
 
-[[/unitpics/swes14b.png]] [Recon Sortie](units.swe_sortie_recon)
+![swe_sortie_recon-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swes14b.png) [Recon Sortie](units.swe_sortie_recon)
 
-[[/unitpics/swej22.png]] [Interceptor Sortie](units.swe_sortie_interceptor)
+![swe_sortie_interceptor-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swej22.png) [Interceptor Sortie](units.swe_sortie_interceptor)
 
-[[/unitpics/swej21a.png]] [Air Superiority Fighter Sortie](units.swe_sortie_fighter)
+![swe_sortie_fighter-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/swej21a.png) [Air Superiority Fighter Sortie](units.swe_sortie_fighter)
 
-[[/unitpics/sweb17a.png]] [Dive Bomber Sortie](units.swe_sortie_divebomber)
+![swe_sortie_divebomber-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweb17a.png) [Dive Bomber Sortie](units.swe_sortie_divebomber)
 
-[[/unitpics/sweb18.png]] [Anti-tank sortie](units.swe_sortie_at)
+![swe_sortie_at-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/sweb18.png) [Anti-tank sortie](units.swe_sortie_at)
 

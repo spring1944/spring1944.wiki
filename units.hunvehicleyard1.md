@@ -1,4 +1,4 @@
-# [[/unitpics/hunvehicleyard.png]] Light Vehicle & Armour Yard
+# ![hunvehicleyard1-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunvehicleyard.png) Light Vehicle & Armour Yard
 
 ## Introduction
 
@@ -35,19 +35,19 @@ light anti-tank bullet impacts.
 
 This unit can build the following items:
 
-[[/unitpics/hunbergehetzer.png]] [Berge Hetzer](units.hunbergehetzer)
+![hunbergehetzer-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunbergehetzer.png) [Berge Hetzer](units.hunbergehetzer)
 
-[[/unitpics/hun38mbotond.png]] [38M Botond](units.hun38mbotond)
+![hun38mbotond-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun38mbotond.png) [38M Botond](units.hun38mbotond)
 
-[[/unitpics/hun43mlehel.png]] [43.M Lehel](units.hun43mlehel)
+![hun43mlehel-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun43mlehel.png) [43.M Lehel](units.hun43mlehel)
 
-[[/unitpics/hun40mnimrod.png]] [40.M Nimrod](units.hun40mnimrod)
+![hun40mnimrod-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun40mnimrod.png) [40.M Nimrod](units.hun40mnimrod)
 
-[[/unitpics/hun39mcsaba.png]] [39.M Csaba](units.hun39mcsaba)
+![hun39mcsaba-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun39mcsaba.png) [39.M Csaba](units.hun39mcsaba)
 
-[[/unitpics/huntoldiii.png]] [38.M Toldi II](units.huntoldiii)
+![huntoldiii-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/huntoldiii.png) [38.M Toldi II](units.huntoldiii)
 
-[[/unitpics/hun40mturan.png]] [40.M Turan](units.hun40mturan)
+![hun40mturan-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hun40mturan.png) [40.M Turan](units.hun40mturan)
 
-[[/unitpics/hunfiat508cm.png]] [Fiat 508CM](units.hunfiat508cm)
+![hunfiat508cm-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunfiat508cm.png) [Fiat 508CM](units.hunfiat508cm)
 

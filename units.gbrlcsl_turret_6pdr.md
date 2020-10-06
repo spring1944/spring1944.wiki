@@ -1,4 +1,4 @@
-# [[/unitpics/gbrlcsl_turret_6pdr.png]] 6Pdr Turret
+# ![gbrlcsl_turret_6pdr-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gbrlcsl_turret_6pdr.png) 6Pdr Turret
 
 ## Introduction
 

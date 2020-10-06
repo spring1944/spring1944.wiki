@@ -1,4 +1,4 @@
-# [[/unitpics/gerlefh18_stationary.png]] Deployed 10.5cm LeFH 18M
+# ![gerlefh18_stationary-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerlefh18_stationary.png) Deployed 10.5cm LeFH 18M
 
 ## Weapons
 
@@ -62,5 +62,5 @@
 
 This unit can be converted in the following ones:
 
-[[/unitpics/gerlefh18_truck.png]] [Towed 10.5cm LeFH 18M](units.gerlefh18_truck)
+![gerlefh18_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerlefh18_truck.png) [Towed 10.5cm LeFH 18M](units.gerlefh18_truck)
 

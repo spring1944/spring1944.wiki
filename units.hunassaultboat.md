@@ -1,4 +1,4 @@
-# [[/unitpics/hunassaultboat.png]] Rubber Dingy
+# ![hunassaultboat-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/hunassaultboat.png) Rubber Dingy
 
 ## Introduction
 

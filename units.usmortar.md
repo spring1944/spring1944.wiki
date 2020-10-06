@@ -1,4 +1,4 @@
-# [[/unitpics/usmortar.png]] 81mm M1 Mortar
+# ![usmortar-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usmortar.png) 81mm M1 Mortar
 
 ## Introduction
 

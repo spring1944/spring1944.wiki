@@ -1,4 +1,4 @@
-# [[/unitpics/gerjagdpanther.png]] SdKfz 173 JagdPanther
+# ![gerjagdpanther-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/gerjagdpanther.png) SdKfz 173 JagdPanther
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-# [[/unitpics/usvehicleyard.png]] Light Vehicle & Armour Yard
+# ![usvehicleyard1-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usvehicleyard.png) Light Vehicle & Armour Yard
 
 ## Introduction
 
@@ -35,25 +35,25 @@ light anti-tank bullet impacts.
 
 This unit can build the following items:
 
-[[/unitpics/usgmcengvehicle.png]] [CCKW-353 Engineer Vehicle](units.usgmcengvehicle)
+![usgmcengvehicle-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmcengvehicle.png) [CCKW-353 Engineer Vehicle](units.usgmcengvehicle)
 
-[[/unitpics/uspontoontruck.png]] [GMC 2.5t Truck Pontoon Carrier](units.uspontoontruck)
+![uspontoontruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uspontoontruck.png) [GMC 2.5t Truck Pontoon Carrier](units.uspontoontruck)
 
-[[/unitpics/usgmctruck.png]] [GMC 2.5t Truck](units.usgmctruck)
+![usgmctruck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usgmctruck.png) [GMC 2.5t Truck](units.usgmctruck)
 
-[[/unitpics/usm3halftrack.png]] [M3A1 Halftrack](units.usm3halftrack)
+![usm3halftrack-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm3halftrack.png) [M3A1 Halftrack](units.usm3halftrack)
 
-[[/unitpics/usm16mgmc.png]] [M16 MGMC](units.usm16mgmc)
+![usm16mgmc-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm16mgmc.png) [M16 MGMC](units.usm16mgmc)
 
-[[/unitpics/usdukw.png]] [DUKW](units.usdukw)
+![usdukw-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usdukw.png) [DUKW](units.usdukw)
 
-[[/unitpics/usm8greyhound.png]] [M8 Greyhound](units.usm8greyhound)
+![usm8greyhound-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm8greyhound.png) [M8 Greyhound](units.usm8greyhound)
 
-[[/unitpics/usm8scott.png]] [M8 Scott GMC](units.usm8scott)
+![usm8scott-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm8scott.png) [M8 Scott GMC](units.usm8scott)
 
-[[/unitpics/usm5stuart.png]] [M5A1 Stuart](units.usm5stuart)
+![usm5stuart-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usm5stuart.png) [M5A1 Stuart](units.usm5stuart)
 
-[[/unitpics/uslvta4.png]] [LVT(A)-4](units.uslvta4)
+![uslvta4-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/uslvta4.png) [LVT(A)-4](units.uslvta4)
 
-[[/unitpics/usjeep.png]] [Jeep](units.usjeep)
+![usjeep-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/usjeep.png) [Jeep](units.usjeep)
 

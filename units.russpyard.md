@@ -1,4 +1,4 @@
-# [[/unitpics/rusgunyard.png]] Self-Propelled Gun Yard
+# ![russpyard-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusgunyard.png) Self-Propelled Gun Yard
 
 ## Introduction
 
@@ -35,21 +35,21 @@ get closer to the enemy base to maximize the accuracy.
 
 This unit can build the following items:
 
-[[/unitpics/rusk31.png]] [K-31 Crane](units.rusk31)
+![rusk31-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusk31.png) [K-31 Crane](units.rusk31)
 
-[[/unitpics/ruszis5.png]] [ZiS-5](units.ruszis5)
+![ruszis5-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis5.png) [ZiS-5](units.ruszis5)
 
-[[/unitpics/ruszis2_truck.png]] [Towed 57mm ZiS-2](units.ruszis2_truck)
+![ruszis2_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis2_truck.png) [Towed 57mm ZiS-2](units.ruszis2_truck)
 
-[[/unitpics/ruszis3_truck.png]] [Towed 76mm ZiS-3](units.ruszis3_truck)
+![ruszis3_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/ruszis3_truck.png) [Towed 76mm ZiS-3](units.ruszis3_truck)
 
-[[/unitpics/rus61k_truck.png]] [Towed 37mm 61-K](units.rus61k_truck)
+![rus61k_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rus61k_truck.png) [Towed 37mm 61-K](units.rus61k_truck)
 
-[[/unitpics/rusm30_truck.png]] [Towed 122mm M-30](units.rusm30_truck)
+![rusm30_truck-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusm30_truck.png) [Towed 122mm M-30](units.rusm30_truck)
 
-[[/unitpics/rusgazaaa.png]] [M4 GAZ-AAA](units.rusgazaaa)
+![rusgazaaa-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusgazaaa.png) [M4 GAZ-AAA](units.rusgazaaa)
 
-[[/unitpics/russu76.png]] [SU-76](units.russu76)
+![russu76-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/russu76.png) [SU-76](units.russu76)
 
-[[/unitpics/rusbm13n.png]] [BM-13N Katyusha](units.rusbm13n)
+![rusbm13n-logo](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/rusbm13n.png) [BM-13N Katyusha](units.rusbm13n)
 

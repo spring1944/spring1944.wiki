@@ -1,4 +1,4 @@
-# [[/unitpics/jpnisuzutype94_aa.png]] Type 94 Isuzu w/ Type 98 20mm AA
+# ![jpnisuzutype94_aa-buildpic](https://raw.githubusercontent.com/spring1944/spring1944/master/unitpics/jpnisuzutype94_aa.png) Type 94 Isuzu w/ Type 98 20mm AA
 
 ## Introduction
 
