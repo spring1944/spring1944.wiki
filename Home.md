@@ -14,7 +14,7 @@ The latest version of the game lets you play either as one of the axis powers (G
 
 ## Install SpringLobby
 
-[SpringLobby](http://springlobby.info/) is the official Spring lobby client. It will handle downloading Spring:1944 and everything else. Windows users may download and install it from the [web page](http://springlobby.info/), while almost all GNU/Linux users can install it directly from their distro repositories. For instance, in Debian based distributions (like Ubuntu or Mint) you may type:
+[SpringLobby](https://springlobby.springrts.com/) is the official Spring lobby client. It will handle downloading Spring:1944 and everything else. Windows users may download and install it from the [web page](https://springlobby.springrts.com/), while almost all GNU/Linux users can install it directly from their distro repositories. For instance, in Debian based distributions (like Ubuntu or Mint) you may type:
 
 ```
 sudo apt-get install springlobby
