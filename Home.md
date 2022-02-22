@@ -1,12 +1,12 @@
 [[/images/header.png]]
 
-**Spring:1944** is a gratis libre software game with non-commercial assets (see [License.txt file](docs/License.txt)) WWII themed 3D multiplayer game based on the libre SpringRTS Engine. A game as realistic as possible, while still being fun and accessible to play.
+**Spring: 1944** is a gratis WWII themed 3D multiplayer game with non-free assets (see [License.txt file](docs/License.txt)) based on the libre [SpringRTS](https://springrts.com/) Engine. A game as realistic as possible, while still being fun and accessible to play.
 
-Games on average take 40 minutes and feature up to 8 factions battling to the last man standing. All factions are complete with several types of infantry, towed and self-propelled guns, normal and rocket artillery, tanks, aircraft and littoral naval assets. The game supports big matches with thousands of units and double digit player counts.
+Games on average take 40 minutes and feature up to 8 factions battling to the last man standing. All factions are complete with several types of infantry, towed and self-propelled guns, normal and rocket artillery, tanks, aircraft and littoral naval assets. The game supports big matches with thousands of units and double-digit player counts.
 
-The latest version of the game lets you play either as one of the axis powers (Germany, Italy, Japan, Hungary), or one of the allies (Great Britain, Soviet Union, United States), or even the Swedish neutral faction. Of course you can team all of them together as there is no limit to which factions can play in the same in-game alliance.
+The latest version of the game lets you play either as one of the axis powers (Germany, Italy, Japan, Hungary), or one of the allies (Great Britain, Soviet Union, United States), or even the Swedish neutral faction. Of course, you can team all of them together as there is no limit to which factions can play in the same in-game alliance.
 
-**Spring:1944** is a full featured game with complex in-game mechanics. To learn more about, peruse the commented replays [here](https://www.youtube.com/channel/UCuL4DSXgglXR_4LF53HZSZw).
+**Spring: 1944** is a full-featured game with complex in-game mechanics. To learn more about, peruse the commented replays [here](https://www.youtube.com/channel/UCuL4DSXgglXR_4LF53HZSZw).
 
 # How to play
 
@@ -28,7 +28,7 @@ sudo pacman -Sy springlobby
 
 ## Create a SpringLobby account
 
-After [SpringLobby](http://springlobby.info/) is installed and launched, you can create a new spring lobby user account:
+After [SpringLobby](https://springlobby.info/) is installed and launched, you can create a new spring lobby user account:
 
 [[/images/register.png]]
 
@@ -42,7 +42,7 @@ There are usually two or more official rooms for playing the stable version of *
 
 [[/images/s44_dev_room.png]]
 
-[SpringLobby](http://springlobby.info/) will ask for confirmation to download the engine, game and map:
+[SpringLobby](https://springlobby.info/) will ask for confirmation to download the engine, game and map:
 
 [[/images/s44_dev_room_download.png]]
 
@@ -60,7 +60,7 @@ If you are forever alone, seek us out during European evenings or on the s44 cha
 
 ## Important links:
 
-* **Official website**: http://spring1944.net
+* **Official website**: https://spring1944.net
 * **IRC** (live help): #s44 on freenode (irc.freenode.net) [click here (webchat)](https://webchat.freenode.net/?channels=%23spring1944)
 * **Matrix** (live help): Matrix channel s44 [click here for webchat](https://riot.im/app/#/room/#s44:matrix.org)
 * **Forum**: [our dedicated forum](https://discuss.s44.eu/) and the [springrts community subforum](https://springrts.com/phpbb/viewforum.php?f=45)
@@ -73,9 +73,9 @@ If you are forever alone, seek us out during European evenings or on the s44 cha
 * Mid-range x86 64-bit game machine built in the last 8 or so years.
 * GNU/Linux, Windows or (depending on your skill level - manual engine downloads on the forum) macOS.
 
-## Looking for help, or contact other players
+## Searching for help, or contact other players
 
-If you find yourself to be alone, come to our lobby chat channel and do not hesitate to ask for a game. To do that you can use [SpringLobby](http://springlobby.info/) IRC client, by clicking *Tools/Join Channel…*:
+If you find yourself to be alone, come to our lobby chat channel and do not hesitate to ask for a game. To achieve that you can use [SpringLobby](http://springlobby.info/) IRC client, by clicking *Tools/Join Channel…*:
 
 [[/images/s44_irc_join.png]]
 
@@ -95,7 +95,7 @@ Some versions of [SpringLobby](http://springlobby.info/) have an annoying error 
 
 *The spring executable version "was not found at the set location", please re-check.*
 
-To fix that, just simply restart SpringLobby. If you are about to start an online game, don't worry, after that you can join the same room, and press the **Start** button to enter the game again.
+To fix that, just restart SpringLobby. If you are about to start an online game, don't worry, after that, you can join the same room, and press the **Start** button to enter the game again.
 
 ## Boosting graphics
 
@@ -109,8 +109,8 @@ However, some additional post-processing effects can be turned on/off directly i
 
 ## Other:
 
-* You can of course use other lobbies like [Weblobby](http://weblobby.springrts.com/) or [flobby](https://github.com/cleanrock/flobby) (GNU/Linux only).
-* If you cannot zoom, type /viewta into in-game chat or press Ctrl+F2.
+* You can, of course, use other lobbies like [Weblobby](http://weblobby.springrts.com/) or [flobby](https://github.com/cleanrock/flobby) (GNU/Linux only).
+* If you cannot zoom, type `/viewta` into in-game chat or press <kbd>Ctrl</kbd>+<kbd>F2</kbd>.
 * To players using Radeon cards: If you experience crashes, try turning off "forced shaders" in springsettings.
 
 # Developers guide
