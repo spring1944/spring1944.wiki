@@ -30,7 +30,7 @@ sudo pacman -Sy springlobby
 
 After [SpringLobby](https://springlobby.info/) is installed and launched, you can create a new spring lobby user account:
 
-[[/images/register.png]]
+![image](https://user-images.githubusercontent.com/1668392/205711036-de2245b9-6f69-4043-8c68-6a5e69a719a6.png)
 
 ## Join our chatroom
 
@@ -38,9 +38,9 @@ In the Edit menu, pick "Autojoin channels" and add "s44" to the list of channels
 
 ## Head to one of the rooms
 
-There are usually two or more official rooms for playing the stable version of **Spring:1944**, and one or two development rooms, as shown on the **Battlelist** tab. You can join by double-clicking on one of them:
+There are usually at least one official room for playing **Spring:1944**. You can join by double-clicking on one of them:
 
-[[/images/s44_dev_room.png]]
+![image](https://user-images.githubusercontent.com/1668392/205711632-4cb2b63f-05f1-4435-9332-679ba29afb5c.png)
 
 [SpringLobby](https://springlobby.info/) will ask for confirmation to download the engine, game and map:
 
@@ -55,6 +55,18 @@ If you have problems downloading, check your antivirus. In any case, inform us i
 Now you must wait for other players. Sometimes it would take some time… Don't despair… it'll come, eventually…
 
 If you are forever alone, seek us out during European evenings or on the s44 channel (in Tools → Join channel type "s44").
+
+## Wait single player
+
+After you joined one of the official rooms, Springlobby has already downloaded the game and a map, so you can play a skirmish. To this end, go to the Skirmish tab and select the latest Spring: 1944 game from the Game list, an arbitrary map from the list, and the 105.0 Engine:
+
+![image](https://user-images.githubusercontent.com/1668392/205712719-2ab5319b-3649-4996-be92-879bc501789b.png)
+
+After that click on "Add bot...", and add one or more C.R.A.I.G. bots. **Do not try to use any other kind of bot!**
+
+![image](https://user-images.githubusercontent.com/1668392/205713033-01a9bef1-bb3d-40fc-a418-c75752fb5478.png)
+
+Before start, you can take a look to the Options tab, where the difficulty of the bots can be tweaked.
 
 # Notes:
 
