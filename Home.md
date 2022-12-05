@@ -115,9 +115,9 @@ The most relevant [Spring](https://springrts.com) setting can be edited directly
 
 [[/images/spring_settings.png]]
 
-However, some additional post-processing effects can be turned on/off directly in game, like "Screen Space Ambient Occlusion" and "Color Correction". Just press F11 while in game, and click over them to turn on/off ("Screen Space Ambient Occlusion" may require quitting and restarting the game):
+Some others should be conversely edited in game, by pressing escape and selecting configure graphics:
 
-[[/images/postprocessing_effects.png]]
+![image](https://user-images.githubusercontent.com/1668392/205714388-daa4dbed-8eda-40c6-afa2-1191548113c1.png)
 
 ## Other:
 
