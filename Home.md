@@ -111,11 +111,11 @@ To fix that, just restart SpringLobby. If you are about to start an online game,
 
 ## Boosting graphics
 
-The most relevant [Spring](https://springrts.com) setting can be edited directly at [SpringLobby](http://springlobby.info/), by clicking "Edit/Spring settings":
+Some [Spring](https://springrts.com) settings can be directly tweaked at [SpringLobby](http://springlobby.info/), by clicking "Edit/Spring settings":
 
 [[/images/spring_settings.png]]
 
-Some others should be conversely edited in game, by pressing escape and selecting configure graphics:
+However, it is strongly recommended to use the in-game menu, by pressing escape and selecting configure graphics:
 
 ![image](https://user-images.githubusercontent.com/1668392/205714388-daa4dbed-8eda-40c6-afa2-1191548113c1.png)
 
