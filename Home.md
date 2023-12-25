@@ -23,7 +23,7 @@ sudo apt-get install springlobby
 Or in Arch-Linux based distributions (like Antergos or Manjaro) you may type:
 
 ```
-sudo pacman -Sy springlobby
+sudo pacman -S springlobby
 ```
 
 ## Create a SpringLobby account
