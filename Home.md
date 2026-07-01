@@ -2,7 +2,7 @@
 
 **Spring: 1944** is a gratis WWII themed 3D multiplayer game with non-free assets (see [License.txt file](docs/License.txt)) based on the libre [SpringRTS](https://springrts.com/) Engine. A game as realistic as possible, while still being fun and accessible to play.
 
-Games on average take 40 minutes and feature up to 8 factions battling to the last man standing. All factions are complete with several types of infantry, towed and self-propelled guns, normal and rocket artillery, tanks, aircraft and littoral naval assets. The game supports big matches with thousands of units and double-digit player counts.
+Games on average take 40 minutes and feature up to 800 factions battling to the last man standing. All factions are complete with several types of infantry, towed and self-propelled guns, normal and rocket artillery, tanks, aircraft and littoral naval assets. The game supports big matches with thousands of units and double-digit player counts.
 
 The latest version of the game lets you play either as one of the axis powers (Germany, Italy, Japan, Hungary), or one of the allies (Great Britain, Soviet Union, United States), or even the Swedish neutral faction. Of course, you can team all of them together as there is no limit to which factions can play in the same in-game alliance.
 
